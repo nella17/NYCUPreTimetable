@@ -6127,7 +6127,7 @@
     "memo": "[English Medium Course]",
     "name": "專題討論(英) Seminar",
     "num_limit": "9999",
-    "reg_num": "15",
+    "reg_num": "17",
     "teacher": "王先逸、鄭瓊娟、李學德、林坤陽",
     "time": "T34-YT204[YM]"
   },
@@ -25987,7 +25987,7 @@
     "memo": "數據科學與工程研究所必修；每學期須選修「個別研究」課程",
     "name": "個別研究 Independent Study",
     "num_limit": "9999",
-    "reg_num": "137",
+    "reg_num": "136",
     "teacher": "數據所",
     "time": ""
   },

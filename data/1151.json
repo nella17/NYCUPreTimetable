@@ -131,6 +131,42 @@
     "teacher": "",
     "time": ""
   },
+  "1151_040157": {
+    "code": "IAFA00473",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "040157",
+    "memo": "[English Medium Course]",
+    "name": "消費者行為 Consumer Behavior",
+    "num_limit": "9999",
+    "reg_num": "1",
+    "teacher": "",
+    "time": ""
+  },
+  "1151_040158": {
+    "code": "IAFA02179",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "040158",
+    "memo": "[English Medium Course]",
+    "name": "數位健康工程與創業創新 Digital Health Engineering and Entrepreneurship Innovation",
+    "num_limit": "9999",
+    "reg_num": "1",
+    "teacher": "",
+    "time": ""
+  },
+  "1151_040159": {
+    "code": "IAFA02180",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "040159",
+    "memo": "[English Medium Course]",
+    "name": "聽覺科技、聽力學與嗓音 Hearing Technology, Audiology, and Voice",
+    "num_limit": "9999",
+    "reg_num": "1",
+    "teacher": "",
+    "time": ""
+  },
   "1151_110000": {
     "code": "MDMD10099",
     "credit": "2.00",
@@ -25471,7 +25507,7 @@
     "memo": "資科工所必修；每學期須選修「個別研究」課程",
     "name": "個別研究 Independent Study",
     "num_limit": "9999",
-    "reg_num": "442",
+    "reg_num": "441",
     "teacher": "資科工所",
     "time": ""
   },
@@ -25807,7 +25843,7 @@
     "memo": "網工所必修；每學期須選修「個別研究」課程",
     "name": "個別研究 Independent Study",
     "num_limit": "9999",
-    "reg_num": "121",
+    "reg_num": "120",
     "teacher": "網工所",
     "time": ""
   },

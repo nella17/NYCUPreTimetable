@@ -24354,7 +24354,7 @@
     "id": "534408",
     "memo": "不開放紙本加簽，校際選修除外。",
     "name": "藝術與設計專題研討 Seminar on Arts and Design",
-    "num_limit": "9999",
+    "num_limit": "55",
     "reg_num": "0",
     "teacher": "賴雯淑",
     "time": "R34-HA314[GF]"
@@ -25890,7 +25890,7 @@
     "id": "535226",
     "memo": "",
     "name": "超大型積體電路訊號處理 VLSI Signal Processing",
-    "num_limit": "9999",
+    "num_limit": "50",
     "reg_num": "0",
     "teacher": "吳易忠",
     "time": ""

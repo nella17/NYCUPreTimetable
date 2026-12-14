@@ -2924,7 +2924,7 @@
     "name": "牙體復形學 Clinical Operative Dentistry",
     "num_limit": "50",
     "reg_num": "42",
-    "teacher": "陳江雲、曾柏鈞、吳詩韻",
+    "teacher": "曾柏鈞、吳詩韻、陳江雲",
     "time": "R12-YD320[YM]"
   },
   "1152_111521": {
@@ -2936,7 +2936,7 @@
     "name": "咬合學 Occlusion",
     "num_limit": "50",
     "reg_num": "42",
-    "teacher": "張景智、林嘉澍、張志麟、陳岱茜、黃柏元、陳大中、許明倫",
+    "teacher": "陳大中、林嘉澍、張志麟、陳岱茜、黃柏元、許明倫",
     "time": "F12-YD210[YM]"
   },
   "1152_111522": {
@@ -2948,7 +2948,7 @@
     "name": "牙體復形學實驗 Operative Dentistry Lab.",
     "num_limit": "50",
     "reg_num": "42",
-    "teacher": "陳江雲、曾柏鈞、吳詩韻",
+    "teacher": "曾柏鈞、吳詩韻、陳江雲",
     "time": "R3456789-YD202[YM]"
   },
   "1152_111523": {
@@ -3080,7 +3080,7 @@
     "name": "口腔植體學 Clinical Dental Implantology",
     "num_limit": "50",
     "reg_num": "41",
-    "teacher": "羅文良、楊淑芬、張志麟、陳恒理、陳正毅、謝昀伶、許綺真、陳青青、楊書維、張毓靜、何家銘、許明倫",
+    "teacher": "林怡君、羅文良、楊淑芬、張志麟、陳恒理、陳正毅、謝昀伶、許綺真、陳青青、楊書維、張毓靜、何家銘、林昱辰、許明倫",
     "time": "R12-YD214[YM]"
   },
   "1152_111534": {
@@ -3476,7 +3476,7 @@
     "name": "婦嬰護理學實習 Maternity Nursing Practice",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "黃久美、陳淑芬、李詩敏、王媛、夏惠珍、莊秋萍、蘇家萱、吳惠茹、林思妤、孫志琪、鍾侑倫、楊雯如、方月吟、呂欣芮、許淳媁、林琦珊、陳盈妘",
+    "teacher": "黃久美、陳淑芬、李詩敏、王媛、夏惠珍、莊秋萍、蘇家萱、林思妤、孫志琪、鍾侑倫、楊雯如、方月吟、呂欣芮、許淳媁、林琦珊、陳盈妘",
     "time": "W12345678-"
   },
   "1152_111809": {
@@ -3548,7 +3548,7 @@
     "name": "人類發展學 Human Development",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "黃久美、鄭夙芬、陳紀雯、黃淑鶴、劉佩青、沈青青",
+    "teacher": "黃久美、陳紀雯、黃淑鶴、劉佩青、沈青青",
     "time": "F56-CS100[GF],F56-YN416[YM]"
   },
   "1152_111815": {
@@ -3595,7 +3595,7 @@
     "memo": "導師時間",
     "name": "藥你更棒(二) Pursuing your preeminence in pharmacy land (II)",
     "num_limit": "20",
-    "reg_num": "0",
+    "reg_num": "13",
     "teacher": "王仲益",
     "time": "W78-"
   },
@@ -3619,7 +3619,7 @@
     "memo": "導師時間",
     "name": "藥你更棒(二) Pursuing your preeminence in pharmacy land (II)",
     "num_limit": "20",
-    "reg_num": "0",
+    "reg_num": "17",
     "teacher": "李宗恩",
     "time": "W78-"
   },
@@ -3643,7 +3643,7 @@
     "memo": "藥學系大四導師時間",
     "name": "導師時間 Class Meeting",
     "num_limit": "40",
-    "reg_num": "0",
+    "reg_num": "27",
     "teacher": "陳謄州、陳奕帆、蘇佳沂",
     "time": "Fbc-"
   },
@@ -3703,7 +3703,7 @@
     "memo": "藥學系大學部二年級實驗課程，上課日期另行公布",
     "name": "藥劑學實驗(一) Pharmaceutics Laboratory (I)",
     "num_limit": "40",
-    "reg_num": "0",
+    "reg_num": "32",
     "teacher": "胡德民",
     "time": "T5678-YED309[YM]"
   },
@@ -3715,7 +3715,7 @@
     "memo": "導師課程",
     "name": "藥你更棒(四) Pursuing your preeminence in pharmacy land (IV)",
     "num_limit": "20",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "陳惠亭",
     "time": "W34-YR101[YM]"
   },
@@ -3727,7 +3727,7 @@
     "memo": "導師課程",
     "name": "藥你更棒(四) Pursuing your preeminence in pharmacy land (IV)",
     "num_limit": "20",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "廖曉偉",
     "time": "W34-YR101[YM]"
   },
@@ -5731,7 +5731,7 @@
     "memo": "生科一、不分一、醫學B組一合班上課",
     "name": "遺傳學原理的實作與應用 Laboratory in Fundamental Genetics and its Applications ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "47",
     "teacher": "陳嘉霖、陳虹如、楊念中",
     "time": "R5678-YED109[YM]"
   },
@@ -5767,7 +5767,7 @@
     "memo": "導師時間",
     "name": "生涯發展與學習(一下) Career Development and PreparationⅠ, 2nd Semester",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "47",
     "teacher": "陳虹如、林照雄、俞震亞、陳紀如、陳嘉霖",
     "time": "W34-YL402[YM]"
   },
@@ -5779,7 +5779,7 @@
     "memo": "導師時間",
     "name": "生涯發展與學習(二下) Career Development and Preparation Ⅱ, 2nd Semester",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "李敏嘉、陳燕彰、可文亞、許博琛、袁維謙",
     "time": "W34-YK101[YM]"
   },
@@ -5815,7 +5815,7 @@
     "memo": "",
     "name": "生理學 Physiology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "27",
     "teacher": "陳燕彰、陳儀聰、陳虹如",
     "time": "R234-YK101[YM]"
   },
@@ -5875,7 +5875,7 @@
     "memo": "",
     "name": "生化及細胞生物學實驗 Biochemistry & Cell Biology Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "藍昇輝、陳俊銘、俞震亞、林崇智、李敏嘉、張欣暘",
     "time": "F5678-YED109[YM]"
   },
@@ -5983,7 +5983,7 @@
     "memo": "不開放校際選修及隨班附讀。",
     "name": "生理學 Physiology",
     "num_limit": "158",
-    "reg_num": "0",
+    "reg_num": "32",
     "teacher": "李怡萱、陳政育、吳鈺琳、阮琪昌、林惠菁、張原翊、簡千栩、林雅婷、吳莉玲",
     "time": "W12R34-YX406[YM]"
   },
@@ -6031,7 +6031,7 @@
     "memo": "上課日期請參照授課進度表",
     "name": "分子生物學 Molecular Biology",
     "num_limit": "45",
-    "reg_num": "0",
+    "reg_num": "32",
     "teacher": "李新城、王湘翠、兵岳忻",
     "time": "F34-YL403[YM]"
   },
@@ -6043,7 +6043,7 @@
     "memo": "週二5678節上課，上課日期請參照藥理學整合授課進度表。",
     "name": "藥理學實驗(二) Pharmacology Lab. (Ⅱ)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "26",
     "teacher": "王湘翠",
     "time": "T5678-YED214[YM]"
   },
@@ -6211,7 +6211,7 @@
     "memo": "本課程為應考公共衛生師指定修習科目。",
     "name": "生物統計學 Biostatistics",
     "num_limit": "45",
-    "reg_num": "0",
+    "reg_num": "32",
     "teacher": "陳瓊梅",
     "time": "M56-YL403[YM]"
   },
@@ -6681,7 +6681,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "李曉暉、羅清維、藍昇輝、張欣暘",
-    "time": "R56-YB102[YM],T56-YK533[YM]"
+    "time": "T56-YK533[YM]"
   },
   "1152_114101": {
     "code": "GEBY10005",
@@ -6691,7 +6691,7 @@
     "memo": "牙醫一、物治一、藥學一、生物科技管理學程合班，本課程為跨教室遠距課程。",
     "name": "普通生物學(下) General Biology II",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "俞震亞、羅清維、陳燕彰、可文亞、吳如蕙",
     "time": "F34-AB102[GF],F34-YK208[YM]"
   },
@@ -6715,7 +6715,7 @@
     "memo": "中醫系+藥學系",
     "name": "有機化學 Organic Chemistry",
     "num_limit": "58",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "陳傳霖、陳惠亭",
     "time": "T678-A212[GF]"
   },
@@ -6727,7 +6727,7 @@
     "memo": "醫技系+生科系+不分系",
     "name": "有機化學 Organic Chemistry",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "47",
     "teacher": "蔡有光、林照雄、廖韋晴",
     "time": "T8-YX216[YM],F56-YX406[YM]"
   },
@@ -6823,7 +6823,7 @@
     "memo": "",
     "name": "普通物理學 General Physics",
     "num_limit": "35",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "張正宏",
     "time": "W34n-SC157[GF]"
   },
@@ -6835,7 +6835,7 @@
     "memo": "",
     "name": "物理學實驗 Physics Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "47",
     "teacher": "饒啟文、卓冠宇、陳星宇",
     "time": "R234-YE003[YM]"
   },
@@ -6871,7 +6871,7 @@
     "memo": "",
     "name": "普通物理學(二) General Physics II",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "46",
     "teacher": "饒啟文、卓冠宇、陳浩夫、賈世璿",
     "time": "M56-YX216[YM]"
   },
@@ -6931,7 +6931,7 @@
     "memo": "",
     "name": "微積分(二) Calculus II",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "77",
     "teacher": "王禹超",
     "time": "T34-EE129[GF],T34-YX406[YM]"
   },
@@ -8731,7 +8731,7 @@
     "memo": "不分系二、生科系二、醫學系B組二、藥學二、物治二合班上課，開放全校選修。本課程為混成遠距課程 (教師實體授課@圖資401、學生跨校區學生可透過軟體同步上課)",
     "name": "量化數據分析 Quantitative data analysis",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "陳卓逸",
     "time": "M34-YL401[YM]"
   },
@@ -8767,7 +8767,7 @@
     "memo": "除生醫資訊所、跨領域醫學學程、生科系外，不開放外系、所選修，生醫資訊所、生科一合班上課。",
     "name": "抽象思考與演算法 Abstraction and Algorithms",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "35",
     "teacher": "巫坤品",
     "time": "M78-YL405[YM]"
   },
@@ -8815,7 +8815,7 @@
     "memo": "除生醫資訊所、跨領域醫學學程、不分系、醫學系外，不開放外系、所選修，生醫資訊所、不分一、醫一B合班上課。",
     "name": "抽象思考與演算法 Abstraction and Algorithms",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "11",
     "teacher": "巫坤品",
     "time": "W78-YL401[YM]"
   },
@@ -10171,7 +10171,7 @@
     "memo": "大學部三年級為必修課；\n碩士班研究生需完成必選修四選一，以完成畢業學分門檻，可選擇之課程為下列四堂:  藥理學(二)、細胞生物學、轉譯生物藥學的實際應用、生物藥學特論",
     "name": "藥理學(二) Pharmacology (2)",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "26",
     "teacher": "林滿玉、李新城、王湘翠、駱雨利、黃自強、張牧新、陳謄州、黃世宗、沈郁強、張耀文",
     "time": "M56W56-YK533[YM]"
   },
@@ -10195,7 +10195,7 @@
     "memo": "初選限藥學系碩學生加選,若教室仍有空間容納,於加退選期間再開放外系加選。",
     "name": "生物藥劑學 Biopharmaceutics",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "26",
     "teacher": "胡德民、徐立峰",
     "time": "M234-YK533[YM]"
   },
@@ -10303,7 +10303,7 @@
     "memo": "初選限藥學系、碩學生加選，若教室仍有空間容納,於加退選期間再開放外系加選。",
     "name": "生物製劑與再生醫療 Biological and Regenerative Medicine",
     "num_limit": "45",
-    "reg_num": "0",
+    "reg_num": "26",
     "teacher": "江季霖、呂春敏、胡德民、姜紹青、黃尉倫、陶秘華、顏厥全、陳惠芳、蒲若芳、張連成、李佳欣",
     "time": "R34-YR105[YM]"
   },
@@ -10364,7 +10364,7 @@
     "name": "進階藥物遞送研究法 Methodology in Advanced Drug Delivery Research",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "林宥欣",
+    "teacher": "林宥欣、胡德民",
     "time": "W78-YR104[YM]"
   },
   "1152_132100": {
@@ -11411,18 +11411,6 @@
     "teacher": "盧家鋒、陳志成、楊逢羿、高瑀絜",
     "time": "F78-YB101[YM]"
   },
-  "1152_132515": {
-    "code": "BEIR30087",
-    "credit": "2.00",
-    "hours": "2.00",
-    "id": "132515",
-    "memo": "[English Medium Course]",
-    "name": "進階程式設計與專題實作  Advanced  Programming Design ",
-    "num_limit": "9999",
-    "reg_num": "0",
-    "teacher": "盧家鋒",
-    "time": "R78-YT203[YM]"
-  },
   "1152_132516": {
     "code": "BEIR30081",
     "credit": "2.00",
@@ -12199,7 +12187,7 @@
     "memo": "[English Medium Course]課程主要為英文授課，生科二、不分系二合班上課。",
     "name": "生物統計學 Introduction to Biostatistics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "可文亞",
     "time": "T78-YT202[YM]"
   },
@@ -12352,7 +12340,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "133101",
-    "memo": "1.[English Medium Course]\n2.僅陽明校區實體授課。",
+    "memo": "1.[English Medium Course]\n2.僅陽明校區實體授課。(In-person classes on the Yangming Campus only)。\n3. 本課程僅開放碩士一、二年級學生。其他年級的研究生如需修讀本課程以獲得畢業學分，請直接聯絡授課教師(This course is open to first- and second-year Master's students. Graduate students in other years who would like to take the course for credit should contact the instructor directly.)。",
     "name": "邏輯經驗主義 Logical Empiricism",
     "num_limit": "9999",
     "reg_num": "0",
@@ -12376,7 +12364,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "133103",
-    "memo": "[English Medium Course]僅陽明校區實體授課。",
+    "memo": "1. [English Medium Course]\n2. 陽明校區實體授課。\n3. 本課程僅開放碩士一、二年級學生。其他年級的學生如需修讀本課程以獲得畢業學分，請直接聯絡授課教師。\n4. 不允許旁聽。",
     "name": "記憶的社會與物質面向：集體性、自我、倫理與政治 Social and Material Aspects of Remembering: Collectivity, Identity, Ethics, and Politics",
     "num_limit": "9999",
     "reg_num": "0",
@@ -13883,18 +13871,6 @@
     "teacher": "巫坤品",
     "time": "Wn-"
   },
-  "1152_143303": {
-    "code": "MDIM30004",
-    "credit": "2.00",
-    "hours": "2.00",
-    "id": "143303",
-    "memo": "",
-    "name": "生醫產業創業風險管理與租稅規劃 Management of Entrepreneurial Risk and Tax Planning in Biotechnology Industry",
-    "num_limit": "9999",
-    "reg_num": "0",
-    "teacher": "劉福運",
-    "time": "F78-YR103[YM]"
-  },
   "1152_143304": {
     "code": "MDIM30001",
     "credit": "2.00",
@@ -14216,7 +14192,7 @@
     "name": "護理資訊實習 Practicum in Nursing Informatics",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "侯宜菁、李亭亭",
+    "teacher": "李亭亭",
     "time": "W12345678-"
   },
   "1152_150204": {
@@ -14430,7 +14406,7 @@
     "id": "161001",
     "memo": "",
     "name": "群策與人工智慧 Group Decision Making in the AI era",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "江彥生",
     "time": "R78-"
@@ -14442,7 +14418,7 @@
     "id": "161002",
     "memo": "",
     "name": "符號與想像 Symbol and Imagination",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "林維杰",
     "time": "R56-"
@@ -14454,19 +14430,19 @@
     "id": "161003",
     "memo": "",
     "name": "臺灣藝術電影賞析 Appreciation and Analysis of Taiwan Art Cinema",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "楊小濱",
     "time": "R56-"
   },
   "1152_161004": {
-    "code": "GECE00412",
+    "code": "GECE00489",
     "credit": "2.00",
     "hours": "2.00",
     "id": "161004",
     "memo": "",
     "name": "臺灣當代社會經濟議題 The Social and Economy Issues in Contemporary Taiwan",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "謝斐宇",
     "time": "R56-"
@@ -14478,7 +14454,7 @@
     "id": "161005",
     "memo": "",
     "name": "西方醫學史 History of Western Medicine",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "李尚仁",
     "time": "R78-"
@@ -14490,7 +14466,7 @@
     "id": "161006",
     "memo": "",
     "name": "臺灣海洋文化的建構 The Construction of Maritime Culture in Taiwan",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "林玉茹",
     "time": "R78-"
@@ -14502,7 +14478,7 @@
     "id": "161007",
     "memo": "",
     "name": "巨人的肩膀：規則及其不滿 The guidance of career planning by academic masters：Rules and Their Exceptions",
-    "num_limit": "0",
+    "num_limit": "8",
     "reg_num": "0",
     "teacher": "李尚仁",
     "time": "R56-"
@@ -14514,7 +14490,7 @@
     "id": "161008",
     "memo": "",
     "name": "巨人的肩膀：文明的光與影 The guidance of career planning by academic masters：The light and shadow of Civilization",
-    "num_limit": "0",
+    "num_limit": "8",
     "reg_num": "0",
     "teacher": "陳瑋芬",
     "time": "R56-"
@@ -14526,7 +14502,7 @@
     "id": "161009",
     "memo": "",
     "name": "巨人的肩膀：精讀《槍砲、病菌、與鋼鐵》 The guidance of career planning by academic masters：Critical Reading of Guns, Germs, and Steel",
-    "num_limit": "0",
+    "num_limit": "8",
     "reg_num": "0",
     "teacher": "王道還",
     "time": "R56-"
@@ -14538,7 +14514,7 @@
     "id": "161010",
     "memo": "",
     "name": "巨人的肩膀：農業與資源經濟 The guidance of career planning by academic masters：Agricultural and Resource Economics",
-    "num_limit": "0",
+    "num_limit": "8",
     "reg_num": "0",
     "teacher": "張靜貞",
     "time": "R56-"
@@ -14550,7 +14526,7 @@
     "id": "161011",
     "memo": "",
     "name": "巨人的肩膀：法律是什麼?法律哲學導論 The guidance of career planning by academic masters: What is Law? Introduction to Philosophy of law",
-    "num_limit": "0",
+    "num_limit": "8",
     "reg_num": "0",
     "teacher": "王鵬翔",
     "time": "R56-"
@@ -14562,7 +14538,7 @@
     "id": "161012",
     "memo": "",
     "name": "巨人的肩膀：人類學與醫學的相遇：道德的重量 The guidance of career planning by academic masters：Encounters between Anthropology and Medicine: Moral Matters",
-    "num_limit": "0",
+    "num_limit": "8",
     "reg_num": "0",
     "teacher": "劉紹華",
     "time": "R78-"
@@ -14574,7 +14550,7 @@
     "id": "161013",
     "memo": "",
     "name": "巨人的肩膀：日常與節慶的文化史 The guidance of career planning by academic masters:  The Cultural History of Daily  Life and Festivals",
-    "num_limit": "0",
+    "num_limit": "8",
     "reg_num": "0",
     "teacher": "陳熙遠",
     "time": "R78-"
@@ -14586,7 +14562,7 @@
     "id": "161014",
     "memo": "",
     "name": "巨人的肩膀：現象學心理學與電影 The guidance of career planning by academic masters： Phenomenological psychology and   cinema",
-    "num_limit": "0",
+    "num_limit": "8",
     "reg_num": "0",
     "teacher": "余安邦",
     "time": "R78-"
@@ -14598,7 +14574,7 @@
     "id": "161015",
     "memo": "",
     "name": "巨人的肩膀：死亡、醫療化與文明的進程 The guidance of career planning by academic masters：Death, the Medicalization of Dying, and the Civilizing Process",
-    "num_limit": "0",
+    "num_limit": "8",
     "reg_num": "0",
     "teacher": "蔡友月",
     "time": "R78-"
@@ -14610,7 +14586,7 @@
     "id": "161016",
     "memo": "",
     "name": "巨人的肩膀：中國當代電影賞析 The guidance of career planning by academic masters：Appreciating and Analyzing Contemporary Chinese Films",
-    "num_limit": "0",
+    "num_limit": "8",
     "reg_num": "0",
     "teacher": "楊小濱",
     "time": "R78-"
@@ -14634,7 +14610,7 @@
     "id": "161018",
     "memo": "",
     "name": "比較東西方自然哲學與古醫學觀 Comparison of Eastern & Western Natural Philosophy and View of Ancient Medicine",
-    "num_limit": "50",
+    "num_limit": "0",
     "reg_num": "0",
     "teacher": "陳方佩、張清貿、張晋賢、楊仁鄰、吳大鵬、陳致光",
     "time": "T34-YT202[YM]"
@@ -14646,7 +14622,7 @@
     "id": "161019",
     "memo": "",
     "name": "經濟學 Economics",
-    "num_limit": "40",
+    "num_limit": "0",
     "reg_num": "0",
     "teacher": "蒲正筠、周穎政",
     "time": "R34-YT104[YM]"
@@ -14694,7 +14670,7 @@
     "id": "161024",
     "memo": "1.[English Medium Course]\n2.僅在北投陽明校區授課。\n3.限大學部選修。",
     "name": "瑜珈：從歷史到現代實踐 Yoga: From History to Modern Practice",
-    "num_limit": "35",
+    "num_limit": "0",
     "reg_num": "0",
     "teacher": "Paloma Valeria Muñoz Gómez",
     "time": "W9a-YX503[YM]"
@@ -14934,7 +14910,7 @@
     "id": "161044",
     "memo": "",
     "name": "翻轉管理學 A Critical Understanding of Management",
-    "num_limit": "9999",
+    "num_limit": "0",
     "reg_num": "0",
     "teacher": "徐詩偉",
     "time": "F34-YT301[YM]"
@@ -14992,7 +14968,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162000",
-    "memo": "1. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。2. 本課程初選第三階段8/31-9/3僅開放大一學生選修。 3.如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "1. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。2.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。3.完成抽籤後不再辦理人工加選，同學仍可於系統上加退選。",
     "name": "日文(一) Japanese(I)",
     "num_limit": "36",
     "reg_num": "0",
@@ -15004,7 +14980,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162001",
-    "memo": "1. 具日文基礎，為維持教學品質，限制修課人數。 2. 陽明校區110學年學制學生不列計核心、語言與溝通學分。110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。3. 本課程初選第三階段8/31-9/3僅開放大一學生選修。",
+    "memo": "1. 具日文基礎，為維持教學品質，限制修課人數。 2. 陽明校區110學年學制學生不列計核心、語言與溝通學分。110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。",
     "name": "日文(二) Japanese(II)",
     "num_limit": "36",
     "reg_num": "0",
@@ -15016,7 +14992,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162002",
-    "memo": "1.北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。2.開學後第一、二週無故未到者，系統將逕行退選。3.陽明校區教室實地授課，並提供會議軟體連結給跨校區學生，讓學生自行透過軟體同步上課。4.本課程初選第三階段8/31-9/3僅開放大一學生選修。",
+    "memo": "1.北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。2.開學後第一、二週無故未到者，系統將逕行退選。3.陽明校區教室實地授課，並提供會議軟體連結給跨校區學生，讓學生自行透過軟體同步上課。",
     "name": "法文(一) French(I)",
     "num_limit": "20",
     "reg_num": "0",
@@ -15028,7 +15004,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162003",
-    "memo": "1.北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。2.本課程初選第三階段8/31-9/3僅開放大一學生選修。",
+    "memo": "1.北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。2.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。3.完成抽籤後不再辦理人工加選，同學仍可於系統上加退選。",
     "name": "日文(一) Japanese(I)",
     "num_limit": "36",
     "reg_num": "0",
@@ -15040,7 +15016,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162004",
-    "memo": "1.北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。2.開學後第一、二週無故未到者，系統將逕行退選。3.陽明校區教室實地授課，並提供會議軟體連結給跨校區學生，讓學生自行透過軟體同步上課。4.本課程初選第三階段8/31-9/3僅開放大一學生選修。",
+    "memo": "1.北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。2.開學後第一、二週無故未到者，系統將逕行退選。3.陽明校區教室實地授課，並提供會議軟體連結給跨校區學生，讓學生自行透過軟體同步上課。",
     "name": "法文(一) French(I)",
     "num_limit": "20",
     "reg_num": "0",
@@ -15052,7 +15028,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162005",
-    "memo": "1. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。2. 本課程初選第三階段8/31-9/3僅開放大一學生選修。3. 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "1. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。2. 如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。3.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "韓文(一) Korean (I)",
     "num_limit": "40",
     "reg_num": "0",
@@ -15064,7 +15040,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162006",
-    "memo": "1. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語文學習與寫作中心(llwc@nycu.edu.tw）。2. 本課程初選第三階段8/31-9/3僅開放大一學生選修。3. 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "1. 具韓文基礎，為維持教學品質，限制修課人數。2. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語文學習與寫作中心(llwc@nycu.edu.tw）。",
     "name": "韓文(二) Korean (II)",
     "num_limit": "40",
     "reg_num": "0",
@@ -15076,7 +15052,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162007",
-    "memo": "1. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）。2. 本課程初選第三階8/31-9/3段僅開放大一學生選修。3. 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "1. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）。2.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。3.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "西班牙文(一) Spanish (I)",
     "num_limit": "45",
     "reg_num": "0",
@@ -15088,7 +15064,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162008",
-    "memo": "1. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）。2.本課程初選第三階段8/31-9/3僅開放大一學生選修。3. 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "1. 具西班牙文基礎，為維持教學品質，限制修課人數。2. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）。",
     "name": "西班牙文(二) Spanish (II)",
     "num_limit": "45",
     "reg_num": "0",
@@ -15112,19 +15088,31 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162010",
-    "memo": "1. 陽明校區110學年學制學生不列計核心、語言與溝通學分。110制學生如欲加選或有其他選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。2. 本課程初選第三階段8/31-9/3僅開放大一學生選修。3.如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "1. 陽明校區110學年學制學生不列計核心、語言與溝通學分。110制學生如欲加選或有其他選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。2.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。3.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "德文(一) German (I)",
     "num_limit": "36",
     "reg_num": "0",
     "teacher": "周玉蕙",
     "time": "F78-YT202[YM]"
   },
+  "1152_162011": {
+    "code": "GELT00039",
+    "credit": "2.00",
+    "hours": "2.00",
+    "id": "162011",
+    "memo": "1. 需具德文基礎，為維持教學品質，限制修課人數。2. 北投陽明校區110學年學制學生修讀本課不列計核心、語言與溝通學分，110制學生如欲加選請逕洽語言學習與寫作中心(llwc@nycu.edu.tw）辦理。陽明校區教室實地授課，並提供會議軟體連結給跨校區學生，讓學生自行透過軟體同步上課",
+    "name": "醫護德文入門 Introduction to German for Healthcare",
+    "num_limit": "36",
+    "reg_num": "0",
+    "teacher": "周玉蕙",
+    "time": "T56-YT103[YM]"
+  },
   "1152_162012": {
     "code": "GELT20054",
     "credit": "2.00",
     "hours": "2.00",
     "id": "162012",
-    "memo": "[English Medium Course] 此課原課號GELW00022， 原課名「英語口說訓練：演講與簡報」，有修過此課同學若再修習，學分將不採計。全英文授課，為維持教學品質，限制修課人數。本課程初選第三階段8/31-9/3僅開放大一學生選修。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。退選。",
+    "memo": "[English Medium Course] 1.此課原課號GELW00022， 原課名「英語口說訓練：演講與簡報」，有修過此課同學若再修習，學分將不採計。2.全英文授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。3.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。4.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "學術英文演講與簡報 Academic English Public Speaking and Presentation",
     "num_limit": "30",
     "reg_num": "0",
@@ -15136,7 +15124,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162013",
-    "memo": "[English Medium Course]全英語授課，為維持教學品質，限制修課人數。本課程初選第三階段8/31-9/3僅開放大一學生選修。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1. 全英語授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。2.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。3.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "學術英文聽力與討論 Academic English Listening and Discussion",
     "num_limit": "30",
     "reg_num": "0",
@@ -15148,7 +15136,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162014",
-    "memo": "[English Medium Course] 此課原課號GELW00022， 原課名「英語口說訓練：演講與簡報」，有修過此課同學若再修習，學分將不採計。全英文授課，為維持教學品質，限制修課人數。本課程初選第三階段8/31-9/3僅開放大一學生選修。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。退選。",
+    "memo": "[English Medium Course] 1.此課原課號GELW00022， 原課名「英語口說訓練：演講與簡報」，有修過此課同學若再修習，學分將不採計。2.全英文授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。3.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。4.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。退選。",
     "name": "學術英文演講與簡報 Academic English Public Speaking and Presentation",
     "num_limit": "30",
     "reg_num": "0",
@@ -15160,7 +15148,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162015",
-    "memo": "[English Medium Course]此課原課號GELW00020， 原課名「進階英語聽講練習」，有修過此課同學若再修習，學分將不採計。全英語授課，為維持教學品質，限制修課人數。本課程初選第三階段8/31-9/3僅開放大一學生選修。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1.此課原課號GELW00020， 原課名「進階英語聽講練習」，有修過此課同學若再修習，學分將不採計。2.全英語授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。3.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。4.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "進階英文閱讀與討論 Advanced English Reading and Discussion",
     "num_limit": "30",
     "reg_num": "0",
@@ -15172,7 +15160,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162016",
-    "memo": "[English Medium Course]全英語授課，為維持教學品質，限制修課人數。本課程初選第三階段8/31-9/3僅開放大一學生選修。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1.全英語授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。2.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。3.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "永續發展素養英文 English for Sustainable Development",
     "num_limit": "30",
     "reg_num": "0",
@@ -15184,7 +15172,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162017",
-    "memo": "[English Medium Course]全英語授課，為維持教學品質，限制修課人數。本課程初選第三階段8/31-9/3僅開放大一學生選修。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1.全英語授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。2.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。3.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "新聞英文 Newspaper English",
     "num_limit": "30",
     "reg_num": "0",
@@ -15196,7 +15184,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162018",
-    "memo": "[English Medium Course]此課原課號GELW00021， 原課名「英文閱讀與討論」，有修過此課同學若再修習，學分將不採計。全英文授課，為維持教學品質，限制修課人數。本課程初選第三階段8/31-9/3僅開放大一學生選修。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1.此課原課號GELW00021， 原課名「英文閱讀與討論」，有修過此課同學若再修習，學分將不採計。2.全英文授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。3.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。4.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "學術英文聽力與討論 Academic English Listening and Discussion",
     "num_limit": "30",
     "reg_num": "0",
@@ -15208,7 +15196,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162019",
-    "memo": "[English Medium Course]此課原課號GELW00020， 原課名「進階英語聽講練習」，有修過此課同學若再修習，學分將不採計。全英語授課，為維持教學品質，限制修課人數。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。本課程初選第三階段8/31-9/3僅開放大一學生選修。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1.此課原課號GELW00020， 原課名「進階英語聽講練習」，有修過此課同學若再修習，學分將不採計。2.全英語授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。3.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。4.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "學術英文聽力與討論 Academic English Listening and Discussion",
     "num_limit": "30",
     "reg_num": "0",
@@ -15220,7 +15208,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162020",
-    "memo": "[English Medium Course]此課原課號GELW00020， 原課名「進階英語聽講練習」，有修過此課同學若再修習，學分將不採計。全英語授課，為維持教學品質，限制修課人數。本課程初選第三階段8/31-9/3僅開放大一學生選修。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1.此課原課號GELW00020， 原課名「進階英語聽講練習」，有修過此課同學若再修習，學分將不採計。2.全英語授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 3.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。4.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "學術英文聽力與討論 Academic English Listening and Discussion",
     "num_limit": "30",
     "reg_num": "0",
@@ -15232,7 +15220,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162021",
-    "memo": "[English Medium Course]此課原課號GELW00020， 原課名「進階英語聽講練習」，有修過此課同學若再修習，學分將不採計。全英語授課，為維持教學品質，限制修課人數。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。本課程初選第三階段8/31-9/3僅開放大一學生選修。如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1.此課原課號GELW00020， 原課名「進階英語聽講練習」，有修過此課同學若再修習，學分將不採計。2.全英語授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。3.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。4.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "學術英文演講與簡報 Academic English Public Speaking and Presentation",
     "num_limit": "30",
     "reg_num": "0",
@@ -15244,7 +15232,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162022",
-    "memo": "[English Medium Course]全英語授課，為維持教學品質，限制修課人數。本課程初選第三階段8/31-9/3僅開放大一學生選修。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1.全英語授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 2.如為滿額課程將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。3.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "學術英文寫作 Academic English Writing",
     "num_limit": "30",
     "reg_num": "0",
@@ -15256,7 +15244,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162023",
-    "memo": "[English Medium Course]此課原課號GELW00018， 原課名「英文寫作」，有修過此課同學若再修習，學分將不採計全英語授課，為維持教學品質，限制修課人數。本課程初選第三階段8/31-9/3僅開放大一學生選修。如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。 如為滿額課程，請同學於9月11日 上午 9:00前送加簽單至語寫中心，語寫中心於9月11日上午10:00辦理加簽抽籤，同學可於中午12點後查詢課表，課表上如有加選課程代表抽中該課程。完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1.此課原課號GELW00018， 原課名「英文寫作」，有修過此課同學若再修習，學分將不採計全英語授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。2.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。3.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
     "name": "學術英文寫作 Academic English Writing",
     "num_limit": "30",
     "reg_num": "0",
@@ -16120,9 +16108,9 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "310125",
-    "memo": "",
+    "memo": "[English Medium Course]",
     "name": "社交媒體與傳播 Social Media and Communication",
-    "num_limit": "9999",
+    "num_limit": "20",
     "reg_num": "0",
     "teacher": "俞蘋",
     "time": "T567-HK104[LJ]"
@@ -16182,7 +16170,7 @@
     "id": "330004",
     "memo": "",
     "name": "涂爾幹專題 Special Topics in Durkheim",
-    "num_limit": "9999",
+    "num_limit": "10",
     "reg_num": "0",
     "teacher": "林秀幸",
     "time": "M567-HK207[LJ]"
@@ -16435,7 +16423,7 @@
     "memo": "本系大一A班必選\n導師時間  生涯規劃",
     "name": "生涯規劃及導師時間 Career Planning and Mentor's Hours",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "63",
     "teacher": "黃兆祺、生科系、楊進木、高智飛、趙啟宏、曲在雯、劉品吾",
     "time": "W78-SC105[GF]"
   },
@@ -16447,7 +16435,7 @@
     "memo": "本系大一B班必選\n導師時間  生涯規劃",
     "name": "生涯規劃及導師時間 Career Planning and Mentor's Hours",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "尤禎祥、生科系、江瑛芝",
     "time": "W78-SC109[GF]"
   },
@@ -16459,7 +16447,7 @@
     "memo": "",
     "name": "有機化學（一） Organic Chmistry (I)",
     "num_limit": "110",
-    "reg_num": "0",
+    "reg_num": "82",
     "teacher": "孫仲銘",
     "time": "T56R34-SB210[GF]"
   },
@@ -16483,7 +16471,7 @@
     "memo": "本系學生優先",
     "name": "資料結構與演算法 Algorithm and data structure in bioinformatics",
     "num_limit": "30",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "陸志豪",
     "time": "M567-"
   },
@@ -16543,7 +16531,7 @@
     "memo": "",
     "name": "分析化學 Analytical Chemistry",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "張晉源、李明家、陳誼如、王雲銘",
     "time": "M567-BI310[BA]"
   },
@@ -16590,7 +16578,7 @@
     "id": "410013",
     "memo": "生科系優先、限修過或正在選修微生物學或醫學微生物者",
     "name": "微生物學實驗 Microbiology Lab.",
-    "num_limit": "26",
+    "num_limit": "0",
     "reg_num": "0",
     "teacher": "麥如村",
     "time": "W567-SC212[GF]"
@@ -16638,7 +16626,7 @@
     "id": "410017",
     "memo": "",
     "name": "細胞生物學(二) Cell Biology(II)",
-    "num_limit": "9999",
+    "num_limit": "25",
     "reg_num": "0",
     "teacher": "趙瑞益、黃兆祺、莊碧簪",
     "time": "F56-BI302[BA]"
@@ -16650,7 +16638,7 @@
     "id": "410018",
     "memo": "[English Medium Course]",
     "name": "細胞生物學(二) Cell Biology(II)",
-    "num_limit": "9999",
+    "num_limit": "25",
     "reg_num": "0",
     "teacher": "劉品吾",
     "time": "F56-BI303[BA]"
@@ -16698,8 +16686,8 @@
     "id": "410022",
     "memo": "",
     "name": "服務學習(一) Service Learning I",
-    "num_limit": "9999",
-    "reg_num": "0",
+    "num_limit": "70",
+    "reg_num": "82",
     "teacher": "陳文亮、謝仁俊、林奇宏、吳妍華",
     "time": "Wab-SC109[GF]"
   },
@@ -17397,7 +17385,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "王維菁",
-    "time": "W234-"
+    "time": "W234-A306[GF]"
   },
   "1152_430111": {
     "code": "BTBI30048",
@@ -18976,9 +18964,9 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "515108",
-    "memo": "Mabc為上機實驗課",
+    "memo": "上機實驗課時間為Tabc，地點：計中PC4",
     "name": "物件導向程式設計 Object-Oriented Programming",
-    "num_limit": "44",
+    "num_limit": "50",
     "reg_num": "0",
     "teacher": "羅畯義",
     "time": "Mn56-ED103[GF]"
@@ -19782,10 +19770,10 @@
     "id": "515222",
     "memo": "[English Medium Course]",
     "name": "半導體製程化學 The Chemistry in Semiconductor Manufacturing",
-    "num_limit": "40",
+    "num_limit": "26",
     "reg_num": "0",
     "teacher": "張怡雅",
-    "time": "T678-EE208[GF]"
+    "time": "T678-EB108[GF]"
   },
   "1152_515400": {
     "code": "EEDP10024",
@@ -23143,7 +23131,7 @@
     "memo": "[新竹校區] 學士後電子與光子學士學位學程學生優先，其他系所學生於開學後開放以「網路選課加退選處理表」紙本申請加選。",
     "name": "電子學(二) Electronics (2)",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "110",
     "teacher": "陳建至",
     "time": "M567-SA001B[GF]"
   },
@@ -23155,7 +23143,7 @@
     "memo": "[新竹校區] 學士後電子與光子學士學位學程學生優先，其他系所學生於開學後開放以「網路選課加退選處理表」紙本申請加選。",
     "name": "工程數學 Engineering Mathematics",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "89",
     "teacher": "許譽馨",
     "time": "W567-SA001B[GF]"
   },
@@ -23167,7 +23155,7 @@
     "memo": "[新竹校區] 學士後電子與光子學士學位學程學生優先，其他系所學生於開學後開放以「網路選課加退選處理表」紙本申請加選。",
     "name": "電磁學(一) Electromagnetics (1)",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "92",
     "teacher": "鄭信良",
     "time": "R567-SA001B[GF]"
   },
@@ -23179,7 +23167,7 @@
     "memo": "[新竹校區] 學士後電子與光子學士學位學程學生優先，其他系所學生於開學後開放以「網路選課加退選處理表」紙本申請加選。教室：SA012",
     "name": "電子學實驗(二) Electronic Laboratory (2)",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "57",
     "teacher": "陳建至",
     "time": "Tabc-"
   },
@@ -23191,7 +23179,7 @@
     "memo": "[新竹校區] 學士後電子與光子學士學位學程學生優先，其他系所學生於開學後開放以「網路選課加退選處理表」紙本申請加選。教室：SA012",
     "name": "電子學實驗(二) Electronic Laboratory (2)",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "49",
     "teacher": "許譽馨",
     "time": "Rabc-"
   },
@@ -23215,7 +23203,7 @@
     "memo": "[新竹校區] 學士後電子與光子學士學位學程學生優先，其他系所學生於開學後開放以「網路選課加退選處理表」紙本申請加選。",
     "name": "專題討論 Seminar",
     "num_limit": "120",
-    "reg_num": "0",
+    "reg_num": "148",
     "teacher": "張財銘",
     "time": "Mn-SA321[GF]"
   },
@@ -23311,7 +23299,7 @@
     "memo": "[高雄校區]",
     "name": "電子學(二) Electronics (2)",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "林尚亭",
     "time": "T234-KB402[KS]"
   },
@@ -23323,7 +23311,7 @@
     "memo": "[高雄校區]",
     "name": "工程數學 Engineering Mathematics",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "28",
     "teacher": "陳慶永",
     "time": "R567-KB402[KS]"
   },
@@ -23335,7 +23323,7 @@
     "memo": "[高雄校區]",
     "name": "電磁學(一) Electromagnetics (1)",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "28",
     "teacher": "林壽煦",
     "time": "M234-KB402[KS]"
   },
@@ -23347,7 +23335,7 @@
     "memo": "[高雄校區]",
     "name": "電子學實驗(二) Electronic Laboratory (2)",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "20",
     "teacher": "林尚亭",
     "time": "W234-KC109[KS]"
   },
@@ -23359,7 +23347,7 @@
     "memo": "[高雄校區]",
     "name": "電子學實驗(二) Electronic Laboratory (2)",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "林壽煦",
     "time": "W567-KC108[KS]"
   },
@@ -23482,18 +23470,6 @@
     "reg_num": "0",
     "teacher": "陳怡君",
     "time": "R567-KB302[KS]"
-  },
-  "1152_520029": {
-    "code": "XDEP20035",
-    "credit": "1.00",
-    "hours": "3.00",
-    "id": "520029",
-    "memo": "【本課程為115學年度寒假課程】\n台積新人訓練中心 (NTC) 規劃了「半導體設備元件基礎」、「半導體機台基礎」兩門課程，供半導體學程學生修讀。掌握最先進的半導體製程設備實務。\n本學程115學年度第1學期在學學生，不開放外系所學生修課。",
-    "name": "半導體實務 Semiconductor Practice",
-    "num_limit": "60",
-    "reg_num": "0",
-    "teacher": "謝承利",
-    "time": "W234F234-SA312[GF]"
   },
   "1152_520030": {
     "code": "XDEP10012",
@@ -23632,7 +23608,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "530008",
-    "memo": "此課程僅供研究生選修，是否列入畢業學分依照各系所規定。",
+    "memo": "[北投校區課程]此課程僅供研究生選修，是否列入畢業學分依照各系所規定。",
     "name": "研究生英文:口語討論與發表 Graduate English: Oral Presentation and Discussion",
     "num_limit": "20",
     "reg_num": "0",
@@ -23644,7 +23620,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "530009",
-    "memo": "〔北投校區課程〕全英語授課，此課程僅供研究生選修，是否列入畢業學分依照各系所規定。",
+    "memo": "[北投校區課程]全英語授課，此課程僅供研究生選修，是否列入畢業學分依照各系所規定。",
     "name": "研究生英文:研究論文寫作 Graduate English: Research Paper Writing",
     "num_limit": "15",
     "reg_num": "0",
@@ -26514,7 +26490,7 @@
     "id": "535374",
     "memo": "",
     "name": "高等通訊系統模擬與實驗(二): 接收機設計 Advanced Communication System Simulations and Experiments II: Receiver Designs",
-    "num_limit": "9999",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "吳文榕",
     "time": "F234-ED814[GF]"
@@ -26551,7 +26527,7 @@
     "memo": "1.個別與指導教授約時間地點討論。 2.博士班修業期間必選個別研討四學期。3.碩士班入學後一至四學期(不含休學期間)必選個別研討。",
     "name": "個別研討 Independent Study",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "195",
     "teacher": "光電系",
     "time": ""
   },
@@ -29241,7 +29217,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "賴明治、林得勝",
-    "time": "T34R34-SA223[GF]"
+    "time": "M34R34-SA311[GF]"
   },
   "1152_536752": {
     "code": "SCMA30079",
@@ -29265,7 +29241,7 @@
     "num_limit": "30",
     "reg_num": "0",
     "teacher": "蔡秉軒",
-    "time": "M34R6-SA213[GF]"
+    "time": "T34R6-SA223[GF]"
   },
   "1152_536754": {
     "code": "SCMA30092",
@@ -29872,7 +29848,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "537004",
-    "memo": "限管科系大三大四、研究所選修。",
+    "memo": "限管科所選修。",
     "name": "最佳化導論 Optimization Methods and Applications",
     "num_limit": "15",
     "reg_num": "0",
@@ -33450,7 +33426,7 @@
     "id": "561004",
     "memo": "",
     "name": "道德推理 Moral Reasoning",
-    "num_limit": "65",
+    "num_limit": "90",
     "reg_num": "0",
     "teacher": "王冠生",
     "time": "F56-A103[GF]"
@@ -33462,7 +33438,7 @@
     "id": "561005",
     "memo": "",
     "name": "哲學概論 Introduction to Philosophy",
-    "num_limit": "65",
+    "num_limit": "90",
     "reg_num": "0",
     "teacher": "王冠生",
     "time": "F78-A103[GF]"
@@ -33474,7 +33450,7 @@
     "id": "561006",
     "memo": "上課地點：浩然B1國際會議廳,限大二至大四同學修讀。",
     "name": "經典通識教育講座 Contemporary Civilization",
-    "num_limit": "170",
+    "num_limit": "160",
     "reg_num": "0",
     "teacher": "胡正光、王美鴻",
     "time": "W56-Lib-B1[GF]"
@@ -33496,9 +33472,9 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "561008",
-    "memo": "115學年度入學生需含必修「基本素養-全球視野」2學分。為優先保障新生修課需求，此類別課程於初選第一及第二階段暫不開放舊生選課。",
+    "memo": "1.115學年度入學生需含必修「基本素養-全球視野」2學分。為優先保障新生修課需求，此類別課程於初選第一及第二階段暫不開放舊生選課。 2.本課程不開放加簽，以網路選課為主。",
     "name": "日本文化論 Cultural Heritage of Japan",
-    "num_limit": "65",
+    "num_limit": "70",
     "reg_num": "0",
     "teacher": "王敬翔",
     "time": "F34-A204[GF]"
@@ -33508,9 +33484,9 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "561009",
-    "memo": "115學年度入學生需含必修「基本素養-全球視野」2學分。為優先保障新生修課需求，此類別課程於初選第一及第二階段暫不開放舊生選課。",
+    "memo": "1.115學年度入學生需含必修「基本素養-全球視野」2學分。為優先保障新生修課需求，此類別課程於初選第一及第二階段暫不開放舊生選課。 2.本課程不開放加簽，以網路選課為主。",
     "name": "日本文化論 Cultural Heritage of Japan",
-    "num_limit": "65",
+    "num_limit": "70",
     "reg_num": "0",
     "teacher": "王敬翔",
     "time": "F56-A204[GF]"
@@ -33652,7 +33628,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "561021",
-    "memo": "1.「普通心理學」不接受修讀過「心理學」或「心理學概論」同學修讀 2.選課系統預設(舊制)核心社會,欲採計核心自然請至人學中心書面申請。3.線上選課不開放加簽",
+    "memo": "1.初選階段限牙醫系學生選修 2.「普通心理學」不接受修讀過「心理學」或「心理學概論」同學修讀 3.選課系統預設(舊制)核心社會,欲採計核心自然請至人學中心書面申請。4.線上選課不開放加簽",
     "name": "普通心理學 General Psychology",
     "num_limit": "40",
     "reg_num": "0",
@@ -33738,7 +33714,7 @@
     "id": "561028",
     "memo": "本課程網路選課為主，不開放加簽。",
     "name": "生活中的腦科學 Brain Science in Daily Life",
-    "num_limit": "60",
+    "num_limit": "55",
     "reg_num": "0",
     "teacher": "林校群",
     "time": "R78-A203[GF]"
@@ -33750,7 +33726,7 @@
     "id": "561029",
     "memo": "本課程網路選課為主，不開放加簽。",
     "name": "知識融通：當代科技的健康效應 Consilience: Health Effects of Contemporary Technologies",
-    "num_limit": "55",
+    "num_limit": "50",
     "reg_num": "0",
     "teacher": "林基興",
     "time": "T34-A103[GF]"
@@ -33762,7 +33738,7 @@
     "id": "561030",
     "memo": "本課程網路選課為主，不開放加簽。",
     "name": "知識融通：當代科技的健康效應 Consilience: Health Effects of Contemporary Technologies",
-    "num_limit": "55",
+    "num_limit": "50",
     "reg_num": "0",
     "teacher": "林基興",
     "time": "T56-A103[GF]"
@@ -33808,7 +33784,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "561034",
-    "memo": "1.「世界政治」不接受修過中文講授「國際關係」同學選修。[English Medium Course]2.115學年度入學生需含必修「基本素養-全球視野」2學分。為優先保障新生修課需求，此類別課程於初選第一及第二階段暫不開放舊生選課。",
+    "memo": "1.「世界政治」不接受修過中文講授「國際關係」同學選修。[English Medium Course] 2.115學年度入學生需含必修「基本素養-全球視野」2學分。為優先保障新生修課需求，此類別課程於初選第一及第二階段暫不開放舊生選課。",
     "name": "世界政治 Introduction to World Politics",
     "num_limit": "40",
     "reg_num": "0",
@@ -33897,7 +33873,7 @@
     "num_limit": "80",
     "reg_num": "0",
     "teacher": "梁婉麗",
-    "time": "M234-"
+    "time": "M234-M-b10[GF]"
   },
   "1152_561042": {
     "code": "GECG00039",
@@ -33978,7 +33954,7 @@
     "id": "561050",
     "memo": "",
     "name": "情緒心理學 Emotional Psychology",
-    "num_limit": "45",
+    "num_limit": "50",
     "reg_num": "0",
     "teacher": "許鶯珠",
     "time": "M56-A205[GF]"
@@ -34062,7 +34038,7 @@
     "id": "561057",
     "memo": "",
     "name": "與社會心理學共舞 Interplay with Social Psychology",
-    "num_limit": "90",
+    "num_limit": "120",
     "reg_num": "0",
     "teacher": "程千芳",
     "time": "R34-A103[GF]"
@@ -34074,7 +34050,7 @@
     "id": "561058",
     "memo": "",
     "name": "優雅老化心理學 Grace Aging Psychology",
-    "num_limit": "126",
+    "num_limit": "120",
     "reg_num": "0",
     "teacher": "程千芳",
     "time": "T34-YB100[YM]"
@@ -34146,7 +34122,7 @@
     "id": "561064",
     "memo": "",
     "name": "文學經典：台灣文學 Taiwanese Literature",
-    "num_limit": "20",
+    "num_limit": "45",
     "reg_num": "0",
     "teacher": "黃毓婷",
     "time": "F567-A306[GF]"
@@ -34461,7 +34437,7 @@
     "num_limit": "20",
     "reg_num": "0",
     "teacher": "鄺粵敏",
-    "time": "W56-A214[GF]"
+    "time": "F56-A217[GF]"
   },
   "1152_562012": {
     "code": "GELT20037",
@@ -35613,7 +35589,7 @@
     "num_limit": "35",
     "reg_num": "0",
     "teacher": "李忍堅",
-    "time": "W56-A205[GF]"
+    "time": "W56-A214[GF]"
   },
   "1152_562108": {
     "code": "GELT10012",
@@ -35851,7 +35827,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "44",
     "teacher": "徐國陽",
     "time": "F78-PE[GF]"
   },
@@ -35863,7 +35839,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "江竹偉",
     "time": "F78-PE[GF]"
   },
@@ -35875,7 +35851,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "洪沛綺",
     "time": "M34-PE[GF]"
   },
@@ -35887,7 +35863,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "42",
     "teacher": "待聘",
     "time": "M34-PE[GF]"
   },
@@ -35899,7 +35875,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "何胤樓",
     "time": "M34-PE[GF]"
   },
@@ -35911,7 +35887,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "42",
     "teacher": "江竹偉",
     "time": "M34-PE[GF]"
   },
@@ -35923,7 +35899,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "51",
     "teacher": "何胤樓",
     "time": "W12-PE[GF]"
   },
@@ -35935,7 +35911,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "47",
     "teacher": "李建毅",
     "time": "W12-PE[GF]"
   },
@@ -35947,7 +35923,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "49",
     "teacher": "江竹偉",
     "time": "W12-PE[GF]"
   },
@@ -35958,8 +35934,8 @@
     "id": "563009",
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
-    "num_limit": "9999",
-    "reg_num": "0",
+    "num_limit": "0",
+    "reg_num": "45",
     "teacher": "鄭智仁",
     "time": "W12-PE[GF]"
   },
@@ -35983,7 +35959,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "徐國陽",
     "time": "R12-PE[GF]"
   },
@@ -35995,7 +35971,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "51",
     "teacher": "李建毅",
     "time": "R12-PE[GF]"
   },
@@ -36007,7 +35983,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "49",
     "teacher": "江竹偉",
     "time": "M12-PE[GF]"
   },
@@ -36019,7 +35995,7 @@
     "memo": "第一週上課集合地點為體育館籃球場\n\n",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "47",
     "teacher": "留鼎淙",
     "time": "M78-PE[GF]"
   },
@@ -36031,7 +36007,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "50",
     "teacher": "張振興",
     "time": "M78-PE[GF]"
   },
@@ -36043,7 +36019,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "63",
     "teacher": "詹富鈞",
     "time": "F78-PE[GF]"
   },
@@ -36055,7 +36031,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "58",
     "teacher": "待聘",
     "time": "R12-PE[GF]"
   },
@@ -36067,7 +36043,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "55",
     "teacher": "待聘",
     "time": "M12-PE[GF]"
   },
@@ -36079,7 +36055,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "洪沛綺",
     "time": "M12-PE[GF]"
   },
@@ -36091,7 +36067,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "62",
     "teacher": "詹富鈞",
     "time": "M56-PE[GF]"
   },
@@ -36103,7 +36079,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "46",
     "teacher": "留鼎淙",
     "time": "F78-PE[GF]"
   },
@@ -36115,7 +36091,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "48",
     "teacher": "徐國陽",
     "time": "R34-PE[GF]"
   },
@@ -36127,7 +36103,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "50",
     "teacher": "何胤樓",
     "time": "R34-PE[GF]"
   },
@@ -36139,7 +36115,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "58",
     "teacher": "待聘",
     "time": "R34-PE[GF]"
   },
@@ -36151,7 +36127,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "51",
     "teacher": "張振興",
     "time": "M56-PE[GF]"
   },
@@ -36163,7 +36139,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "李建毅",
     "time": "W34-PE[GF]"
   },
@@ -36175,7 +36151,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "江竹偉",
     "time": "W34-PE[GF]"
   },
@@ -36187,7 +36163,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "李建毅",
     "time": "R34-PE[GF]"
   },
@@ -36199,7 +36175,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "詹富鈞",
     "time": "F56-PE[GF]"
   },
@@ -36211,7 +36187,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "留鼎淙",
     "time": "M56-PE[GF]"
   },
@@ -36223,7 +36199,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "何胤樓",
     "time": "R12-PE[GF]"
   },
@@ -37399,7 +37375,7 @@
     "memo": "第一週上課集合地點為山下排球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "47",
     "teacher": "藍于青",
     "time": "M34-PhE[YM]"
   },
@@ -37783,7 +37759,7 @@
     "memo": "大班授課",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "120",
-    "reg_num": "0",
+    "reg_num": "87",
     "teacher": "余啟哲",
     "time": "M78R34-SA321[GF]"
   },
@@ -37795,7 +37771,7 @@
     "memo": "[English Medium Course]",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "75",
     "teacher": "王賜聖",
     "time": "M78R34-SC106[GF]"
   },
@@ -37807,7 +37783,7 @@
     "memo": "(半導體工程學系)",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "60",
     "teacher": "吳昌鴻",
     "time": "M78R34-SC204[GF]"
   },
@@ -37819,7 +37795,7 @@
     "memo": "(台中一中)",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "38",
     "teacher": "林武雄",
     "time": "M78R34-SC105[GF]"
   },
@@ -37831,7 +37807,7 @@
     "memo": "[English Medium Course]",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "59",
     "teacher": "科特林",
     "time": "M78R34-SC152[GF]"
   },
@@ -37843,7 +37819,7 @@
     "memo": "",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "58",
     "teacher": "黃柏鈞",
     "time": "M78R34-SC110[GF]"
   },
@@ -37855,7 +37831,7 @@
     "memo": "",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "蔡秉軒",
     "time": "M78R34-SC206[GF]"
   },
@@ -37867,7 +37843,7 @@
     "memo": "(大班授課，電機系優先)",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "150",
-    "reg_num": "0",
+    "reg_num": "139",
     "teacher": "呂楊凱",
     "time": "M78R34-ED219[GF]"
   },
@@ -37879,7 +37855,7 @@
     "memo": "(大班授課)",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "120",
-    "reg_num": "0",
+    "reg_num": "111",
     "teacher": "呂楊凱",
     "time": "T34F56-SA321[GF]"
   },
@@ -37891,7 +37867,7 @@
     "memo": "[English Medium Course]",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "80",
-    "reg_num": "0",
+    "reg_num": "70",
     "teacher": "林晉宏",
     "time": "T34F56-SC106[GF]"
   },
@@ -37903,7 +37879,7 @@
     "memo": "(應用數學系)",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "52",
     "teacher": "王國仲",
     "time": "T34F56-SC105[GF]"
   },
@@ -37915,7 +37891,7 @@
     "memo": "",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "61",
     "teacher": "翁志文",
     "time": "T34F56-SC206[GF]"
   },
@@ -37927,7 +37903,7 @@
     "memo": "(大班授課)",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "46",
     "teacher": "余啟哲",
     "time": "T34F56-SA320[GF]"
   },
@@ -37939,7 +37915,7 @@
     "memo": "[English Medium Course]",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "47",
     "teacher": "芮天松",
     "time": "T34F56-SC152[GF]"
   },
@@ -37951,7 +37927,7 @@
     "memo": "[English Medium Course]",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "60",
     "teacher": "千野由喜",
     "time": "T34F56-SC109[GF]"
   },
@@ -37963,7 +37939,7 @@
     "memo": "",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "63",
     "teacher": "方向",
     "time": "T34F56-SC204[GF]"
   },
@@ -37975,7 +37951,7 @@
     "memo": "",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "63",
     "teacher": "張書銘",
     "time": "T34F56-SC201[GF]"
   },
@@ -37987,7 +37963,7 @@
     "memo": "",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "60",
     "teacher": "林奕亘",
     "time": "T34F56-SC151[GF]"
   },
@@ -37999,7 +37975,7 @@
     "memo": "",
     "name": "微積分學而班理論組(二) Honor Calculus Problem Solving Session (II)",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "48",
     "teacher": "王國仲",
     "time": "Fn-SA213[GF],Fn-SA214[GF],Fn-SA215[GF]"
   },
@@ -38011,7 +37987,7 @@
     "memo": "(限管科系與資財系財金組)",
     "name": "微積分乙(二) Calculus B (II)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "65",
     "teacher": "洪慧念",
     "time": "T34-,F56-A304[GF]"
   },
@@ -38622,7 +38598,7 @@
     "id": "569001",
     "memo": "限大二以上。",
     "name": "跨領域企業碳中和與ESG培力 Cross-disciplinary Corporate Carbon Neutrality and ESG Empowerment.",
-    "num_limit": "56",
+    "num_limit": "48",
     "reg_num": "0",
     "teacher": "高正忠",
     "time": "T34-A202[GF]"
@@ -38996,7 +38972,7 @@
     "name": "藝文賞析教育 Arts Appreciation Education",
     "num_limit": "0",
     "reg_num": "0",
-    "teacher": "",
+    "teacher": "藝文中心",
     "time": ""
   },
   "1152_575001": {
@@ -39008,7 +38984,7 @@
     "name": "藝文賞析教育 Arts Appreciation Education",
     "num_limit": "0",
     "reg_num": "0",
-    "teacher": "",
+    "teacher": "藝文中心",
     "time": ""
   },
   "1152_579000": {
@@ -39654,7 +39630,7 @@
     "id": "638500",
     "memo": "建議修課學生已修畢光電學院光電實驗課程，上課教室R219",
     "name": "光電元件特性分析 Optoelectronic devices characteristics analyzation",
-    "num_limit": "9999",
+    "num_limit": "12",
     "reg_num": "0",
     "teacher": "尤信介",
     "time": "T567-"

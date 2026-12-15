@@ -6388,7 +6388,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "113813",
-    "memo": "本課程上課地點為陽明校區，開放陽明校區大學部學生選課，並認列為領域課程(通識)。醫學系與智慧健康照護跨域學程可認列為\"醫學人文與倫理領域-醫學人文類\"，但僅能在\"醫學人文與倫理領域\"與\"通識領域\"學分中擇一計算，若欲計算通識學分，請至領域課程中選修本課。",
+    "memo": "醫學院脩遠課程，全校大學部學生修讀皆可計入核心(通識)學分，類別為領域課程-個人、社會與文化。醫學系與智慧健康照護跨域學程可認列為\"醫學人文與倫理領域-醫學人文類\"，但僅能在\"醫學人文與倫理領域\"與\"核心(通識)\"學分中擇一計算，若欲計算通識學分，請至核心課程(領域課程)中選修本課。",
     "name": "如果心理健康是重要的 Mental Health Matters",
     "num_limit": "25",
     "reg_num": "0",
@@ -14435,18 +14435,6 @@
     "teacher": "楊小濱",
     "time": "R56-"
   },
-  "1152_161004": {
-    "code": "GECE00489",
-    "credit": "2.00",
-    "hours": "2.00",
-    "id": "161004",
-    "memo": "",
-    "name": "臺灣當代社會經濟議題 The Social and Economy Issues in Contemporary Taiwan",
-    "num_limit": "35",
-    "reg_num": "0",
-    "teacher": "謝斐宇",
-    "time": "R56-"
-  },
   "1152_161005": {
     "code": "GECE00390",
     "credit": "2.00",
@@ -14610,7 +14598,7 @@
     "id": "161018",
     "memo": "",
     "name": "比較東西方自然哲學與古醫學觀 Comparison of Eastern & Western Natural Philosophy and View of Ancient Medicine",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "陳方佩、張清貿、張晋賢、楊仁鄰、吳大鵬、陳致光",
     "time": "T34-YT202[YM]"
@@ -14622,7 +14610,7 @@
     "id": "161019",
     "memo": "",
     "name": "經濟學 Economics",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "蒲正筠、周穎政",
     "time": "R34-YT104[YM]"
@@ -14648,7 +14636,7 @@
     "name": "個人理財：做自己一生的財務顧問 Personal Finance: Becoming Your Own Lifelong Financial Advisor",
     "num_limit": "0",
     "reg_num": "0",
-    "teacher": "",
+    "teacher": "待聘",
     "time": "T34-YT206[YM]"
   },
   "1152_161023": {
@@ -14658,7 +14646,7 @@
     "id": "161023",
     "memo": "",
     "name": "哲學概論 Introduction to Philosophy",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "鄭凱元",
     "time": "R34-YT202[YM]"
@@ -14670,7 +14658,7 @@
     "id": "161024",
     "memo": "1.[English Medium Course]\n2.僅在北投陽明校區授課。\n3.限大學部選修。",
     "name": "瑜珈：從歷史到現代實踐 Yoga: From History to Modern Practice",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "Paloma Valeria Muñoz Gómez",
     "time": "W9a-YX503[YM]"
@@ -14682,7 +14670,7 @@
     "id": "161025",
     "memo": "",
     "name": "心靈哲學：身心 Philosophy of Mind and Cognition: Mind and Body",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "游尚愷",
     "time": "R34-YT205[YM]"
@@ -14694,7 +14682,7 @@
     "id": "161026",
     "memo": "",
     "name": "香港電影導論 Introduction to Hong Kong Cinema",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "王潔瑩",
     "time": "T56-YX502[YM]"
@@ -14958,10 +14946,22 @@
     "id": "161048",
     "memo": "",
     "name": "歷史與現代世界 History and the Modern World",
-    "num_limit": "0",
+    "num_limit": "35",
     "reg_num": "0",
     "teacher": "王文基",
     "time": "R12-YT104[YM]"
+  },
+  "1152_161049": {
+    "code": "GECE00489",
+    "credit": "2.00",
+    "hours": "2.00",
+    "id": "161049",
+    "memo": "",
+    "name": "臺灣當代社會經濟議題 The Social and Economy Issues in Contemporary Taiwan",
+    "num_limit": "35",
+    "reg_num": "0",
+    "teacher": "謝斐宇",
+    "time": "R56-"
   },
   "1152_162000": {
     "code": "GELT10008",
@@ -16686,7 +16686,7 @@
     "id": "410022",
     "memo": "",
     "name": "服務學習(一) Service Learning I",
-    "num_limit": "70",
+    "num_limit": "9999",
     "reg_num": "82",
     "teacher": "陳文亮、謝仁俊、林奇宏、吳妍華",
     "time": "Wab-SC109[GF]"
@@ -20435,6 +20435,18 @@
     "teacher": "楊博凱",
     "time": "W234-EC330[GF]"
   },
+  "1152_515621": {
+    "code": "CSCS20046",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "515621",
+    "memo": "主開三年級，外系生請於開學後選課階段網路選課",
+    "name": "軟體工程概論 Introduction to Software Engineering",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "許懷中",
+    "time": "M34-EC022[GF]"
+  },
   "1152_516100": {
     "code": "ENME10004",
     "credit": "3.00",
@@ -21382,18 +21394,6 @@
     "reg_num": "0",
     "teacher": "韋光華",
     "time": "T34R4-EF202[GF]"
-  },
-  "1152_516316": {
-    "code": "ENMS20016",
-    "credit": "1.00",
-    "hours": "1.00",
-    "id": "516316",
-    "memo": "1.第一~第三階段限材料系加選 2.開學後才開放外系或外校加選",
-    "name": "循環材料與永續發展評估 Introduction to Circular Materials and Sustainable Development",
-    "num_limit": "60",
-    "reg_num": "0",
-    "teacher": "黃爾文",
-    "time": "R3-EF202[GF]"
   },
   "1152_516400": {
     "code": "AATF00001",
@@ -22578,7 +22578,7 @@
     "id": "517401",
     "memo": "限工工系",
     "name": "工作研究 Work Study",
-    "num_limit": "70",
+    "num_limit": "60",
     "reg_num": "65",
     "teacher": "陳文智",
     "time": "M567-MB506[GF]"
@@ -22602,7 +22602,7 @@
     "id": "517403",
     "memo": "限工工系",
     "name": "設施規劃 Facility Planning",
-    "num_limit": "70",
+    "num_limit": "60",
     "reg_num": "56",
     "teacher": "陳文智",
     "time": "R567-MB506[GF]"
@@ -26848,7 +26848,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "535505",
-    "memo": "[English Medium Course]資訊學院優先(不開放在職專班網路選課)。1.博士班資格考考核科目。",
+    "memo": "資訊學院優先(不開放在職專班網路選課)。1.博士班資格考考核科目。",
     "name": "編譯器設計 Complier Design",
     "num_limit": "85",
     "reg_num": "0",
@@ -27114,7 +27114,7 @@
     "id": "535603",
     "memo": "資訊學院優先(不開放在職專班網路選課)。1.博士班資格考考核科目。2.資安所必選修課程。3.請依各所入學年度之修業要點選課。",
     "name": "網路程式設計 Network Programming",
-    "num_limit": "130",
+    "num_limit": "9999",
     "reg_num": "0",
     "teacher": "吳毅成",
     "time": "Rabc-EC122[GF]"
@@ -27137,7 +27137,7 @@
     "hours": "3.00",
     "id": "535605",
     "memo": "資訊學院優先(不開放在職專班網路選課);",
-    "name": "物聯網軟體基地台設計與實作 Design and Implementation of Soft-Defined PHY for LTE eNB and IoT Applications",
+    "name": "物聯網軟體基地台設計與實作 Design and Implementation of software define gNB for IOT applications ",
     "num_limit": "25",
     "reg_num": "0",
     "teacher": "許騰尹",
@@ -28472,7 +28472,7 @@
     "name": "書報討論 Seminar",
     "num_limit": "200",
     "reg_num": "0",
-    "teacher": "材料系",
+    "teacher": "黃爾文",
     "time": "W56-EF104[GF]"
   },
   "1152_536301": {
@@ -30774,7 +30774,7 @@
     "id": "537802",
     "memo": "[English Medium Course]，限科管所",
     "name": "科技創新管理理論與實務 Technology Innovation Management-Theory and Practice",
-    "num_limit": "12",
+    "num_limit": "10",
     "reg_num": "0",
     "teacher": "陳詩欣",
     "time": "Mn56-A722[GF]"
@@ -32010,7 +32010,7 @@
     "id": "555001",
     "memo": "電信組；限陽明交大在職專班學生選修",
     "name": "通訊系統電腦模擬 Computer Simulation of Communication Systems",
-    "num_limit": "9999",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "吳卓諭",
     "time": "Wabc-"
@@ -32068,7 +32068,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "555006",
-    "memo": "學期共3次課程，上課日暫訂為5/22(六)，詳細上課時間請留意專班網頁公告；限電機/資訊專班學生選修",
+    "memo": "學期共3次課程，上課日暫訂為5/29(六)，詳細上課時間請留意專班網頁公告；限電機/資訊專班學生選修",
     "name": "專題研討 Seminars",
     "num_limit": "9999",
     "reg_num": "0",
@@ -33030,7 +33030,7 @@
     "id": "557807",
     "memo": "",
     "name": "人工智慧跨域素養之永續創新治理 Interdisciplinary AI-Oriented Literacy and Sustainable Innovation Governance",
-    "num_limit": "9999",
+    "num_limit": "25",
     "reg_num": "0",
     "teacher": "陳詩欣、徐肇聰",
     "time": "U5678-A722[GF]"
@@ -42028,7 +42028,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "910160",
-    "memo": "全組，通識選修-自然領域，上課地點：國防大學理工學院。調整授課教師為：葉宗翰。調整上課時間為：W67。",
+    "memo": "限大一至大三全組(無開放大四學生選修)，通識選修-自然領域，上課地點：國防大學理工學院",
     "name": "生命科學與生命教育   Life Sciences and Education",
     "num_limit": "9999",
     "reg_num": "0",

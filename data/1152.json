@@ -2491,7 +2491,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "骨骼關節學 Orthopedics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "吳博貴、蔣恩榮、周伯鑫、王世典、張維寧、王榮磻、陳昭銘、黃意超、王建順、王致又、陳昆暉、蔡尚聞、姚又誠、奉季光、林育寬、白馥源、江昭慶、蘇宇平、陳正豐",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2503,7 +2503,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "免疫病學 Clinical Immunology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "陳明翰、龔彥穎、蔡長祐、張德明、陳怡行、廖顯宗、謝祖怡、陳瑋昇、陳信華、賴建志、孫易暄、曹彥博、蔡弘正",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2515,7 +2515,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "傳染病學 Infectious Disease",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "林邑璁、李欣蓉、黃祥芬、陳昕白、吳冠陞、陳夙容、巫炳峰、王建淳、莊茜、許仁毓、徐靖浩、何玉倩、劉思妤",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2527,7 +2527,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "腎臟學 Nephrology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "林志慶、楊智宇、黎思源、唐德成、林堯彬、劉宏祥、李國華、陳範宇、程子珩、曾偉誠",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2539,7 +2539,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "泌尿學 Urology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "黃志賢、黃奕燊、林登龍、陳光國、張心湜、邱文祥、林志杰、范玉華、賴姿妤、魏子鈞、許自翔、黃子豪、陳人傑、顧明軒、黃逸修、鍾孝仁",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2551,7 +2551,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "血液學 Hematology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "蕭樑材、劉嘉仁、高志平、劉耀中、簡聖軒、王浩元、柯博伸、林庭安、蔡淳光、許德麟",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2563,7 +2563,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "醫學腫瘤學 Medical Oncology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "劉峻宇、陳志丞、陳博明、鄧豪偉、陳明晃、楊慕華、姜乃榕、趙大中、洪逸平、陳三奇、陳天華、吳紋綺、唐振育、吳佳穎",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2575,7 +2575,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "影像診斷學 Diagnostic Radiology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "凌憬峯、沈書慧、邱宏仁、吳宏達、吳慶蘭",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2587,7 +2587,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "放射治療學 Radiation Therapy",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "劉裕明、吳元宏、賴姿妤、楊婉琴",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2599,7 +2599,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "核子醫學 Nuclear Medicine",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "王昱豐、胡蓮欣、李哲皓",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2611,7 +2611,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "復健醫學 Physical Medicine & Rehabilitation",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "高崇蘭、蔡泊意、孫淑芬、程遠揚、王建智、劉鼎浩",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -2635,7 +2635,7 @@
     "memo": "",
     "name": "基礎臨床技能訓練課程(二) Basic clinical skills (BCS) training(II)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "楊盈盈、李懿宬、梁仁峯、黃孝先、胡永信、徐迺維、黃祥芬、李沛璋、廖顯宗、黃加璋、許敦韋、袁維新、林志遠、賴至柔、郭昭宏、趙勻廷、陳偉華、陳明正、王維庭、黃偉杰、許立翰、李岡龍、盧雅雯、陳瑞裕、賴昱維、曾麒龍、徐維良、阮志翰、張天恩、蕭丞皓、沈佳儀、吳政億、林靖才、沈曉津、張綜顯、林天韻、游金輝、凌郁翔、陳柏宇、傅苡倉、黃兆蘭、陳正豐、羅永鴻、黃竣暘、江起陸、陳威志、曾偉誠",
     "time": "R5678-YX216[YM]"
   },
@@ -2647,7 +2647,7 @@
     "memo": "",
     "name": "導師時間 Class Meeting",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "楊智傑、楊懷哲、陳政育、楊令瑀、黃志賢、張佩靖、范佩貞、曾炳輝、嵇達德、蔡明翰、吳芬芬、劉文勝、黃駿豐、林秉熙、陳信彰、熊偉、鄭涵方、張鴻猷",
     "time": "SaUa-YT002[YM]"
   },
@@ -5923,7 +5923,7 @@
     "memo": "必修: (限)醫學系二年級A、B 必修\n選修: 中醫系一年級、牙醫系一年級",
     "name": "基礎人體結構學 Fundamental Human Anatomical Structure",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "107",
     "teacher": "傅毓秀、侯珮珊、李學德、蔡佩君、郭曉縈、蔣偉程",
     "time": "T9-YX216[YM]"
   },
@@ -6007,7 +6007,7 @@
     "memo": "請參照PBL整合課程行事曆【合班：醫四A、醫四B、醫四A(B組)】",
     "name": "藥理學 Pharmacology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "王湘翠、吳昭慶、李新城、黃自強、兵岳忻、陳斯婷、廖皎君、張豫立、林妏霙、陳聿歆",
     "time": "M12345678T1234W123456R1234F12345678-YT002[YM]"
   },
@@ -6115,7 +6115,7 @@
     "memo": "",
     "name": "病理學 Pathology",
     "num_limit": "160",
-    "reg_num": "0",
+    "reg_num": "157",
     "teacher": "杭仁釩、林士堯、楊靜芬、張富邦、林宇勛、張心怡、張佳平",
     "time": "T5678-YT002[YM]"
   },
@@ -6127,7 +6127,7 @@
     "memo": "",
     "name": "病理學實驗 Pathology Laboratory",
     "num_limit": "160",
-    "reg_num": "0",
+    "reg_num": "157",
     "teacher": "杭仁釩、李芬瑤、劉雯玲",
     "time": "T5678-YT002[YM]"
   },
@@ -6139,7 +6139,7 @@
     "memo": "",
     "name": "細胞診斷學 Diagnostic Cytology",
     "num_limit": "35",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "杭仁釩、郭盈汝、林士傑、林宇勛、高子航、張佳平",
     "time": "R5-YT305[YM]"
   },
@@ -6223,7 +6223,7 @@
     "memo": "限醫學系四年級, 請參照PBL整合課程行事曆",
     "name": "外科學概論 Basic Surgery",
     "num_limit": "149",
-    "reg_num": "0",
+    "reg_num": "133",
     "teacher": "張世慶、蔡宜芳、王心儀、藍苑慈、王鑑瀛、林釀呈、陳正彥、林宏鑫、陳世欽、宮慶雲",
     "time": "M12345678T34W123456R1234F12345678-YT002[YM]"
   },
@@ -6486,7 +6486,7 @@
     "id": "113907",
     "memo": "",
     "name": "中醫藥物學(二) Chinese Materia Medica (II)",
-    "num_limit": "40",
+    "num_limit": "29",
     "reg_num": "0",
     "teacher": "蔡東湖、許中華、彭溫雅、莊武璋",
     "time": "T234-YK912[YM],T234-YK914[YM],T234-YR101[YM]"
@@ -6582,7 +6582,7 @@
     "id": "113915",
     "memo": "",
     "name": "中醫方劑學(二) Chinese Medicine Prescriptions (II)",
-    "num_limit": "9999",
+    "num_limit": "25",
     "reg_num": "0",
     "teacher": "彭溫雅",
     "time": "F34-YK912[YM]"
@@ -6606,7 +6606,7 @@
     "id": "113917",
     "memo": "",
     "name": "金匱要略導讀 Theory of Chin-Kuei",
-    "num_limit": "9999",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "陳柏勳、洪裕強、陳朝宗、黃伯瑜、廖麗蘭、林舜穀、邱榮鵬、陳建宏",
     "time": "R56-YK916[YM]"
@@ -6618,7 +6618,7 @@
     "id": "113918",
     "memo": "本課程有2堂課程將於2027/03/15（一）、2027/05/17（一）進行，請大家注意日期喔，謝謝",
     "name": "中醫家庭及社會醫學 Family and Community Medicine in Traditional Chinese Medicine",
-    "num_limit": "9999",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "林舜穀、蔡一成",
     "time": "F12-YK912[YM]"
@@ -6630,7 +6630,7 @@
     "id": "113919",
     "memo": "",
     "name": "人工智慧概論 Introduction to Artificial Intelligence",
-    "num_limit": "9999",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "曾意儒",
     "time": "M56-YL401[YM]"
@@ -6642,7 +6642,7 @@
     "id": "113920",
     "memo": "",
     "name": "人工智慧醫療與照護 Artificial Intelligence in Medical Care and Treatment",
-    "num_limit": "9999",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "蘇家玉",
     "time": "M34-YL403[YM]"
@@ -6652,7 +6652,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "114000",
-    "memo": "1.上課時間：週四16:30-18:20\n2.本課程採遠距授課。\n3.線上連結：https://meet.google.com/uzt-zxtk-ixp\n4. 課綱中有「◎」符號標註之三週課程(5/6、5/13、5/20)，將擇定其中一週四的12:00-17:00於關渡醫院與關渡學苑進行「實體」課程講授與參訪，上課前另行通知授課與參訪時間，請修課同學留意自身修課情形是否可以配合。該三週不需於週四16:30-18:20上線上課。",
+    "memo": "1.上課時間：每週四16:30-18:20\n2.本課程採遠距授課。\n3.線上連結：https://meet.google.com/vim-nbrm-mff\n4. 課綱中有「◎」符號標註之三週課程(5/6、5/13、5/20)，將擇定其中一週四的12:00-17:00於關渡醫院與關渡學苑進行「實體」課程講授與參訪，上課前另行通知授課與參訪時間，請修課同學留意自身修課情形是否可以配合。該三週不需於週四16:30-18:20上線上課。",
     "name": "高齡整合照護理論與實踐 Holistically Integrated Geriatric Care: Theoretical and Practical Approach",
     "num_limit": "30",
     "reg_num": "0",
@@ -6664,7 +6664,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "114001",
-    "memo": "1.上課時間：週二16:30-18:20\n2.本課程採遠距授課。\n3.線上連結：https://meet.google.com/mft-gknd-fgc",
+    "memo": "1.上課時間：每週二16:30-18:20\n2.本課程採遠距授課。\n3.線上連結：https://meet.google.com/wxh-dhjs-iev",
     "name": "高齡科技應用 Integrated Elderly Care and the Application of Technology",
     "num_limit": "30",
     "reg_num": "0",
@@ -8049,7 +8049,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "王致又",
-    "time": "F56-YR105[YM]"
+    "time": "T34-YR102[YM]"
   },
   "1152_130606": {
     "code": "MDTM30018",
@@ -9030,7 +9030,7 @@
     "id": "131112",
     "memo": "",
     "name": "腦疾病的分子透視 The Molecular Vision of Brain Diseases",
-    "num_limit": "20",
+    "num_limit": "15",
     "reg_num": "0",
     "teacher": "張家祥",
     "time": "F34-YL839[YM]"
@@ -9693,7 +9693,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "黃何雄",
-    "time": "W56-YD415[YM]"
+    "time": "R67-YD302[YM]"
   },
   "1152_131700": {
     "code": "NSCN30054",
@@ -12328,7 +12328,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "133100",
-    "memo": "1.僅陽明校區實體授課。\n2.授課時間：14:00-17:00",
+    "memo": "1.僅陽明校區實體授課。\n2.授課時間：14:00-17:00\n3.本課程僅開放本所碩士一、二年級學生。其他學生如需修讀本課程以獲得畢業學分或旁聽者，請直接聯絡授課教師，取得授課教師同意後始得修課或旁聽。This course is open to IPMC’s first- and second-year Master's students. Other students who would like to take the course for credit or audit should contact the instructor directly and obtain the instructor’s permission to take or audit the course.",
     "name": "製造人：Hacking 的迴圈效應與人的分類 Making Up People: Hacking on Looping Effects and the Classification of Human Beings",
     "num_limit": "9999",
     "reg_num": "0",
@@ -12352,7 +12352,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "133102",
-    "memo": "[English Medium Course]",
+    "memo": "1. [English Medium Course]\n2. 限未修過此門課程學生修讀(Enrollment is restricted to students who have not previously taken this course)。\n3. 不允許旁聽(No auditing)。",
     "name": "質性研究方法導論 Introduction to Qualitative Research Methods",
     "num_limit": "9999",
     "reg_num": "0",
@@ -12388,7 +12388,7 @@
     "credit": "1.00",
     "hours": "2.00",
     "id": "133105",
-    "memo": "[English Medium Course]",
+    "memo": "1.[English Medium Course]\n2.限未修過此門課程學生修讀。Enrollment is restricted to students who have not previously taken this course.",
     "name": "哲學專題討論(二) Seminar in Philosophy II",
     "num_limit": "9999",
     "reg_num": "0",
@@ -14156,7 +14156,7 @@
     "name": "健康資訊科技實習 Health technology Practice",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "侯宜菁、李亭亭",
+    "teacher": "李亭亭",
     "time": "W12345678-"
   },
   "1152_150201": {
@@ -14395,7 +14395,7 @@
     "memo": "限醫學系，計入核心領域課程學分(個人、社會與文化領域)，每學期將由系統帶入修課學生，請勿隨意退課。",
     "name": "普通心理學 General Psychology",
     "num_limit": "0",
-    "reg_num": "58",
+    "reg_num": "59",
     "teacher": "蔡欣融",
     "time": "T34-YX216[YM]"
   },
@@ -14404,7 +14404,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "161001",
-    "memo": "",
+    "memo": "1.中央研究院人文講座課程，中央研究院社會學研究所江彥生特聘研究員主持授課。2.115-2學期採行線上教學。3.依中央研究院行事曆，115-2學期(春季班)以2027/02/25為第一周開始上課，課程維持16+2週，採行線上教學至2027/06/24止。4.依課務組選課期程逐階調整課程限修人數。",
     "name": "群策與人工智慧 Group Decision Making in the AI era",
     "num_limit": "35",
     "reg_num": "0",
@@ -14416,7 +14416,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "161002",
-    "memo": "",
+    "memo": "1.中央研究院人文講座課程，中央研究院中國文哲研究所林維杰研究員主持授課。2.115-2學期採行線上教學。3.依中央研究院行事曆，115-2學期(春季班)以2027/02/25為第一周開始上課，課程維持16+2週，採行線上教學至2027/06/24止。4.依課務組選課期程逐階調整課程限修人數。",
     "name": "符號與想像 Symbol and Imagination",
     "num_limit": "35",
     "reg_num": "0",
@@ -14428,7 +14428,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "161003",
-    "memo": "",
+    "memo": "1.中央研究院人文講座課程，中央研究院中國文哲研究所楊小濱研究員主持授課。2.115-2學期採行線上教學。3.依中央研究院行事曆，115-2學期(春季班)以2027/02/25為第一周開始上課，課程維持16+2週，採行線上教學至2027/06/24止。4.依課務組選課期程逐階調整課程限修人數。",
     "name": "臺灣藝術電影賞析 Appreciation and Analysis of Taiwan Art Cinema",
     "num_limit": "35",
     "reg_num": "0",
@@ -14440,7 +14440,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "161005",
-    "memo": "",
+    "memo": "1.中央研究院人文講座課程，中央研究院歷史語言研究所李尚仁研究員主持授課。2.115-2學期採行線上教學。3.依中央研究院行事曆，115-2學期(春季班)以2027/02/25為第一周開始上課，課程維持16+2週，採行線上教學至2027/06/24止。4.依課務組選課期程逐階調整課程限修人數。",
     "name": "西方醫學史 History of Western Medicine",
     "num_limit": "35",
     "reg_num": "0",
@@ -14452,7 +14452,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "161006",
-    "memo": "",
+    "memo": "1.中央研究院人文講座課程，中央研究院臺灣史研究所林玉茹研究員主持授課。2.115-2學期採行線上教學。3.依中央研究院行事曆，115-2學期(春季班)以2027/02/25為第一周開始上課，課程維持16+2週，採行線上教學至2027/06/24止。4.依課務組選課期程逐階調整課程限修人數。",
     "name": "臺灣海洋文化的建構 The Construction of Maritime Culture in Taiwan",
     "num_limit": "35",
     "reg_num": "0",
@@ -14464,7 +14464,7 @@
     "credit": "1.00",
     "hours": "1.00",
     "id": "161007",
-    "memo": "",
+    "memo": "1.中央研究院巨人的肩膀系列課程，中研院歷史語言研究所李尚仁研究員主持授課。 2.2.依中央研究院行事曆，115-2學期(春季班)以2027/02/25為第一周開始上課，課程維持16+2週，採行線上教學至2027/06/24止。 3.隔週上課，每次上課兩小時。 4.課程不開放加簽。5.依課務組選課期程逐階調整課程限修人數。",
     "name": "巨人的肩膀：規則及其不滿 The guidance of career planning by academic masters：Rules and Their Exceptions",
     "num_limit": "8",
     "reg_num": "0",
@@ -14476,7 +14476,7 @@
     "credit": "1.00",
     "hours": "1.00",
     "id": "161008",
-    "memo": "",
+    "memo": "1.中央研究院巨人的肩膀系列課程，中研院中國文哲研究所陳瑋芬研究員主持授課。 2.2.依中央研究院行事曆，115-2學期(春季班)以2027/02/25為第一周開始上課，課程維持16+2週，採行線上教學至2027/06/24止。 3.隔週上課，每次上課兩小時。 4.課程不開放加簽。5.依課務組選課期程逐階調整課程限修人數。",
     "name": "巨人的肩膀：文明的光與影 The guidance of career planning by academic masters：The light and shadow of Civilization",
     "num_limit": "8",
     "reg_num": "0",
@@ -14622,7 +14622,7 @@
     "id": "161021",
     "memo": "",
     "name": "課．城市：走進唭哩岸－八仙圳與聚落 From Campus to City: Walk Into Qilian - “Baxian Irrigation Canal and Settlement”",
-    "num_limit": "0",
+    "num_limit": "20",
     "reg_num": "0",
     "teacher": "張立鴻",
     "time": "R34-HH201[YM]"
@@ -14956,12 +14956,36 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "161049",
-    "memo": "",
+    "memo": "1.中央研究院人文講座課程，中央研究院社會學研究所謝斐宇副研究員主持授課。2.115-2學期採行線上教學。3.依中央研究院行事曆，115-2學期(春季班)以2027/02/25為第一周開始上課，課程維持16+2週，採行線上教學至2027/06/24止。4.依課務組選課期程逐階調整課程限修人數。",
     "name": "臺灣當代社會經濟議題 The Social and Economy Issues in Contemporary Taiwan",
     "num_limit": "35",
     "reg_num": "0",
     "teacher": "謝斐宇",
     "time": "R56-"
+  },
+  "1152_161050": {
+    "code": "GECE00490",
+    "credit": "2.00",
+    "hours": "2.00",
+    "id": "161050",
+    "memo": "",
+    "name": "跨世代肢體開發探索 Intergenerational Movement Exploration and Improvisation",
+    "num_limit": "0",
+    "reg_num": "0",
+    "teacher": "李雪楨、方秀慈",
+    "time": "R56-YB101[YM]"
+  },
+  "1152_161051": {
+    "code": "GECE00465",
+    "credit": "1.00",
+    "hours": "1.00",
+    "id": "161051",
+    "memo": "",
+    "name": "社區關懷訪視與溝通技巧 Communication Skills for Community Visits",
+    "num_limit": "0",
+    "reg_num": "0",
+    "teacher": "李雪楨、劉依珍、廖延芳",
+    "time": "T34-YT103[YM]"
   },
   "1152_162000": {
     "code": "GELT10008",
@@ -19984,7 +20008,7 @@
     "credit": "1.00",
     "hours": "3.00",
     "id": "515417",
-    "memo": "由專題指導老師約定討論時間及地點",
+    "memo": "1.由專題指導老師約定討論時間及地點 2.限跨域生修課, 跨域生必修",
     "name": "光電跨域專題(二) X-Photonics Project(II)",
     "num_limit": "9999",
     "reg_num": "0",
@@ -20011,7 +20035,7 @@
     "memo": "主開：一年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課。1. 本系生優先權順序：1年級，4年級，3年級，2年級。依核心課程修習辦法第三條規定，學生修習外系開設的課程若與所屬學系必/選修課程相近，不得採計為核心學分。",
     "name": "離散數學 Discrete Mathematics",
     "num_limit": "110",
-    "reg_num": "0",
+    "reg_num": "96",
     "teacher": "楊武",
     "time": "M34R7-EC114[GF]"
   },
@@ -20023,7 +20047,7 @@
     "memo": "主開：一年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課。1.本系生優先權順序：1年級，4年級，3年級，2年級 。依核心課程修習辦法第三條規定，學生修習外系開設的課程若與所屬學系必/選修課程相近，不得採計為核心學分。",
     "name": "離散數學 Discrete Mathematics",
     "num_limit": "110",
-    "reg_num": "0",
+    "reg_num": "97",
     "teacher": "林政寬",
     "time": "M34R7-EC122[GF]"
   },
@@ -20034,8 +20058,8 @@
     "id": "515502",
     "memo": "[English Medium Course]主開：一年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課 。1.本系生優先權順序：1年級，4年級，3年級，2年級。",
     "name": "數位電路設計 Digital Circuit Design",
-    "num_limit": "118",
-    "reg_num": "0",
+    "num_limit": "110",
+    "reg_num": "93",
     "teacher": "蔡淳仁",
     "time": "W34F7-EC114[GF]"
   },
@@ -20046,8 +20070,8 @@
     "id": "515503",
     "memo": "[English Medium Course]主開：一年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課 。1.本系生優先權順序：1年級，4年級，3年級，2年級。",
     "name": "數位電路設計 Digital Circuit Design",
-    "num_limit": "118",
-    "reg_num": "0",
+    "num_limit": "110",
+    "reg_num": "100",
     "teacher": "范倫達",
     "time": "W34F7-ED117[GF]"
   },
@@ -20059,7 +20083,7 @@
     "memo": "[English Medium Course]主開：一年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課。1.本系生優先權順序：1年級，4年級，3年級，2年級 。2.課程時段Rabc 上課教室:EC315、EC316、EC324",
     "name": "資料結構與物件導向程式設計 Data Structures and Object-oriented Programming",
     "num_limit": "118",
-    "reg_num": "0",
+    "reg_num": "99",
     "teacher": "魏佑霖",
     "time": "M56R2-EC022[GF],Rabc-EC315[GF],Rabc-EC316[GF],Rabc-EC324[GF]"
   },
@@ -20071,7 +20095,7 @@
     "memo": "[English Medium Course]主開：一年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課。1.本系生優先權順序：1年級，4年級，3年級，2年級 。2.課程時段Tabc 上課教室：EC315、EC316、EC324。",
     "name": "資料結構與物件導向程式設計 Data Structures and Object-oriented Programming",
     "num_limit": "118",
-    "reg_num": "0",
+    "reg_num": "94",
     "teacher": "陳昱芝",
     "time": "M56R2-EC122[GF],Tabc-EC315[GF],Tabc-EC316[GF],Tabc-EC324[GF]"
   },
@@ -20095,7 +20119,7 @@
     "memo": "[English Medium Course]主開：二年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課。1.本系生優先權順序：2年級，4年級，3年級，1年級。",
     "name": "計算機組織 Computer Organization",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "11",
     "teacher": "張庭榕",
     "time": "M2R56-EC122[GF]"
   },
@@ -20107,7 +20131,7 @@
     "memo": "[English Medium Course]主開：二年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課。1.本系生優先權順序：2年級，4年級，3年級，1年級。",
     "name": "計算機組織 Computer Organization",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "11",
     "teacher": "陳碩漢",
     "time": "M2R56-EC115[GF]"
   },
@@ -20203,7 +20227,7 @@
     "memo": "資工系學生優先選課；本課程實際內容為『程式能力鑑定』考試，及格條件為通過任一次考試，除考試後及另訂定的助教輔導時間外，本課程無實體教學。主開2年級；本系生優先權順序：2年級，4年級，3年級，1年級",
     "name": "基礎程式設計 Basic Programming",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "191",
     "teacher": "吳凱強、洪瑞鴻、顏家珩",
     "time": ""
   },
@@ -20239,7 +20263,7 @@
     "memo": "主開：一年級，其他年級請於第二階段選課初選。1.自101學年度起入學者，學士班一年級學生每學期必修『導師時間』（0學分），需通過2學期始得畢業。",
     "name": "生涯規劃及導師時間 Career Planning and Mentor of Hours",
     "num_limit": "218",
-    "reg_num": "0",
+    "reg_num": "193",
     "teacher": "黃敬群",
     "time": "W78-EC114[GF],W78-EC122[GF]"
   },
@@ -21775,7 +21799,7 @@
     "memo": "",
     "name": "線性代數（二） Linear Algebra (II)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "55",
     "teacher": "吳金典",
     "time": "M56W34-SA321[GF]"
   },
@@ -21787,7 +21811,7 @@
     "memo": "應數系優先",
     "name": "計算機概論（二） Introduction to Computer Science (II)",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "55",
     "teacher": "張書銘",
     "time": "T78R56-SC201[GF]"
   },
@@ -21799,7 +21823,7 @@
     "memo": "",
     "name": "服務學習(二) Service Learning II",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "54",
     "teacher": "王國仲、康明軒",
     "time": "M78-SA223[GF]"
   },
@@ -21811,7 +21835,7 @@
     "memo": "",
     "name": "導師時間 Mentor's Hours",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "55",
     "teacher": "王國仲、吳金典、張書銘",
     "time": "W78-SA321[GF]"
   },
@@ -26735,18 +26759,6 @@
     "teacher": "冉曉雯",
     "time": "T234-CY202[GF]"
   },
-  "1152_535421": {
-    "code": "EEEO30132",
-    "credit": "3.00",
-    "hours": "3.00",
-    "id": "535421",
-    "memo": "",
-    "name": "電控液晶光電元件 Electrically tunable liquid crystal photonic devices",
-    "num_limit": "9999",
-    "reg_num": "0",
-    "teacher": "林怡欣",
-    "time": "R567-EO105[GF]"
-  },
   "1152_535422": {
     "code": "EEEO30131",
     "credit": "3.00",
@@ -27786,7 +27798,7 @@
     "id": "536072",
     "memo": "",
     "name": "電腦輔助光學設計實務 Computer-Aid Optical Design Practice",
-    "num_limit": "40",
+    "num_limit": "15",
     "reg_num": "0",
     "teacher": "方怡欽",
     "time": "W678-EE230[GF]"
@@ -27810,7 +27822,7 @@
     "id": "536074",
     "memo": "",
     "name": "紅外與可見光立方衛星光學系統設計理論與實作 Optical Design Workshop for CubeSat",
-    "num_limit": "60",
+    "num_limit": "15",
     "reg_num": "0",
     "teacher": "方怡欽",
     "time": "F567-EE130[GF]"
@@ -29181,7 +29193,7 @@
     "num_limit": "30",
     "reg_num": "0",
     "teacher": "蘇承芳",
-    "time": "M8T34-SA213[GF]"
+    "time": "M8W56-SA213[GF]"
   },
   "1152_536714": {
     "code": "SCMA30097",
@@ -29214,7 +29226,7 @@
     "id": "536751",
     "memo": "",
     "name": "機器學習的數學基礎 Mathematical foundations of machine learning",
-    "num_limit": "9999",
+    "num_limit": "80",
     "reg_num": "0",
     "teacher": "賴明治、林得勝",
     "time": "M34R34-SA311[GF]"
@@ -29226,7 +29238,7 @@
     "id": "536752",
     "memo": "",
     "name": "機器學習之數學理論專題(二) Special Topics of Mathematical Foundation on Machine Learning II",
-    "num_limit": "9999",
+    "num_limit": "0",
     "reg_num": "0",
     "teacher": "賴明治",
     "time": "F567-SA307[GF]"
@@ -30508,12 +30520,12 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "537607",
-    "memo": "",
+    "memo": "1.本課程於交大校區與陽明校區實體上課。\n2.本課程開放資管所、人機智能與跨域學程、傳播所學生修選。其他系所同學如欲選修可聯絡授課老師。",
     "name": "人工智慧，人類和社會 AI，Human and Society",
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "陳柏安、林映彤、羅仕宇",
-    "time": "W34-MB311[GF]"
+    "time": "W34-MB311[GF],W34-YN118[YM]"
   },
   "1152_537609": {
     "code": "MGIM30058",
@@ -30892,7 +30904,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "537814",
-    "memo": "大學部學生限大三以上且具有以下三種身份其中之一者選修： 創業創新跨域學程、科技管理跨域、陽明校區所有校系 。大學生不開放線上選課權限請寄信給老師schen340@nycu.edu.tw辦理加選",
+    "memo": "大學部學生限大四以上且具有以下三種身份其中之一者選修： 創業創新跨域學程、科技管理跨域、陽明校區所有校系 。大學生不開放線上選課權限請寄信給老師schen340@nycu.edu.tw辦理加選",
     "name": "智慧財產權管理個案與實務 Intellectual Property Management: Case Study and Practice",
     "num_limit": "30",
     "reg_num": "0",
@@ -33628,7 +33640,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "561021",
-    "memo": "1.初選階段限牙醫系學生選修 2.「普通心理學」不接受修讀過「心理學」或「心理學概論」同學修讀 3.選課系統預設(舊制)核心社會,欲採計核心自然請至人學中心書面申請。4.線上選課不開放加簽",
+    "memo": "1.初選階段限中醫系學生選修 2.「普通心理學」不接受修讀過「心理學」或「心理學概論」同學修讀 3.選課系統預設(舊制)核心社會,欲採計核心自然請至人學中心書面申請。4.線上選課不開放加簽",
     "name": "普通心理學 General Psychology",
     "num_limit": "40",
     "reg_num": "0",
@@ -35529,7 +35541,7 @@
     "num_limit": "35",
     "reg_num": "0",
     "teacher": "汪錫麟",
-    "time": "T34-A307[GF]"
+    "time": "T56-A217[GF]"
   },
   "1152_562103": {
     "code": "GELT20010",
@@ -35553,7 +35565,7 @@
     "num_limit": "35",
     "reg_num": "0",
     "teacher": "汪錫麟",
-    "time": "T56-A217[GF]"
+    "time": "T34-A307[GF]"
   },
   "1152_562105": {
     "code": "GELT10012",
@@ -37315,7 +37327,7 @@
     "memo": "第一週上課集合地點為活動中心2樓綜合球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "30",
+    "reg_num": "31",
     "teacher": "曾丸晏",
     "time": "W12-PhE[YM]"
   },
@@ -37989,7 +38001,7 @@
     "num_limit": "9999",
     "reg_num": "65",
     "teacher": "洪慧念",
-    "time": "T34-,F56-A304[GF]"
+    "time": "F56-A304[GF],T34-A309[GF]"
   },
   "1152_564020": {
     "code": "GECS10001",

@@ -2431,7 +2431,7 @@
     "memo": "醫師工程師組導師時間，上課地點視導師安排。",
     "name": "心靈成長(二) Spiritual Growth Ⅱ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "陳麗芬、李博仁",
     "time": "W78-"
   },
@@ -2443,7 +2443,7 @@
     "memo": "醫師工程師組導師時間，上課地點視導師安排。",
     "name": "心靈成長(四) Spiritual Growth Ⅳ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "9",
     "teacher": "李政家、李佳燕",
     "time": "Ryz-"
   },
@@ -2467,7 +2467,7 @@
     "memo": "本課程為醫學系醫師工程師組大二必修課程，開放電機系丙組學生選修。\n修課規定及辦理事項：\n1.限已修畢「醫師工程師專題研究（一）」者。\n2.請自行洽詢專題研究指導老師，取得同意後，於 1/27前填寫專題題目調查表:https://forms.gle/YFkpAUhW4k9fC5ij7。\n3.請於開學後第二週前繳交經指導老師簽名之聲明書。\n(1)聲明書請至醫學系官網「表單下載」區下載。\n(2)請存成單一 PDF 檔，檔名格式如下：1152「醫師工程師專題研究(二)」指導老師聲明書-姓名(學號)-指導老師姓名 \n4.上課地點、時間由學生與指導老師自行協調，並依指導老師安排之進度進行。\n請有意選修之同學依期限完成相關程序。",
     "name": "醫師工程師專題研究(二) Physician Engineer Research Project (Ⅱ)",
     "num_limit": "15",
-    "reg_num": "0",
+    "reg_num": "9",
     "teacher": "楊懷哲",
     "time": ""
   },
@@ -2671,7 +2671,7 @@
     "memo": "由光復校區實體授課 + 陽明校區採線上同步授課",
     "name": "生醫感測器概論 Introduction to biomedical sensors",
     "num_limit": "70",
-    "reg_num": "19",
+    "reg_num": "18",
     "teacher": "甘致群",
     "time": "R89Fn-ED303[GF]"
   },
@@ -2936,7 +2936,7 @@
     "name": "咬合學 Occlusion",
     "num_limit": "50",
     "reg_num": "42",
-    "teacher": "陳大中、林嘉澍、張志麟、陳岱茜、黃柏元、許明倫",
+    "teacher": "陳大中、林嘉澍、張志麟、陳岱茜、黃柏元、張景智、許明倫",
     "time": "F12-YD210[YM]"
   },
   "1152_111522": {
@@ -3080,7 +3080,7 @@
     "name": "口腔植體學 Clinical Dental Implantology",
     "num_limit": "50",
     "reg_num": "41",
-    "teacher": "林怡君、羅文良、楊淑芬、張志麟、陳恒理、陳正毅、謝昀伶、許綺真、陳青青、楊書維、張毓靜、何家銘、林昱辰、許明倫",
+    "teacher": "林怡君、羅文良、楊淑芬、張志麟、陳恒理、陳正毅、陳軒弘、陳雅琪、謝昀伶、許綺真、陳青青、楊書維、張毓靜、何家銘、林昱辰、許明倫",
     "time": "R12-YD214[YM]"
   },
   "1152_111534": {
@@ -3667,7 +3667,7 @@
     "memo": "",
     "name": "進階藥學研究(六) Advanced Pharmacy Research (VI)",
     "num_limit": "9999",
-    "reg_num": "32",
+    "reg_num": "28",
     "teacher": "陳惠亭、王孟廷、吳宗軒、林滿玉、胡德民、東雅惠、陳日榮、林宥欣、姜紹青、蘇溶真、廖曉偉、陳謄州、黃世宗",
     "time": ""
   },
@@ -3679,7 +3679,7 @@
     "memo": "六下選課。",
     "name": "進階藥學研究(七) Advanced Pharmacy Research (VII)",
     "num_limit": "9999",
-    "reg_num": "32",
+    "reg_num": "28",
     "teacher": "陳惠亭、王孟廷、吳宗軒、林滿玉、胡德民、東雅惠、陳日榮、林宥欣、姜紹青、蘇溶真、廖曉偉、陳謄州、黃世宗",
     "time": ""
   },
@@ -3691,7 +3691,7 @@
     "memo": "六下選課。",
     "name": "進階藥學專題(二) Seminar(II)",
     "num_limit": "9999",
-    "reg_num": "32",
+    "reg_num": "28",
     "teacher": "陳惠亭、王孟廷、吳宗軒、林滿玉、胡德民、東雅惠、陳日榮、林宥欣、姜紹青、蘇溶真、廖曉偉、陳謄州、黃世宗",
     "time": "Rc-"
   },
@@ -3979,7 +3979,7 @@
     "memo": "",
     "name": "臨床鏡檢學 Introduction to Clinical Microscopy",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "黃智生、孫光蕙、呂世正、黃尉倫、洪加政、曾文琴、蔡慧思",
     "time": "T56-YT104[YM]"
   },
@@ -5372,7 +5372,7 @@
     "name": "放射診斷學 Radiodiagnosis",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "邱宏仁、吳銘庭、凌憬峯、林重榮、賴炳宏、沈書慧、邱乃祈、柳建安、吳慶蘭、黃宣恩、林德銘、劉顯慈、李誌謙",
+    "teacher": "張豐基、吳銘庭、凌憬峯、賴炳宏、沈書慧、吳嘉紘、邱乃祈、柳建安、吳慶蘭、黃宣恩、林德銘、劉顯慈、李誌謙",
     "time": "M56-YT204[YM]"
   },
   "1152_112324": {
@@ -5935,7 +5935,7 @@
     "memo": "必修生優先\n中醫系必修",
     "name": "組織學 Histology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "38",
     "teacher": "郭曉縈、傅毓秀、葉添順、鄭瓊娟、李學德、王先逸、蔣偉程",
     "time": "M34-YT305[YM]"
   },
@@ -5947,7 +5947,7 @@
     "memo": "必修生優先\n限正修習或已修畢組織學課程",
     "name": "組織學實驗 Histology Laboratory",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "38",
     "teacher": "郭曉縈、傅毓秀、葉添順、鄭瓊娟、李學德、王先逸、蔣偉程、彭淑婷、劉皓云、蔡國樞",
     "time": "F234-YED109[YM]"
   },
@@ -6285,7 +6285,7 @@
     "num_limit": "24",
     "reg_num": "0",
     "teacher": "林彥鋒",
-    "time": "T56-EE129[GF]"
+    "time": "F34-"
   },
   "1152_113805": {
     "code": "MDMD10125",
@@ -9030,10 +9030,10 @@
     "id": "131112",
     "memo": "",
     "name": "腦疾病的分子透視 The Molecular Vision of Brain Diseases",
-    "num_limit": "15",
+    "num_limit": "20",
     "reg_num": "0",
     "teacher": "張家祥",
-    "time": "F34-YL839[YM]"
+    "time": "F34-"
   },
   "1152_131113": {
     "code": "MDBS30082",
@@ -10615,7 +10615,7 @@
     "memo": "",
     "name": "醫學分子檢驗學 Molecular Diagnosis in Medicine",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "50",
     "teacher": "黃智生、吳韋訥、孫光蕙、涂玉青、呂世正、龔思豪、洪舜郁、吳俊忠、游雅言、何祥齡、洪加政",
     "time": "W78-YT104[YM]"
   },
@@ -10687,7 +10687,7 @@
     "memo": "",
     "name": "醫學檢驗及生技醫藥相關法規 Regulations on Medical Laboratories and Biotechnology Industry",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "50",
     "teacher": "洪小雅、王世仁、禇家容、李湘琳、王方妤、張鈞豪",
     "time": "F78-YB102[YM]"
   },
@@ -10759,7 +10759,7 @@
     "memo": "",
     "name": "醫學檢驗品質管理 Quality Management in Medical Laboratory Sciences",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "洪小雅、何祥齡、陳瀅如、李詩益、王晏莉、劉凱中",
     "time": "W78-YB101[YM]"
   },
@@ -12691,7 +12691,7 @@
     "memo": "",
     "name": "專題討論(一) seminar ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "13",
     "teacher": "林照雄",
     "time": ""
   },
@@ -12703,7 +12703,7 @@
     "memo": "[English Medium Course]",
     "name": "專題討論(二) Seminar",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "17",
     "teacher": "林照雄、陳儀聰",
     "time": ""
   },
@@ -12715,7 +12715,7 @@
     "memo": "",
     "name": "論文進度報告(一) Progress Report",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "17",
     "teacher": "林照雄",
     "time": ""
   },
@@ -12727,7 +12727,7 @@
     "memo": "",
     "name": "論文進度報告(二) Progress Report",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "5",
     "teacher": "林照雄",
     "time": ""
   },
@@ -12739,7 +12739,7 @@
     "memo": "",
     "name": "論文進度報告(三) Progress Report",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "8",
     "teacher": "連正章",
     "time": ""
   },
@@ -14680,9 +14680,9 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "161026",
-    "memo": "",
+    "memo": "[English Medium Course]",
     "name": "香港電影導論 Introduction to Hong Kong Cinema",
-    "num_limit": "35",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "王潔瑩",
     "time": "T56-YX502[YM]"
@@ -15655,7 +15655,7 @@
     "memo": "",
     "name": "台灣史 Taiwan History",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "盧正恒",
     "time": "M678-HKB09[LJ]"
   },
@@ -15679,7 +15679,7 @@
     "memo": "",
     "name": "社會學 Sociology",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "54",
     "teacher": "朱華瑄",
     "time": "T567-HKB09[LJ]"
   },
@@ -15703,7 +15703,7 @@
     "memo": "",
     "name": "社會經典閱讀(二) Reading Classics of Social Studies(II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "許維德",
     "time": "R234-HKB09[LJ]"
   },
@@ -15715,7 +15715,7 @@
     "memo": "",
     "name": "人文經典閱讀(二) Reading Classics of Humanities(II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "連瑞枝",
     "time": "R567-HKB09[LJ]"
   },
@@ -15727,7 +15727,7 @@
     "memo": "",
     "name": "研究方法概論(一) Introduction to Research Methods(I)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "48",
     "teacher": "莊雅仲",
     "time": "W234-HKB09[LJ]"
   },
@@ -15774,8 +15774,8 @@
     "id": "310010",
     "memo": "",
     "name": "資訊科技概論 Introduction to Information Technology",
-    "num_limit": "9999",
-    "reg_num": "0",
+    "num_limit": "60",
+    "reg_num": "54",
     "teacher": "彭松嶽",
     "time": "R234-A303[GF]"
   },
@@ -15787,7 +15787,7 @@
     "memo": "",
     "name": "導師時間  Mentor's Hours",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "28",
     "teacher": "林榮盛",
     "time": "W78-HK105[LJ]"
   },
@@ -15811,7 +15811,7 @@
     "memo": "",
     "name": "導師時間  Mentor's Hours",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "26",
     "teacher": "吳映青",
     "time": "W78-HK120[LJ]"
   },
@@ -15822,7 +15822,7 @@
     "id": "310014",
     "memo": "本系學生修課，不可認列為核心學分",
     "name": "台灣社會與文化  Taiwan Society and Culture",
-    "num_limit": "9999",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "林榮盛",
     "time": "T234-HK119[LJ]"
@@ -15834,7 +15834,7 @@
     "id": "310015",
     "memo": "本系學生修課，不可認列為核心學分",
     "name": "中國近現代社會與文化 Social-cultural history of modern China",
-    "num_limit": "9999",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "張藝曦",
     "time": "T567-HK119[LJ]"
@@ -15846,7 +15846,7 @@
     "id": "310016",
     "memo": "本系學生修課，不可認列為核心學分",
     "name": "休閒社會學 Sociology of Leisure",
-    "num_limit": "9999",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "柯朝欽",
     "time": "R234-HK106[LJ]"
@@ -15858,7 +15858,7 @@
     "id": "310017",
     "memo": "本系學生修課，不可認列為核心學分",
     "name": "多物種人類學 Multispecies Anthropology",
-    "num_limit": "9999",
+    "num_limit": "20",
     "reg_num": "0",
     "teacher": "蔡晏霖",
     "time": "R678-HK106[LJ]"
@@ -15870,7 +15870,7 @@
     "id": "310018",
     "memo": "本系學生修課，不可認列為核心學分",
     "name": "海洋史 Maritime History",
-    "num_limit": "9999",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "盧正恒",
     "time": "M234-HK105[LJ]"
@@ -16182,7 +16182,7 @@
     "id": "330003",
     "memo": "",
     "name": "東南亞的伊斯蘭政治 The Politics of Islam in Southeast Asia",
-    "num_limit": "9999",
+    "num_limit": "15",
     "reg_num": "0",
     "teacher": "待聘",
     "time": "W789-HK208[LJ]"
@@ -19148,8 +19148,8 @@
     "name": "微算機原理與實驗 Principle of Microcomputer",
     "num_limit": "50",
     "reg_num": "0",
-    "teacher": "電機系",
-    "time": "T56ab-EE634[GF]"
+    "teacher": "林錫寬",
+    "time": "F789a-EE635[GF]"
   },
   "1152_515122": {
     "code": "EEEC20027",
@@ -19432,7 +19432,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "515145",
-    "memo": "網路授課",
+    "memo": "",
     "name": "電子設計自動化演算法與實作 Electronic Design Automation Algorithms and Implementation",
     "num_limit": "60",
     "reg_num": "0",
@@ -19524,16 +19524,16 @@
     "time": "T2W34-ED303[GF]"
   },
   "1152_515153": {
-    "code": "EEEC20041",
+    "code": "EEEC10008",
     "credit": "3.00",
     "hours": "3.00",
     "id": "515153",
-    "memo": "實驗課教室工程五館EE224",
-    "name": "智慧機器人實驗 Intelligent Robotics Laboratory",
-    "num_limit": "26",
+    "memo": "Mabc為上機實驗課",
+    "name": "物件導向程式設計 Object-Oriented Programming",
+    "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "宋開泰",
-    "time": "W234-"
+    "teacher": "王學誠",
+    "time": "Mn56abc-EE635[GF]"
   },
   "1152_515200": {
     "code": "EEDM20006",
@@ -19684,7 +19684,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "515212",
-    "memo": "「半導體系學生優先修課」開3/4年級。",
+    "memo": "[English Medium Course]「半導體系學生優先修課」開3/4年級。",
     "name": "矽光子技術導論 Introduction to Silicon Photonics Technology",
     "num_limit": "30",
     "reg_num": "0",
@@ -20107,7 +20107,7 @@
     "memo": "主開：二年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課。1.本系生優先權順序：2年級，4年級，3年級，1年級。",
     "name": "計算機組織 Computer Organization",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "54",
     "teacher": "蔡文錦",
     "time": "M2R56-ED117[GF]"
   },
@@ -20119,7 +20119,7 @@
     "memo": "[English Medium Course]主開：二年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課。1.本系生優先權順序：2年級，4年級，3年級，1年級。",
     "name": "計算機組織 Computer Organization",
     "num_limit": "70",
-    "reg_num": "11",
+    "reg_num": "50",
     "teacher": "張庭榕",
     "time": "M2R56-EC122[GF]"
   },
@@ -20131,7 +20131,7 @@
     "memo": "[English Medium Course]主開：二年級，其他年級請於第二階段選課初選，外系生請於開學後選課階段網路選課。1.本系生優先權順序：2年級，4年級，3年級，1年級。",
     "name": "計算機組織 Computer Organization",
     "num_limit": "70",
-    "reg_num": "11",
+    "reg_num": "53",
     "teacher": "陳碩漢",
     "time": "M2R56-EC115[GF]"
   },
@@ -22807,7 +22807,7 @@
     "memo": "大一必修；限資財系學生學號尾數0,2,4,6,8修課(學號尾數1,3,5,7,9上學期修課)。不開放網路選課，資財系大二以上同學若有修課需求，請洽資財系辦公室。",
     "name": "高齡財務規劃與風險 Elderly Financial Planning and Risk",
     "num_limit": "0",
-    "reg_num": "0",
+    "reg_num": "21",
     "teacher": "黃星華",
     "time": "W56-M101[GF]"
   },
@@ -23227,7 +23227,7 @@
     "memo": "[新竹校區] 學士後電子與光子學士學位學程學生優先，其他系所學生於開學後開放以「網路選課加退選處理表」紙本申請加選。",
     "name": "專題討論 Seminar",
     "num_limit": "120",
-    "reg_num": "148",
+    "reg_num": "147",
     "teacher": "張財銘",
     "time": "Mn-SA321[GF]"
   },
@@ -26531,6 +26531,18 @@
     "teacher": "",
     "time": ""
   },
+  "1152_535376": {
+    "code": "EECM30006",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "535376",
+    "memo": "[English Medium Course]",
+    "name": "元件設計與模擬實驗 Device Design and Simulation Lab. ",
+    "num_limit": "30",
+    "reg_num": "0",
+    "teacher": "李義明",
+    "time": "S234-ED713[GF]"
+  },
   "1152_535400": {
     "code": "EEEO30129",
     "credit": "3.00",
@@ -27671,18 +27683,6 @@
     "teacher": "阿圖爾Artur Useinov",
     "time": "M567-EE117[GF]"
   },
-  "1152_535913": {
-    "code": "STST30047",
-    "credit": "3.00",
-    "hours": "3.00",
-    "id": "535913",
-    "memo": "[English Medium Course]",
-    "name": "低維系統中的電子傳輸及記憶概念 Electron transport in low-dimensional systems and memories concepts",
-    "num_limit": "9999",
-    "reg_num": "0",
-    "teacher": "阿圖爾Artur Useinov",
-    "time": "F234-EE116[GF]"
-  },
   "1152_535914": {
     "code": "STST30055",
     "credit": "3.00",
@@ -28533,7 +28533,7 @@
     "num_limit": "60",
     "reg_num": "0",
     "teacher": "林宏洲",
-    "time": "M234-EF202[GF]"
+    "time": "F234-EF202[GF]"
   },
   "1152_536305": {
     "code": "ENMS30052",
@@ -28641,7 +28641,7 @@
     "num_limit": "60",
     "reg_num": "0",
     "teacher": "張翼",
-    "time": "M67R8-EF104[GF]"
+    "time": "M67R8-EF205[GF]"
   },
   "1152_536314": {
     "code": "ENMS30070",
@@ -28653,7 +28653,7 @@
     "num_limit": "60",
     "reg_num": "0",
     "teacher": "鍾采甫",
-    "time": "R678-EF205[GF]"
+    "time": "R678-EF104[GF]"
   },
   "1152_536315": {
     "code": "ENMS30005",
@@ -28677,7 +28677,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "張仍奎",
-    "time": "M567-EF205[GF]"
+    "time": "M567-EF202[GF]"
   },
   "1152_536401": {
     "code": "ENMS30044",
@@ -28973,7 +28973,7 @@
     "hours": "3.00",
     "id": "536612",
     "memo": "[English Medium Course]",
-    "name": "強關聯電子系統導論 Introduction to Strongly Coupled Electron Systems",
+    "name": "強關聯電子系統導論 Introduction to Strongly Correlated Electron Systems",
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "仲崇厚",
@@ -30090,7 +30090,7 @@
     "id": "537153",
     "memo": "英文授課、非IMBA課程、限GMBA學生[English Medium Course]\n[GMBA students ONLY]",
     "name": "新創事業規劃 Business Development for Start-ups",
-    "num_limit": "9999",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "林瑞嘉、黃仕斌、黃寬丞、林士平、楊志偉",
     "time": "W567-MB110[GF]"
@@ -30618,7 +30618,7 @@
     "id": "537704",
     "memo": "[English Medium Course]財務類課程；財策組必修；財務金融碩博士班、GMBA學生優先；英語授課。非本課程輔開系所之外系所學生請於開學後再上網加選課程。無法於線上加選者請紙本加簽。",
     "name": "財務報表分析 Financial Statement Analysis ",
-    "num_limit": "80",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "林瑞嘉",
     "time": "T234-M101[GF]"
@@ -32013,7 +32013,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "黃嘉彥",
-    "time": "Tabc-"
+    "time": "Tabc-EO105[GF]"
   },
   "1152_555001": {
     "code": "EEDE30168",
@@ -32037,7 +32037,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "紀佩綾",
-    "time": "Fabc-"
+    "time": "Fabc-ED101[GF]"
   },
   "1152_555003": {
     "code": "EEDE30144",
@@ -32910,7 +32910,7 @@
     "id": "557701",
     "memo": "1.與學分班合開 2.限本校在職專班學生選修 3.依資財系網站 https://imf.nycu.edu.tw/ 公告之課程時間表上課。",
     "name": "財務報表分析 Financial Statement Analysis ",
-    "num_limit": "9999",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "林瑞嘉",
     "time": "S234-M101[GF]"
@@ -35911,7 +35911,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "51",
+    "reg_num": "50",
     "teacher": "何胤樓",
     "time": "W12-PE[GF]"
   },
@@ -37411,7 +37411,7 @@
     "memo": "第一週上課集合地點為山下球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "35",
     "teacher": "陳厚諭",
     "time": "M56-PhE[YM]"
   },
@@ -37432,7 +37432,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563133",
-    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。",
+    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。 第一階段開放選課系級：物輔三。 第二階段後開放選修。",
     "name": "羽球 Badminton",
     "num_limit": "30",
     "reg_num": "0",
@@ -37444,7 +37444,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563134",
-    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。",
+    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。 第一階段開放選課系級：醫技二。 第二階段後開放選修。",
     "name": "羽球 Badminton",
     "num_limit": "30",
     "reg_num": "0",
@@ -37456,7 +37456,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563135",
-    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。",
+    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。 第一階段開放選課系級：牙醫二。 第二階段後開放選修。",
     "name": "匹克球 Pickleball",
     "num_limit": "30",
     "reg_num": "0",
@@ -37468,7 +37468,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563136",
-    "memo": "上課地點為陽明校區游泳健身館。",
+    "memo": "上課地點為陽明校區游泳健身館。 第一階段開放選課系級：醫學三AB、中醫二。 第二階段後開放選修。",
     "name": "游泳 swim",
     "num_limit": "30",
     "reg_num": "0",
@@ -37480,7 +37480,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563137",
-    "memo": "上課地點為陽明校區活動中心3樓韻律教室。",
+    "memo": "上課地點為陽明校區活動中心3樓韻律教室。第一階段開放選課系級：醫學三AB、中醫二。 第二階段後開放選修。",
     "name": "動力伸展與紓壓 Power Extension and Relax",
     "num_limit": "30",
     "reg_num": "0",
@@ -37492,7 +37492,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563138",
-    "memo": "上課地點為陽明校區山下排球場。",
+    "memo": "上課地點為陽明校區山下排球場。第一階段開放選課系級：醫學三AB、中醫二。 第二階段後開放選修。",
     "name": "排球 Volleyball",
     "num_limit": "30",
     "reg_num": "0",
@@ -37504,7 +37504,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563139",
-    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。",
+    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。第一階段開放選課系級：醫學三AB、中醫二。 第二階段後開放選修。",
     "name": "匹克球 Pickleball",
     "num_limit": "30",
     "reg_num": "0",
@@ -37516,7 +37516,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563140",
-    "memo": "上課地點為陽明校區山頂操場。",
+    "memo": "上課地點為陽明校區山頂操場。第一階段開放選課系級：醫學三AB、中醫二。 第二階段後開放選修。",
     "name": "足球 Soccer",
     "num_limit": "40",
     "reg_num": "0",
@@ -37528,7 +37528,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563141",
-    "memo": "上課地點為陽明校區活動中心3樓心肺功能室與重量訓練室。",
+    "memo": "上課地點為陽明校區活動中心3樓心肺功能室與重量訓練室。第一階段開放選課系級：醫學二A、數醫二三、藥學二、不分二。 第二階段後開放選修。",
     "name": "體適能 Fitness",
     "num_limit": "30",
     "reg_num": "0",
@@ -37540,7 +37540,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563142",
-    "memo": "上課地點為陽明校區活動中心3樓桌球教室。",
+    "memo": "上課地點為陽明校區活動中心3樓桌球教室。第一階段開放選課系級：醫學二A、數醫二三、藥學二、不分二。 第二階段後開放選修。",
     "name": "桌球 Table Tennis",
     "num_limit": "30",
     "reg_num": "0",
@@ -37552,7 +37552,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563143",
-    "memo": "上課地點為陽明校區活動中心3樓韻律教室。",
+    "memo": "上課地點為陽明校區活動中心3樓韻律教室。第一階段開放選課系級：醫學二A、數醫二三、藥學二、不分二。 第二階段後開放選修。",
     "name": "體適能 Fitness",
     "num_limit": "30",
     "reg_num": "0",
@@ -37564,7 +37564,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563144",
-    "memo": "上課地點為陽明校區山下網球場。",
+    "memo": "上課地點為陽明校區山下網球場。第一階段開放選課系級：醫學二A、數醫二三、藥學二、不分二。 第二階段後開放選修。",
     "name": "網球 Tennis",
     "num_limit": "30",
     "reg_num": "0",
@@ -37576,7 +37576,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563145",
-    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。",
+    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。第一階段開放選課系級：醫學二A、數醫二三、藥學二、不分二。 第二階段後開放選修。",
     "name": "匹克球 Pickleball",
     "num_limit": "30",
     "reg_num": "0",
@@ -37588,7 +37588,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563146",
-    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。",
+    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。第一階段開放選課系級：醫放二、生科二。 第二階段後開放選修。",
     "name": "羽球 Badminton",
     "num_limit": "30",
     "reg_num": "0",
@@ -37600,7 +37600,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563147",
-    "memo": "上課地點為陽明校區活動中心3樓心肺功能室與重量訓練室。\n",
+    "memo": "上課地點為陽明校區活動中心3樓心肺功能室與重量訓練室。\n第一階段開放選課系級：醫放二、生科二。 第二階段後開放選修。\n",
     "name": "體適能 Fitness",
     "num_limit": "30",
     "reg_num": "0",
@@ -37612,7 +37612,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563148",
-    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。",
+    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。第一階段開放選課系級：牙醫三。 第二階段後開放選修。",
     "name": "匹克球 Pickleball",
     "num_limit": "30",
     "reg_num": "0",
@@ -37624,7 +37624,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563149",
-    "memo": "上課地點為陽明校區活動中心3樓心肺功能室與重量訓練室。",
+    "memo": "上課地點為陽明校區活動中心3樓心肺功能室與重量訓練室。第一階段開放選課系級：醫學二B、醫放三。 第二階段後開放選修。",
     "name": "體適能 Fitness",
     "num_limit": "30",
     "reg_num": "0",
@@ -37636,7 +37636,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563150",
-    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。",
+    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。第一階段開放選課系級：醫工二。 第二階段後開放選修。",
     "name": "籃球 Basketball",
     "num_limit": "30",
     "reg_num": "0",
@@ -37648,7 +37648,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563151",
-    "memo": "上課地點為陽明校區活動中心3樓桌球教室。",
+    "memo": "上課地點為陽明校區活動中心3樓桌球教室。第一階段開放選課系級：藥學三、醫技三。 第二階段後開放選修。",
     "name": "桌球 Table Tennis",
     "num_limit": "30",
     "reg_num": "0",
@@ -37660,7 +37660,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563152",
-    "memo": "[English Medium Course]上課地點為陽明校區活動中心3樓韻律教室。",
+    "memo": "[English Medium Course]上課地點為陽明校區活動中心3樓韻律教室。第一階段開放選課系級：藥學三、醫技三。 第二階段後開放選修。",
     "name": "土風舞 Folk Dance",
     "num_limit": "30",
     "reg_num": "0",
@@ -37672,7 +37672,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563153",
-    "memo": "上課地點為陽明校區活動中心3樓桌球教室。",
+    "memo": "上課地點為陽明校區活動中心3樓桌球教室。第一階段開放選課系級：護理三、生科三、醫工三。 第二階段後開放選修。",
     "name": "桌球 Table Tennis",
     "num_limit": "30",
     "reg_num": "0",
@@ -37684,7 +37684,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563154",
-    "memo": "[English Medium Course]上課地點為陽明校區活動中心3樓韻律教室。",
+    "memo": "[English Medium Course]上課地點為陽明校區活動中心3樓韻律教室。第一階段開放選課系級：護理三、生科三、醫工三。 第二階段後開放選修。",
     "name": "土風舞 Folk Dance",
     "num_limit": "30",
     "reg_num": "0",
@@ -37696,7 +37696,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563155",
-    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。",
+    "memo": "上課地點為陽明校區活動中心2樓室內綜合球場。第一階段開放選課系級：護理三、生科三、醫工三。 第二階段後開放選修。",
     "name": "匹克球 Pickleball",
     "num_limit": "30",
     "reg_num": "0",
@@ -37720,7 +37720,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563157",
-    "memo": "上課地點為陽明校區活動中心3樓韻律教室。",
+    "memo": "上課地點為陽明校區活動中心3樓韻律教室。第一階段開放選課系級：護理二。 第二階段後開放選修。",
     "name": "動力伸展與紓壓 Power Extension and Relax",
     "num_limit": "30",
     "reg_num": "0",
@@ -37744,7 +37744,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563159",
-    "memo": "上課地點為陽明校區活動中心3樓韻律教室。",
+    "memo": "上課地點為陽明校區活動中心3樓韻律教室。第一階段開放選課系級：物輔二。 第二階段後開放選修。",
     "name": "太極拳 Tai Chi",
     "num_limit": "30",
     "reg_num": "0",
@@ -37756,7 +37756,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "563160",
-    "memo": "上課地點為陽明校區活動中心3樓韻律教室。\n",
+    "memo": "上課地點為陽明校區活動中心3樓韻律教室。第一階段開放選課系級：中醫三、醫學三C。 第二階段後開放選修。\n",
     "name": "太極拳 Tai Chi",
     "num_limit": "30",
     "reg_num": "0",
@@ -38022,8 +38022,8 @@
     "id": "565000",
     "memo": "含近代物理",
     "name": "物理(二)榮譽班 Physics(II)",
-    "num_limit": "100",
-    "reg_num": "0",
+    "num_limit": "105",
+    "reg_num": "103",
     "teacher": "簡紋濱",
     "time": "M34R78-SA321[GF]"
   },
@@ -38034,8 +38034,8 @@
     "id": "565001",
     "memo": "含近代物理[English Medium Course]",
     "name": "物理(二)榮譽班 Physics(II)",
-    "num_limit": "85",
-    "reg_num": "0",
+    "num_limit": "95",
+    "reg_num": "79",
     "teacher": "籔下篤史",
     "time": "M34R78-SC001[GF]"
   },
@@ -38046,8 +38046,8 @@
     "id": "565002",
     "memo": "[English Medium Course]",
     "name": "物理(二) Physics(II)",
-    "num_limit": "75",
-    "reg_num": "0",
+    "num_limit": "65",
+    "reg_num": "55",
     "teacher": "蕭翌登",
     "time": "M34R78-SC151[GF]"
   },
@@ -38058,8 +38058,8 @@
     "id": "565003",
     "memo": "",
     "name": "物理(二) Physics(II)",
-    "num_limit": "85",
-    "reg_num": "0",
+    "num_limit": "95",
+    "reg_num": "87",
     "teacher": "楊本立",
     "time": "M34R78-SA320[GF]"
   },
@@ -38070,8 +38070,8 @@
     "id": "565004",
     "memo": "",
     "name": "物理(二) Physics(II)",
-    "num_limit": "85",
-    "reg_num": "0",
+    "num_limit": "90",
+    "reg_num": "88",
     "teacher": "吳光雄",
     "time": "M34R78-SC106[GF]"
   },
@@ -38083,7 +38083,7 @@
     "memo": "含近代物理",
     "name": "物理(二)榮譽班 Physics(II)",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "73",
     "teacher": "林烜輝",
     "time": "T78F34-SA321[GF]"
   },
@@ -38094,8 +38094,8 @@
     "id": "565006",
     "memo": "含近代物理[English Medium Course]",
     "name": "物理(二)榮譽班 Physics(II)",
-    "num_limit": "85",
-    "reg_num": "0",
+    "num_limit": "95",
+    "reg_num": "90",
     "teacher": "寺西慶哲",
     "time": "T78F34-SA320[GF]"
   },
@@ -38106,8 +38106,8 @@
     "id": "565007",
     "memo": "[English Medium Course]",
     "name": "物理(二) Physics(II)",
-    "num_limit": "75",
-    "reg_num": "0",
+    "num_limit": "65",
+    "reg_num": "60",
     "teacher": "科契諾",
     "time": "T78F34-SC109[GF]"
   },
@@ -38119,7 +38119,7 @@
     "memo": "[English Medium Course]",
     "name": "物理(二) Physics(II)",
     "num_limit": "75",
-    "reg_num": "0",
+    "reg_num": "55",
     "teacher": "電物系",
     "time": "T78F34-SA001B[GF]"
   },
@@ -38131,7 +38131,7 @@
     "memo": "資工系優先  遠距課程",
     "name": "物理(二) Physics(II)",
     "num_limit": "180",
-    "reg_num": "0",
+    "reg_num": "165",
     "teacher": "李威儀",
     "time": "T78-SC001[GF]"
   },
@@ -38143,7 +38143,7 @@
     "memo": "含近代物理，電物系優先",
     "name": "物理(二)榮譽班 Physics(II)",
     "num_limit": "75",
-    "reg_num": "0",
+    "reg_num": "58",
     "teacher": "郭昌洋",
     "time": "T78R78-SC110[GF]"
   },
@@ -38155,7 +38155,7 @@
     "memo": "生科系優先，此課程為3學分物理",
     "name": "物理(二) Physics(II)",
     "num_limit": "75",
-    "reg_num": "0",
+    "reg_num": "75",
     "teacher": "鍾介文",
     "time": "T7F34-SC106[GF]"
   },
@@ -38275,7 +38275,7 @@
     "memo": "光電系",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "0",
+    "reg_num": "43",
     "teacher": "杜建明",
     "time": "M234-SA014[GF]"
   },
@@ -38287,7 +38287,7 @@
     "memo": "電物系",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "0",
+    "reg_num": "58",
     "teacher": "杜建明",
     "time": "M234-SA015[GF]"
   },
@@ -38299,7 +38299,7 @@
     "memo": "機械系A",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "梁興弛",
     "time": "M567-SA014[GF]"
   },
@@ -38311,7 +38311,7 @@
     "memo": "機械系B",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "0",
+    "reg_num": "52",
     "teacher": "梁興弛",
     "time": "M567-SA015[GF]"
   },
@@ -38323,7 +38323,7 @@
     "memo": "半導體系(奈米組)",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "0",
+    "reg_num": "35",
     "teacher": "杜建明、謝東儒",
     "time": "W234-SA014[GF]"
   },
@@ -38335,7 +38335,7 @@
     "memo": "半導體系(固態組)",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "0",
+    "reg_num": "45",
     "teacher": "杜建明、謝東儒",
     "time": "W234-SA015[GF]"
   },
@@ -38347,7 +38347,7 @@
     "memo": "材料系",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "謝東儒、杜建明",
     "time": "Wn56-SA014[GF]"
   },
@@ -38359,7 +38359,7 @@
     "memo": "應化系",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "0",
+    "reg_num": "58",
     "teacher": "謝東儒、杜建明",
     "time": "Wn56-SA015[GF]"
   },
@@ -38371,7 +38371,7 @@
     "memo": "土木AB",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "0",
+    "reg_num": "48",
     "teacher": "陳建至",
     "time": "F234-SA014[GF]"
   },
@@ -38383,7 +38383,7 @@
     "memo": "[English Medium Course]土木C",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "陳建至",
     "time": "F234-SA015[GF]"
   },

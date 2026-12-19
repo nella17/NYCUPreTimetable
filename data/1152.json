@@ -18547,7 +18547,7 @@
     "memo": "A班預設英文授課 [English Medium Course]",
     "name": "機率(英文班) Probability",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "高榮鴻",
     "time": "T56-ED101[GF],F2-ED103[GF]"
   },
@@ -18583,7 +18583,7 @@
     "memo": "[English Medium Course]電機系A班甲組",
     "name": "線性代數(英文班) Linear Algebra ",
     "num_limit": "35",
-    "reg_num": "0",
+    "reg_num": "17",
     "teacher": "馮智豪",
     "time": "T34R8-ED101[GF]"
   },
@@ -18667,7 +18667,7 @@
     "memo": "[English Medium Course]",
     "name": "訊號與系統 (英文班) Signals and Systems",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "17",
     "teacher": "洪境晨",
     "time": "M34W2-EE207[GF]"
   },
@@ -18691,7 +18691,7 @@
     "memo": "A~F班 3學分4小時，3小時上課第4小時授權每位老師彈性規劃。",
     "name": "電子學(二) Electronics (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "54",
     "teacher": "洪浩喬",
     "time": "M78R34-EE207[GF]"
   },
@@ -18703,7 +18703,7 @@
     "memo": "A~F班 3學分4小時，3小時上課第4小時授權每位老師彈性規劃。",
     "name": "電子學(二) Electronics (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "11",
     "teacher": "廖育德",
     "time": "M78R34-EE220[GF]"
   },
@@ -18715,7 +18715,7 @@
     "memo": "A~F班 3學分4小時，3小時上課第4小時授權每位老師彈性規劃。",
     "name": "電子學(二) Electronics (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "74",
     "teacher": "董蘭榮",
     "time": "M78R34-EE209[GF]"
   },
@@ -18727,7 +18727,7 @@
     "memo": "A~F班 3學分4小時，3小時上課第4小時授權每位老師彈性規劃。",
     "name": "電子學(二) Electronics (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "65",
     "teacher": "陳科宏",
     "time": "M78R34-EE102[GF]"
   },
@@ -18739,7 +18739,7 @@
     "memo": "A~F班 3學分4小時，3小時上課第4小時授權每位老師彈性規劃。",
     "name": "電子學(二) Electronics (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "55",
     "teacher": "陳巍仁",
     "time": "R34-ED103[GF],M78-ED220[GF]"
   },
@@ -18751,7 +18751,7 @@
     "memo": "A~F班 3學分4小時，3小時上課第4小時授權每位老師彈性規劃。",
     "name": "電子學(二) Electronics (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "8",
     "teacher": "蔡嘉明",
     "time": "M78R34-ED201[GF]"
   },
@@ -18763,7 +18763,7 @@
     "memo": "電子實驗課為電機系大二學生必修課程，以電機系大二學生優先，第三階段起開放所有學生加退選。課程時間為週一晚上abcd，上課教室為工程四館ED222。",
     "name": "電子實驗(二) Electronics Lab. (II)",
     "num_limit": "52",
-    "reg_num": "0",
+    "reg_num": "42",
     "teacher": "王夢偉",
     "time": "Mabcd-"
   },
@@ -18775,7 +18775,7 @@
     "memo": "電子實驗課為電機系大二學生必修課程，以電機系大二學生優先，第三階段起開放所有學生加退選。課程時間為週一晚上abcd，上課教室為工程四館ED320。",
     "name": "電子實驗(二) Electronics Lab. (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "44",
     "teacher": "陳立洲",
     "time": "Mabcd-"
   },
@@ -18787,7 +18787,7 @@
     "memo": "電子實驗課為電機系大二學生必修課程，以電機系大二學生優先，第三階段起開放所有學生加退選。課程時間為週二晚上abcd，上課教室為工程四館ED222。",
     "name": "電子實驗(二) Electronics Lab. (II)",
     "num_limit": "52",
-    "reg_num": "0",
+    "reg_num": "47",
     "teacher": "陳建安、柯明道",
     "time": "Tabcd-"
   },
@@ -18799,7 +18799,7 @@
     "memo": "電子實驗課為電機系大二學生必修課程，第三階段起開放所有學生加退選。 以電機系大二學生優先、「2A班優先」、醫師工程師組。課程時間為週二晚上abcd，上課教室為工程四館ED320。",
     "name": "電子實驗(二) Electronics Lab. (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "38",
     "teacher": "林容瑋、柯明道",
     "time": "Tabcd-"
   },
@@ -18811,7 +18811,7 @@
     "memo": "電子實驗課為電機系大二學生必修課程，以電機系大二學生優先，第三階段起開放所有學生加退選。課程時間為週三晚上abcd，上課教室為工程四館ED222。",
     "name": "電子實驗(二) Electronics Lab. (II)",
     "num_limit": "52",
-    "reg_num": "0",
+    "reg_num": "42",
     "teacher": "王夢偉",
     "time": "Wabcd-"
   },
@@ -18823,7 +18823,7 @@
     "memo": "電子實驗課為電機系大二學生必修課程，以電機系大二學生優先，第三階段起開放所有學生加退選。課程時間為週三晚上abcd，上課教室為工程四館ED320。",
     "name": "電子實驗(二) Electronics Lab. (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "50",
     "teacher": "陳立洲",
     "time": "Wabcd-"
   },
@@ -18859,7 +18859,7 @@
     "memo": "[English Medium Course]R1為助教時間",
     "name": "電磁學(英文班) Electromagnetics",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "17",
     "teacher": "黃謀勤、林群祐",
     "time": "M56R12-EDB26[GF]"
   },
@@ -18931,7 +18931,7 @@
     "memo": "電機丙組與醫師工程師組優先選課，請其他系所學生於開學後再開放加選。",
     "name": "化學(二) Chemistry(II)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "22",
     "teacher": "陳榮治、李博仁",
     "time": "T34n-EE113[GF]"
   },
@@ -19519,7 +19519,7 @@
     "memo": "Mabc為上機實驗課",
     "name": "物件導向程式設計 Object-Oriented Programming",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "王學誠",
     "time": "Mn56abc-EE635[GF]"
   },

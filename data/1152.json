@@ -14347,7 +14347,7 @@
     "memo": "限生命科學院生醫EMBA學員修課。此課程主開課老師為指導教授。",
     "name": "碩士論文研究 THESIS RESEARCH",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "生醫管理學位學程",
     "time": ""
   },
@@ -14371,7 +14371,7 @@
     "memo": "",
     "name": "金融投資專題 Special topics on finance and investment",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "33",
     "teacher": "劉助",
     "time": "Uz-YR101[YM]"
   },
@@ -18582,7 +18582,7 @@
     "id": "515009",
     "memo": "[English Medium Course]電機系A班甲組",
     "name": "線性代數(英文班) Linear Algebra ",
-    "num_limit": "35",
+    "num_limit": "60",
     "reg_num": "17",
     "teacher": "馮智豪",
     "time": "T34R8-ED101[GF]"
@@ -26272,7 +26272,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "535355",
-    "memo": "[English Medium Course]授課老師：林光勛教授",
+    "memo": "[English Medium Course]",
     "name": "排隊理論 Queuing Theory",
     "num_limit": "60",
     "reg_num": "0",

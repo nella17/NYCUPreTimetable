@@ -1867,7 +1867,7 @@
     "memo": "導師時間。各週實際上課地點依各組授課師長說明為主。",
     "name": "心靈成長(二) Spiritual Growth Ⅱ",
     "num_limit": "15",
-    "reg_num": "11",
+    "reg_num": "12",
     "teacher": "紀凱獻",
     "time": "W34-YT206[YM]"
   },
@@ -3056,7 +3056,7 @@
     "name": "牙醫倫理學 Dental Ethics",
     "num_limit": "50",
     "reg_num": "41",
-    "teacher": "林嘉澍、季麟揚、楊政杰、陳亮如、羅文良、何怡青、林怡君、吳姿瑩、吳詩韻、鄧政雄",
+    "teacher": "林嘉澍、季麟揚、楊秀儀、陳亮如、羅文良、何怡青、林怡君、吳姿瑩、吳詩韻、楊文甫",
     "time": "R56-YD105[YM]"
   },
   "1152_111532": {
@@ -3080,7 +3080,7 @@
     "name": "口腔植體學 Clinical Dental Implantology",
     "num_limit": "50",
     "reg_num": "41",
-    "teacher": "林怡君、羅文良、楊淑芬、張志麟、陳恒理、陳正毅、陳軒弘、陳雅琪、謝昀伶、許綺真、陳青青、楊書維、張毓靜、何家銘、林昱辰、許明倫",
+    "teacher": "林怡君、羅文良、楊淑芬、張志麟、陳恒理、陳正毅、陳軒弘、陳雅琪、謝昀伶、許綺真、陳青青、楊書維、張毓靜、何家銘、林昱辰、賴庭歡、許明倫",
     "time": "R12-YD214[YM]"
   },
   "1152_111534": {
@@ -3275,30 +3275,6 @@
     "teacher": "涂曦丰、曾柏鈞",
     "time": "M2-YD214[YM]"
   },
-  "1152_111550": {
-    "code": "DEDE10072",
-    "credit": "1.00",
-    "hours": "2.00",
-    "id": "111550",
-    "memo": "",
-    "name": "導師時間(二) Class Meeting(II)",
-    "num_limit": "9999",
-    "reg_num": "0",
-    "teacher": "蘇真瑩",
-    "time": "W34-YD214[YM]"
-  },
-  "1152_111551": {
-    "code": "DEDE10068",
-    "credit": "1.00",
-    "hours": "2.00",
-    "id": "111551",
-    "memo": "",
-    "name": "導師時間(二) Class Meeting(II)",
-    "num_limit": "9999",
-    "reg_num": "0",
-    "teacher": "張志麟",
-    "time": "W34-YD214[YM]"
-  },
   "1152_111552": {
     "code": "DEDE20036",
     "credit": "4.00",
@@ -3367,9 +3343,21 @@
     "memo": "",
     "name": "神經解剖學實驗 Neuroanatomy Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "39",
     "teacher": "林嘉澍",
     "time": "T789-YD210[YM]"
+  },
+  "1152_111559": {
+    "code": "DEDE10020",
+    "credit": ".00",
+    "hours": "2.00",
+    "id": "111559",
+    "memo": "",
+    "name": "導師時間 Class Meeting",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "耿藝文、張國威、王鼎涵、林榮辰、林怡君",
+    "time": "F9a-YD320[YM]"
   },
   "1152_111800": {
     "code": "NSDN20002",
@@ -5087,6 +5075,30 @@
     "teacher": "羅鴻基、楊雅如、黃郁潔",
     "time": "W12345678R12345678-"
   },
+  "1152_112262": {
+    "code": "BEPT20078",
+    "credit": "2.00",
+    "hours": "2.00",
+    "id": "112262",
+    "memo": "",
+    "name": "高危險新生兒物理治療與發展性照護 Physical Therapy and Developmental Care for High-risk Infants",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "羅鴻基",
+    "time": "T56-YB530[YM]"
+  },
+  "1152_112263": {
+    "code": "BEPT20012",
+    "credit": "1.00",
+    "hours": "1.00",
+    "id": "112263",
+    "memo": "",
+    "name": "學士專題研究(一) Independent Study I",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "楊雅如",
+    "time": "Fa-YB530[YM]"
+  },
   "1152_112300": {
     "code": "BEIR10008",
     "credit": "2.00",
@@ -5095,7 +5107,7 @@
     "memo": "",
     "name": "放射化學 Radiochemistry",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "吳駿一、陳傳霖、王信二",
     "time": "R78-YT104[YM]"
   },
@@ -5107,7 +5119,7 @@
     "memo": "[English Medium Course]",
     "name": "放射化學實驗 Radiochemistry Lab.",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "吳駿一、王信二",
     "time": "M234-YB458[YM]"
   },
@@ -5119,7 +5131,7 @@
     "memo": "",
     "name": "放射物理學實驗(二)(A) Radiation Physics Lab.",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "吳杰",
     "time": "M78-YB118[YM]"
   },
@@ -5131,7 +5143,7 @@
     "memo": "",
     "name": "放射生物學 Radiation Biology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "李易展、莊惠燕、張御展、黃正仲",
     "time": "M56-YT206[YM]"
   },
@@ -5143,7 +5155,7 @@
     "memo": "",
     "name": "放射物理學實驗(二)(B) Radiation Physics Lab.",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "吳杰",
     "time": "T78-YB118[YM]"
   },
@@ -5179,7 +5191,7 @@
     "memo": "導師時間",
     "name": "生活在陽明(二) Life in National Yang-Ming University (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "8",
     "teacher": "李易展",
     "time": "W34-YT204[YM]"
   },
@@ -5191,7 +5203,7 @@
     "memo": "導師時間",
     "name": "生活在陽明(二) Life in National Yang-Ming University (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "10",
     "teacher": "吳駿一",
     "time": "W34-YT204[YM]"
   },
@@ -5203,7 +5215,7 @@
     "memo": "導師時間",
     "name": "生活在陽明(二) Life in National Yang-Ming University (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "10",
     "teacher": "陳瀅州",
     "time": "W34-YT204[YM]"
   },
@@ -5215,7 +5227,7 @@
     "memo": "",
     "name": "放射物理學(一) Radiation Physics(1)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "吳東信",
     "time": "T12-YB101[YM]"
   },
@@ -5239,7 +5251,7 @@
     "memo": "導師課程",
     "name": "知性與感性時間(二) Time for Instruction and Inspiration (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "10",
     "teacher": "詹明賢",
     "time": "W34-YT303[YM]"
   },
@@ -5251,7 +5263,7 @@
     "memo": "導師時間",
     "name": "知性與感性時間(二) Time for Instruction and Inspiration (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "13",
     "teacher": "吳東信",
     "time": "W34-YT303[YM]"
   },
@@ -5263,7 +5275,7 @@
     "memo": "導師時間",
     "name": "知性與感性時間(二) Time for Instruction and Inspiration (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "陳傳霖",
     "time": "W34-YT303[YM]"
   },
@@ -5287,7 +5299,7 @@
     "memo": "[English Medium Course]",
     "name": "生物化學概論 Introduction to Biochemistry",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "李易展、莊惠燕、張御展",
     "time": "T56-YB101[YM]"
   },
@@ -5299,7 +5311,7 @@
     "memo": "",
     "name": "放射診斷技術學 (二) Clinical Radiodiagnostic Technology (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "許世明、陳富都、陳潤秋、吳道正、沈書慧、黃桂蓮、夏迹影、林德銘、張建法、楊承閎、陳木熊、黃姍姒",
     "time": "T12-YB458[YM]"
   },
@@ -5311,7 +5323,7 @@
     "memo": "",
     "name": "放射診斷技術學實驗(二)  Clinical Radiodiagnostic Technology Lab. (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "許世明、楊邦宏、黃桂蓮、夏迹影、陳孟琪、張建法、張美彥、陳木熊、施智翔",
     "time": "T5678-YB100[YM]"
   },
@@ -5323,7 +5335,7 @@
     "memo": "",
     "name": "導師時間 Class Meeting",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "盧家鋒、陳志成、張御展",
     "time": "S9a-YB458[YM]"
   },
@@ -5335,7 +5347,7 @@
     "memo": "",
     "name": "導師時間 Class Meeting",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "高瑀絜、吳杰、莊惠燕",
     "time": "Sc-YB458[YM]"
   },
@@ -5347,7 +5359,7 @@
     "memo": "",
     "name": "核醫技術學 Clinical Nuclear Medicine Technology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "楊邦宏、劉仁賢、張文議",
     "time": "R56-YT303[YM]"
   },
@@ -5359,7 +5371,7 @@
     "memo": "",
     "name": "放射診斷學 Radiodiagnosis",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "張豐基、吳銘庭、凌憬峯、賴炳宏、沈書慧、吳嘉紘、邱乃祈、柳建安、吳慶蘭、黃宣恩、林德銘、劉顯慈、李誌謙",
     "time": "M56-YT204[YM]"
   },
@@ -5371,7 +5383,7 @@
     "memo": "",
     "name": "醫學倫理 Hospital Management",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "吳文沛、陳潤秋、侯貴圓",
     "time": "T34-YB458[YM]"
   },
@@ -5383,7 +5395,7 @@
     "memo": "1-9週上課",
     "name": "放射治療儀器學 Clinical Radiation Therapy Technology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "陳一瑋、許世明、吳翊晨、周舒婷、曾靜悠、王柏耀、李家誠",
     "time": "F56-YB100[YM]"
   },
@@ -5395,7 +5407,7 @@
     "memo": "10-18週上課",
     "name": "核子醫學儀器學 Nuclear Medicine Instrumentation",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "陳志成、楊邦宏、張嘉容、陳至豪",
     "time": "W56-YT205[YM]"
   },
@@ -5407,7 +5419,7 @@
     "memo": "",
     "name": "保健物理學 Health Physics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "吳杰",
     "time": "F2-YT205[YM]"
   },
@@ -5419,7 +5431,7 @@
     "memo": "",
     "name": "放射治療物理暨技術學 Radiation Therapy Physics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "許世明、蕭安成、田蕙茹、戴宏旗",
     "time": "M234-YT205[YM]"
   },
@@ -5431,7 +5443,7 @@
     "memo": "[English Medium Course]",
     "name": "書報討論(A) Seminar",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "20",
     "teacher": "高瑀絜、陳志成、楊逢羿、吳東信、許世明、吳杰、盧家鋒",
     "time": "W567-YB118[YM]"
   },
@@ -5443,7 +5455,7 @@
     "memo": "[English Medium Course]",
     "name": "書報討論(B) Seminar",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "17",
     "teacher": "莊惠燕、李易展、陳傳霖、吳駿一、張御展、詹明賢",
     "time": "W567-YB102[YM]"
   },
@@ -5455,7 +5467,7 @@
     "memo": "實習課程於教學醫院實習",
     "name": "放射治療技術學實習 Radiation Therapy Technology Practice",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "醫放系、劉晉昇、劉彥德、劉春蘭、劉建助",
     "time": "S56-"
   },
@@ -5467,7 +5479,7 @@
     "memo": "實習課程於教學醫院實習",
     "name": "核醫藥物暨放射性同位素治療實習 Radiopharmaceuticals & Radioisotope Therapy Practice",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "醫放系、王昱豐、許敦韋、張智勇、陳怡潔、陳橙葦",
     "time": "S1-"
   },
@@ -5479,7 +5491,7 @@
     "memo": "實習課程於教學醫院實習",
     "name": "模具製作暨模擬攝影實習 Mold Room Technique & Simulation Practice",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "醫放系、郭萬祐、劉義華、楊國卿、曾鈴惠、黃子婕、黃姍姒",
     "time": "U2-"
   },
@@ -5491,7 +5503,7 @@
     "memo": "實習課程於教學醫院實習",
     "name": "醫學物理學實習(治療計劃) Medical Physics Practice(Therapy Planning)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "醫放系、蕭安成、李秀文、李家誠、卓原仲、徐佩瑜",
     "time": "U1-"
   },
@@ -5503,7 +5515,7 @@
     "memo": "實習課程於教學醫院實習",
     "name": "醫學物理學實習(劑量學) Medical Physics Practice(Dosimetry)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "醫放系、季匡華、林志銘、吳瓊芳",
     "time": "S8-"
   },
@@ -5515,7 +5527,7 @@
     "memo": "",
     "name": "放射科學與技術特論 Special Topics on Radiologic Technology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "許世明、吳駿一",
     "time": "W34-YB458[YM]"
   },
@@ -5575,7 +5587,7 @@
     "memo": "",
     "name": "胸腔呼吸學實習 Practice of Chest Medicine",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "1",
     "teacher": "林志銘",
     "time": "S3-"
   },
@@ -5587,7 +5599,7 @@
     "memo": "",
     "name": "骨質密度測定及紅外線掃瞄實習 Bone Density Measurement and Infra-red Thermography Practice",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "醫放系、陳富都、范源洪、劉致康、陳木熊、楊舜仲",
     "time": "U3-"
   },
@@ -5599,7 +5611,7 @@
     "memo": "",
     "name": "醫學物理學實習(輻射安全) Medical Physics Practice(Radiation Safety)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "醫放系、黃正仲、陸思慧、劉雪君",
     "time": "U4-"
   },
@@ -5623,7 +5635,7 @@
     "memo": "",
     "name": "生理學 Physiology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "莊惠燕",
     "time": "F12-YB458[YM]"
   },
@@ -5635,7 +5647,7 @@
     "memo": "",
     "name": "放射診斷儀器學 Instrumentations for Diagnostic Radiology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "許世明、陳志成",
     "time": "W12-YB102[YM]"
   },
@@ -5647,7 +5659,7 @@
     "memo": "",
     "name": "生活在陽明(二) Life in National Yang-Ming University (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "10",
     "teacher": "楊逢羿",
     "time": "W34-YT204[YM]"
   },
@@ -5658,8 +5670,8 @@
     "id": "112348",
     "memo": "[醫學物理與輻射劑量組]\n課程內容依各實驗室安排",
     "name": "專題討論 Seminar Discussion",
-    "num_limit": "10",
-    "reg_num": "0",
+    "num_limit": "8",
+    "reg_num": "8",
     "teacher": "許世明、吳東信、吳杰",
     "time": "Mab-"
   },
@@ -5670,8 +5682,8 @@
     "id": "112349",
     "memo": "[核醫藥物與奈米材料組]\n課程內容依各實驗室安排",
     "name": "專題討論 Seminar Discussion",
-    "num_limit": "10",
-    "reg_num": "0",
+    "num_limit": "9",
+    "reg_num": "9",
     "teacher": "吳駿一、陳傳霖、詹明賢",
     "time": "Mab-"
   },
@@ -5682,8 +5694,8 @@
     "id": "112350",
     "memo": "[醫學影像與智慧醫療組]\n課程內容依各實驗室安排",
     "name": "專題討論 Seminar Discussion",
-    "num_limit": "10",
-    "reg_num": "0",
+    "num_limit": "12",
+    "reg_num": "12",
     "teacher": "盧家鋒、陳志成、楊逢羿、高瑀絜",
     "time": "Mab-"
   },
@@ -5694,8 +5706,8 @@
     "id": "112351",
     "memo": "[放射生物與分子影像組]\n課程內容依各實驗室安排",
     "name": "專題討論 Seminar Discussion",
-    "num_limit": "10",
-    "reg_num": "0",
+    "num_limit": "9",
+    "reg_num": "9",
     "teacher": "李易展、莊惠燕、張御展",
     "time": "Mab-"
   },
@@ -5731,7 +5743,7 @@
     "memo": "分組上課",
     "name": "科學文獻研讀與分析(下) Scientific literature reading and analysis II",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "翁雨蕙、羅清維、李曉暉、張欣暘",
     "time": "W34-YK533[YM],W34-YL403[YM]"
   },
@@ -5743,7 +5755,7 @@
     "memo": "分組上課，上課教室傳甲436和圖資405",
     "name": "論文閱讀與分析方法(下) Paper Reading and Analysis I, 2nd Semester",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "28",
     "teacher": "孫維欣、林崇智、陳儀聰、藍昇輝",
     "time": "M56-YK436[YM],M56-YL405[YM]"
   },
@@ -5779,7 +5791,7 @@
     "memo": "大三導師時間，時間地點另行安排。",
     "name": "導師時間 Class Meeting",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "張欣暘、陳俊銘、羅清維、李曉暉",
     "time": ""
   },
@@ -5791,7 +5803,7 @@
     "memo": "大四導師時間，時間地點另行安排。",
     "name": "導師時間 Class Meeting",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "31",
     "teacher": "陳儀聰、孫維欣、林崇智、藍昇輝、翁雨蕙",
     "time": ""
   },
@@ -6763,7 +6775,7 @@
     "memo": "醫放系+物輔系",
     "name": "有機化學 Organic Chemistry",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "陳傳霖",
     "time": "M34-YB100[YM]"
   },
@@ -6871,7 +6883,7 @@
     "memo": "[English Medium Course]",
     "name": "普通物理學 General Physics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "高瑀絜、郭文娟、邱爾德",
     "time": "W567-YT202[YM]"
   },
@@ -6883,7 +6895,7 @@
     "memo": "",
     "name": "普通物理學實驗 General Physics Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "37",
     "teacher": "高瑀絜、黃何雄、郭文娟、陳星宇",
     "time": "F567-YE003[YM]"
   },
@@ -7488,15 +7500,15 @@
     "time": "M56-YS415[YM]"
   },
   "1152_130211": {
-    "code": "MDPH30003",
-    "credit": "2.00",
+    "code": "MDPH30120",
+    "credit": "1.00",
     "hours": "2.00",
     "id": "130211",
     "memo": "限主修健康政法領域學生選修(113學年度入學同學選修)",
     "name": "健康政法實證討論(碩) Seminars in Health Policy and Law (Master)",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "雷文玫、郭文華、楊振昌、黃心苑、周穎政、楊秀儀、鄧宗業、簡莉盈、陳娟瑜、蒲正筠、林雅萍、梁立霖、黃宣穎、黃嵩立",
+    "teacher": "梁立霖、郭文華、楊振昌、黃心苑、周穎政、楊秀儀、鄧宗業、簡莉盈、陳娟瑜、蒲正筠、林雅萍、黃宣穎、雷文玫、黃嵩立",
     "time": "Rn5-YS221[YM]"
   },
   "1152_130212": {
@@ -8013,7 +8025,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "蔡東湖",
-    "time": "F34-YR104[YM]"
+    "time": "F6-YK533[YM]"
   },
   "1152_130604": {
     "code": "MDTM30019",
@@ -9251,18 +9263,6 @@
     "teacher": "黃宣穎、李韶芬",
     "time": "F567-YS405[YM]"
   },
-  "1152_131214": {
-    "code": "MDIH30035",
-    "credit": "2.00",
-    "hours": "2.00",
-    "id": "131214",
-    "memo": "[English Medium Course]",
-    "name": "醫學寄生蟲流行病學 Epidemiology of medical parasitic infections",
-    "num_limit": "9999",
-    "reg_num": "0",
-    "teacher": "嵇達德",
-    "time": "W56-YR104[YM]"
-  },
   "1152_131215": {
     "code": "MDIH30086",
     "credit": "2.00",
@@ -9822,7 +9822,7 @@
     "id": "131711",
     "memo": "採遠距教學，開放隨班附讀，歡迎其他系所選修。",
     "name": "開發智慧照護新藍海 Exploring a new blue ocean through the development of smart care",
-    "num_limit": "9999",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "楊曼華、孫秀卿、陳俞琪、孫家偉、陳榮治、李博仁、陳律言、羅畯義、吳佳東、石紀、朱原嘉",
     "time": "T9ab-YN419[YM]"
@@ -10592,7 +10592,7 @@
     "name": "生技醫藥產業 Biotechnology in Biomedical Industry",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "黃琤、洪小雅、王世仁、高純琇、紀威光、李應宣、蔡佳哲、蔡士昌、吳舜祺、朱博謙、張書銘、蔡屹喬、郭恆妙、彭梓涵",
+    "teacher": "黃琤、洪小雅、王世仁、高純琇、紀威光、李應宣、蔡佳哲、蔡士昌、吳舜祺、朱博謙、張書銘、蔡屹喬、郭恆妙、彭梓涵、王薰",
     "time": "T34-YB101[YM]"
   },
   "1152_132201": {
@@ -10664,7 +10664,7 @@
     "name": "專題討論(B班) Seminar",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "黃智生、孫光蕙、黃奇英、張懿欣、涂玉青、黃琤、洪小雅、呂世正、龔思豪、黃尉倫、蘇美慈",
+    "teacher": "黃智生、孫光蕙、黃奇英、張懿欣、涂玉青、黃琤、洪小雅、呂世正、龔思豪、黃尉倫、蘇美慈、張鈞豪",
     "time": "W56-YT301[YM]"
   },
   "1152_132207": {
@@ -12403,7 +12403,7 @@
     "memo": "本課程具Faculty seminar性質，全所教師與碩一生皆須參加，隔週上課。",
     "name": "科技與社會專題討論(二) Seminar on Science, Technology and Society II",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "1",
     "teacher": "范玫芳、王文基、陳嘉新、洪紹洋、彭松嶽、顧彩璇",
     "time": "F78-YX201[YM]"
   },
@@ -12752,7 +12752,7 @@
     "name": "健康政法實證討論(博) Seminars in Health Policy and Law (PhD)",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "黃宣穎、楊振昌、黃心苑、楊秀儀、鄧宗業、簡莉盈、陳娟瑜、蒲正筠、林雅萍、梁立霖、雷文玫",
+    "teacher": "楊秀儀、楊振昌、黃心苑、鄧宗業、簡莉盈、陳娟瑜、蒲正筠、林雅萍、梁立霖、黃宣穎、雷文玫",
     "time": "Rn5-YS221[YM]"
   },
   "1152_140202": {
@@ -14323,7 +14323,7 @@
     "memo": "限生命科學院生醫EMBA及管理學院EMBA學員修課。實際上課時間請參考學程公告，並請留意不能衝堂。",
     "name": "生醫科技現況與趨勢 Innovations in biomedical industry",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "蔡有光",
     "time": "Sy-YR101[YM]"
   },
@@ -14335,7 +14335,7 @@
     "memo": "限生命科學院生醫EMBA及管理學院EMBA學員修課。實際上課時間請參考學程公告，並請留意不能衝堂。",
     "name": "生醫科技創新創業計畫 Biotech Medical Innovation and Entrepreneurship Development Plan",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "江惠華",
     "time": "Sz-YR105[YM]"
   },
@@ -14634,7 +14634,7 @@
     "id": "161022",
     "memo": "",
     "name": "個人理財：做自己一生的財務顧問 Personal Finance: Becoming Your Own Lifelong Financial Advisor",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "待聘",
     "time": "T34-YT206[YM]"
@@ -14694,7 +14694,7 @@
     "id": "161027",
     "memo": "",
     "name": "中國歷代戲曲選讀 Selections of Dramas in Verse",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "賈元圓",
     "time": "M12-YX201[YM]"
@@ -14706,7 +14706,7 @@
     "id": "161028",
     "memo": "",
     "name": "中國歷代戲曲選讀 Selections of Dramas in Verse",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "賈元圓",
     "time": "M34-YX201[YM]"
@@ -14718,7 +14718,7 @@
     "id": "161029",
     "memo": "",
     "name": "從臺海實例看國際關係 Taiwan’s International Relations and Historic Events",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "曾尹亮",
     "time": "M12-YT104[YM]"
@@ -14730,7 +14730,7 @@
     "id": "161030",
     "memo": "",
     "name": "法律與人生 Law & Life",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "劉俊良",
     "time": "M34-YT204[YM]"
@@ -14742,7 +14742,7 @@
     "id": "161031",
     "memo": "",
     "name": "AI與智慧生活的倫理邊界 AI and the Ethical Boundaries of Smart Living",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "黃韋仁",
     "time": "M56-YT104[YM]"
@@ -14754,7 +14754,7 @@
     "id": "161032",
     "memo": "",
     "name": "現代散文選讀 Selected Readings of Modern Chinese Prose",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "楊芮芳",
     "time": "T12-YT204[YM]"
@@ -14766,7 +14766,7 @@
     "id": "161033",
     "memo": "",
     "name": "電影與文學 Cinema and Literature",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "楊芮芳",
     "time": "T34-YT204[YM]"
@@ -14778,7 +14778,7 @@
     "id": "161034",
     "memo": "",
     "name": "東南亞各國經濟、社會與文化 State Economics, Societies and Culture in Southeast Asia",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "林若雩",
     "time": "T12-YX501[YM]"
@@ -14790,7 +14790,7 @@
     "id": "161035",
     "memo": "",
     "name": "美國印太戰略與臺灣未來的角色 U.S. Indo-Pacific Strategy and Taiwan’s Future Role",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "林若雩",
     "time": "T34-YX501[YM]"
@@ -14802,7 +14802,7 @@
     "id": "161036",
     "memo": "",
     "name": "中國文明的興起與轉型 The Rise and Transformation  of Chinese Civilization",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "洪德先",
     "time": "T12-YX503[YM]"
@@ -14814,7 +14814,7 @@
     "id": "161037",
     "memo": "",
     "name": "法官說法-大學生必備的法學常識 What Every College Student Has to Know: Legal Common Knowledge-The Judges&#039; Version",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "張瑜鳳",
     "time": "T34-YT205[YM]"
@@ -14826,7 +14826,7 @@
     "id": "161038",
     "memo": "",
     "name": "生活中的行為科學 Behavior Science in Life",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "林文旭、劉家軒",
     "time": "T78-YT205[YM]"
@@ -14838,7 +14838,7 @@
     "id": "161039",
     "memo": "",
     "name": "智慧財產權導論 Introduction to intellectual property right",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "王世仁",
     "time": "R12-YX201[YM]"
@@ -14850,7 +14850,7 @@
     "id": "161040",
     "memo": "",
     "name": "日常生活、科技與社會 Technology and Everyday Life",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "秦先玉",
     "time": "R12-YT304[YM]"
@@ -14862,7 +14862,7 @@
     "id": "161041",
     "memo": "",
     "name": "永續治理 Governance for Sustenbility",
-    "num_limit": "0",
+    "num_limit": "10",
     "reg_num": "0",
     "teacher": "李河清",
     "time": "R78-YX202[YM]"
@@ -14874,7 +14874,7 @@
     "id": "161042",
     "memo": "",
     "name": "國際關係 International Relations",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "彭懷恩",
     "time": "F34-YT204[YM]"
@@ -14886,7 +14886,7 @@
     "id": "161043",
     "memo": "",
     "name": "財經新聞識讀 Financial News Literacy",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "彭懷恩",
     "time": "F56-YT204[YM]"
@@ -14898,7 +14898,7 @@
     "id": "161044",
     "memo": "",
     "name": "翻轉管理學 A Critical Understanding of Management",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "徐詩偉",
     "time": "F34-YT301[YM]"
@@ -14910,7 +14910,7 @@
     "id": "161045",
     "memo": "",
     "name": "翻轉管理學 A Critical Understanding of Management",
-    "num_limit": "0",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "徐詩偉",
     "time": "F56-YT301[YM]"
@@ -14922,7 +14922,7 @@
     "id": "161046",
     "memo": "",
     "name": "未來科技領導人的素養與思維 Literacy and Competence for Future Leaders",
-    "num_limit": "0",
+    "num_limit": "10",
     "reg_num": "0",
     "teacher": "洪紹洋",
     "time": "F34-YX202[YM]"
@@ -14934,7 +14934,7 @@
     "id": "161047",
     "memo": "",
     "name": "未來科技領導人的素養與思維 Literacy and Competence for Future Leaders",
-    "num_limit": "0",
+    "num_limit": "10",
     "reg_num": "0",
     "teacher": "徐詩偉",
     "time": "F78-YX202[YM]"
@@ -14970,7 +14970,7 @@
     "id": "161050",
     "memo": "",
     "name": "跨世代肢體開發探索 Intergenerational Movement Exploration and Improvisation",
-    "num_limit": "0",
+    "num_limit": "20",
     "reg_num": "0",
     "teacher": "李雪楨、方秀慈",
     "time": "R56-YB101[YM]"
@@ -14982,10 +14982,22 @@
     "id": "161051",
     "memo": "",
     "name": "社區關懷訪視與溝通技巧 Communication Skills for Community Visits",
-    "num_limit": "0",
+    "num_limit": "12",
     "reg_num": "0",
     "teacher": "李雪楨、劉依珍、廖延芳",
     "time": "T34-YT103[YM]"
+  },
+  "1152_161052": {
+    "code": "GECE00437",
+    "credit": "2.00",
+    "hours": "2.00",
+    "id": "161052",
+    "memo": "",
+    "name": "營養飲食解密 The Secrets of Nutrition and Diet",
+    "num_limit": "20",
+    "reg_num": "0",
+    "teacher": "陳喬男",
+    "time": "T34-YT301[YM]"
   },
   "1152_162000": {
     "code": "GELT10008",
@@ -15883,7 +15895,7 @@
     "memo": "",
     "name": "統計學 Statistics and Statistical Computing Language",
     "num_limit": "55",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "陶振超",
     "time": "M5678-HK114[LJ]"
   },
@@ -15907,7 +15919,7 @@
     "memo": "",
     "name": "媒體文化與社會 Media Culture and Society",
     "num_limit": "55",
-    "reg_num": "0",
+    "reg_num": "39",
     "teacher": "魏玓",
     "time": "T234-HKB08[LJ]"
   },
@@ -15919,7 +15931,7 @@
     "memo": "",
     "name": "創意與設計 Innovation and Design",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "陳維平",
     "time": "T567-HK114[LJ]"
   },
@@ -15931,7 +15943,7 @@
     "memo": "",
     "name": "數位影像設計 Digital image design",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "待聘",
     "time": "R567-HK114[LJ]"
   },
@@ -15943,7 +15955,7 @@
     "memo": "",
     "name": "人機互動概論 Human Computer Interaction",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "32",
     "teacher": "張群儀",
     "time": "T567-HKB08[LJ]"
   },
@@ -15955,7 +15967,7 @@
     "memo": "",
     "name": "導師時間 Mentor's Hours",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "俞蘋、游婉雲",
     "time": "W78-HKB08[LJ]"
   },
@@ -15979,7 +15991,7 @@
     "memo": "",
     "name": "畢業專題(上) Final Year Projet(I)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "35",
     "teacher": "陶振超、陳維平",
     "time": "TnRn-HKB08[LJ]"
   },
@@ -16099,7 +16111,7 @@
     "memo": "",
     "name": "客家與傳播 Hakka and Communication",
     "num_limit": "96",
-    "reg_num": "0",
+    "reg_num": "95",
     "teacher": "戴瑜慧",
     "time": "M234-HKB08[LJ]"
   },
@@ -16123,7 +16135,7 @@
     "memo": "",
     "name": "影音新聞實作 Video News Production",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "39",
     "teacher": "待聘",
     "time": "M567-HKB08[LJ]"
   },
@@ -16291,7 +16303,7 @@
     "memo": "",
     "name": "傳播質化研究方法 Qualitative Communication Research Methods",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "魏玓",
     "time": "F234-HK206[LJ]"
   },
@@ -16600,7 +16612,7 @@
     "credit": "1.00",
     "hours": "3.00",
     "id": "410013",
-    "memo": "生科系優先、限修過或正在選修微生物學或醫學微生物者",
+    "memo": "(因原授課教師退休，課程需調整，故115下學期擬停開)\n生科系優先、限修過或正在選修微生物學或醫學微生物者",
     "name": "微生物學實驗 Microbiology Lab.",
     "num_limit": "0",
     "reg_num": "0",
@@ -18160,7 +18172,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "514110",
-    "memo": "限外文系,建議大二修習，其他年級依照自己需求彈性修課。",
+    "memo": "[English Medium Course]限外文系,建議大二修習，其他年級依照自己需求彈性修課。",
     "name": "英國文學(二) English Literature (2)",
     "num_limit": "50",
     "reg_num": "0",
@@ -20512,7 +20524,7 @@
     "credit": "2.00",
     "hours": "3.00",
     "id": "516104",
-    "memo": "2B  限本系學生選課，外系生請加簽。",
+    "memo": "2B  限本系學生選課，外系生請加簽。授課教師：洪景華",
     "name": "工場實習 Workshop Practice",
     "num_limit": "50",
     "reg_num": "0",
@@ -20620,7 +20632,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "516113",
-    "memo": "核心選修課程(感測與控制系統)。開3/4年級",
+    "memo": "核心選修課程(感測與控制系統)。開3/4年級。授課教師：畢楨換",
     "name": "自動控制（二） Automatic Control (II)",
     "num_limit": "35",
     "reg_num": "0",
@@ -20851,7 +20863,7 @@
     "memo": "限土木系學生，大一新生優先。本系導師課程為必選課程，請務必在畢業前選修2次。",
     "name": "導師時間 Mentor's Hours",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "99",
     "teacher": "石棟鑫",
     "time": "W78-EB117[GF]"
   },
@@ -20863,7 +20875,7 @@
     "memo": "AB班",
     "name": "工程圖學(二) Engineering Graphics (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "58",
     "teacher": "莊子毅",
     "time": "Wn56-CS128-PC4["
   },
@@ -20875,7 +20887,7 @@
     "memo": "[English Medium Course]C班",
     "name": "工程圖學(二) Engineering Graphics (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "40",
     "teacher": "莊子毅",
     "time": "Rabc-CS128-PC4["
   },
@@ -20887,7 +20899,7 @@
     "memo": "AB班",
     "name": "工程材料實驗 Engineering Materials Lab.",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "58",
     "teacher": "袁宇秉",
     "time": "Tabc-EB115[GF]"
   },
@@ -20899,7 +20911,7 @@
     "memo": "[English Medium Course]C班",
     "name": "工程材料實驗 Engineering Materials Lab.",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "40",
     "teacher": "袁宇秉",
     "time": "R789-EB115[GF]"
   },
@@ -20911,7 +20923,7 @@
     "memo": "AB班",
     "name": "測量學（一） Surveying (I)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "58",
     "teacher": "張智安",
     "time": "M56-EB118[GF]"
   },
@@ -20923,7 +20935,7 @@
     "memo": "[English Medium Course]C班",
     "name": "測量學（一） Surveying (I)",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "40",
     "teacher": "黃金維",
     "time": "M56-EB115[GF]"
   },
@@ -20935,7 +20947,7 @@
     "memo": "AB班",
     "name": "測量實習（一） Surveying Practice (I)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "58",
     "teacher": "黃金維",
     "time": "Rn56-EB118[GF]"
   },
@@ -20947,7 +20959,7 @@
     "memo": "[English Medium Course]C班",
     "name": "測量實習（一） Surveying Practice (I)",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "40",
     "teacher": "張智安",
     "time": "Wn56-EB115[GF]"
   },
@@ -21439,7 +21451,7 @@
     "memo": "限大一選修，理學院科學學士學位學程學生優先。",
     "name": "基礎科學研究方法與實作(二) Introduction to Scientific Research and Implementation(II)",
     "num_limit": "30",
-    "reg_num": "0",
+    "reg_num": "27",
     "teacher": "黃立心、陳智彥、王賜聖",
     "time": "F789-SC106[GF]"
   },
@@ -21463,7 +21475,7 @@
     "memo": "限大二以上選修，理學院科學學士學位學程學生優先。",
     "name": "基礎科學研究方法與實作(四) Introduction to Scientific Research and Implementation(IV)",
     "num_limit": "30",
-    "reg_num": "0",
+    "reg_num": "17",
     "teacher": "黃立心、陳智彥、王賜聖",
     "time": "F789-SC106[GF]"
   },
@@ -22075,7 +22087,7 @@
     "memo": "跨域學程課程",
     "name": "無機化學(二) Inorganic Chemistry (2)",
     "num_limit": "60",
-    "reg_num": "55",
+    "reg_num": "56",
     "teacher": "吳淑褓",
     "time": "W234-SC159[GF]"
   },
@@ -22485,7 +22497,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "黃家耀",
-    "time": "T567-A904[GF]"
+    "time": "T234-A904[GF]"
   },
   "1152_517207": {
     "code": "MGTM20016",
@@ -23392,7 +23404,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "520021",
-    "memo": "[高雄校區]及 [新竹校區] -二校區實體遠距同步上課",
+    "memo": "[高雄校區]及 [新竹校區] -二校區實體遠距同步上課；新竹校區教室: SA312",
     "name": "訊號與系統 Signals and Systems",
     "num_limit": "140",
     "reg_num": "0",
@@ -24076,7 +24088,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "534108",
-    "memo": "專選",
+    "memo": "[English Medium Course]專選",
     "name": "跨性別電影（文類課：其他） Trans Cinema （Genre: Others）",
     "num_limit": "20",
     "reg_num": "0",
@@ -24408,12 +24420,12 @@
     "time": "R234-YX211[YM]"
   },
   "1152_534501": {
-    "code": "HSSC30039",
+    "code": "HSSC30019",
     "credit": "3.00",
     "hours": "3.00",
     "id": "534501",
     "memo": "",
-    "name": "數位文化研究概論 Introduction to Digital Culture Studies",
+    "name": "魅力、社群與成名研究 Charisma, Community and Celebrity studies",
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "邱德亮",
@@ -26098,18 +26110,6 @@
     "reg_num": "0",
     "teacher": "邱一",
     "time": "F567-EE209[GF]"
-  },
-  "1152_535304": {
-    "code": "EECN30134",
-    "credit": "3.00",
-    "hours": "3.00",
-    "id": "535304",
-    "memo": "電控所學生注意：畢業學分須修本所課程至少15學分(本所課程為永久課號EECN開頭之課程)【AI學程專業必修】",
-    "name": "機器學習 Machine Learning",
-    "num_limit": "70",
-    "reg_num": "0",
-    "teacher": "林顯易",
-    "time": "F234-EE207[GF]"
   },
   "1152_535305": {
     "code": "EECN30136",
@@ -28040,7 +28040,7 @@
     "name": "多變數回授系統之分析與設計 Analysis and Design of Multivariable",
     "num_limit": "20",
     "reg_num": "0",
-    "teacher": "黃瑞宇",
+    "teacher": "陳宗麟",
     "time": "T567-EE527[GF]"
   },
   "1152_536111": {
@@ -28138,6 +28138,54 @@
     "reg_num": "0",
     "teacher": "陳慶耀",
     "time": "T567-EE229[GF]"
+  },
+  "1152_536120": {
+    "code": "ENME30072",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "536120",
+    "memo": "",
+    "name": "熱流不穩定性控制理論 Thermo-Flow Instability Control Theory",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "胡相宸",
+    "time": "Rabc-EE230[GF]"
+  },
+  "1152_536121": {
+    "code": "ENME30073",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "536121",
+    "memo": "",
+    "name": "半導體設備真空系統導論 Introduction to Vacuum System for Semiconductor Equipment",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "黃正昇",
+    "time": "F234-EE230[GF]"
+  },
+  "1152_536122": {
+    "code": "ENME30002",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "536122",
+    "memo": "授課教師：李永明",
+    "name": "冷凍空調 Refrigeration and Air-conditioning Engineering",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "機械系",
+    "time": "R234-EE205[GF]"
+  },
+  "1152_536123": {
+    "code": "ENME30074",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "536123",
+    "memo": "授課教師：楊鎮在",
+    "name": "多物理場模擬與設計 Multiphysics Simulation and Design",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "機械系",
+    "time": "Rabc-EE229[GF]"
   },
   "1152_536200": {
     "code": "ENCV30054",
@@ -29025,7 +29073,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "康明軒",
-    "time": "T78F34-SA223[GF]"
+    "time": "T78R56-SA311[GF]"
   },
   "1152_536701": {
     "code": "SCMA30007",
@@ -30165,7 +30213,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "黃家耀",
-    "time": "T234-A901[GF]"
+    "time": "T567-A904[GF]"
   },
   "1152_537205": {
     "code": "MGTM30001",
@@ -35827,7 +35875,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "44",
+    "reg_num": "43",
     "teacher": "徐國陽",
     "time": "F78-PE[GF]"
   },
@@ -37363,7 +37411,7 @@
     "memo": "第一週上課集合地點為山下排球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "38",
     "teacher": "藍于青",
     "time": "F34-PhE[YM]"
   },
@@ -38359,7 +38407,7 @@
     "memo": "土木AB",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "43",
+    "reg_num": "54",
     "teacher": "陳建至",
     "time": "F234-SA014[GF]"
   },
@@ -38371,7 +38419,7 @@
     "memo": "[English Medium Course]土木C",
     "name": "物理實驗(二) Physics Lab. (II)",
     "num_limit": "56",
-    "reg_num": "33",
+    "reg_num": "34",
     "teacher": "陳建至",
     "time": "F234-SA015[GF]"
   },
@@ -38601,7 +38649,7 @@
     "num_limit": "48",
     "reg_num": "0",
     "teacher": "高正忠",
-    "time": "T34-A202[GF]"
+    "time": "T34-AB102[GF]"
   },
   "1152_569002": {
     "code": "GESP00017",
@@ -38613,7 +38661,7 @@
     "num_limit": "20",
     "reg_num": "0",
     "teacher": "高正忠、黃文輝",
-    "time": "T56-"
+    "time": "T56-EE129[GF]"
   },
   "1152_569003": {
     "code": "GESP00026",
@@ -38625,7 +38673,7 @@
     "num_limit": "20",
     "reg_num": "0",
     "teacher": "高正忠、黃文輝",
-    "time": "T78-"
+    "time": "T78-EE129[GF]"
   },
   "1152_569004": {
     "code": "GESP00008",
@@ -38637,7 +38685,7 @@
     "num_limit": "32",
     "reg_num": "0",
     "teacher": "李榮貴",
-    "time": "W34-"
+    "time": "W34-A315[GF]"
   },
   "1152_569005": {
     "code": "GESP00009",
@@ -38685,7 +38733,7 @@
     "num_limit": "60",
     "reg_num": "0",
     "teacher": "徐肇聰",
-    "time": "F9ab-"
+    "time": "F9ab-A302[GF]"
   },
   "1152_569009": {
     "code": "GESP00024",
@@ -38697,7 +38745,7 @@
     "num_limit": "30",
     "reg_num": "0",
     "teacher": "李元璋",
-    "time": "M56-"
+    "time": "M56-EE129[GF]"
   },
   "1152_569010": {
     "code": "GESP00007",
@@ -39009,7 +39057,7 @@
     "num_limit": "15",
     "reg_num": "0",
     "teacher": "徐微喬",
-    "time": "T34-A302[GF]"
+    "time": "T34-A301[GF]"
   },
   "1152_579002": {
     "code": "GECL00010",

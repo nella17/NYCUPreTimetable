@@ -2251,7 +2251,7 @@
     "memo": "醫二B導師時間",
     "name": "心靈成長(四) Spiritual Growth Ⅳ",
     "num_limit": "10",
-    "reg_num": "0",
+    "reg_num": "10",
     "teacher": "鄭彥甫",
     "time": "W34-"
   },
@@ -2263,7 +2263,7 @@
     "memo": "醫一B導師時間",
     "name": "心靈成長(二) Spiritual Growth Ⅱ",
     "num_limit": "12",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "劉峻宇",
     "time": "W34-"
   },
@@ -2275,7 +2275,7 @@
     "memo": "",
     "name": "生理學 Physiology",
     "num_limit": "190",
-    "reg_num": "0",
+    "reg_num": "39",
     "teacher": "林惠菁、吳鈺琳、凌憬峯、李怡萱、張原翊、簡千栩、吳莉玲、楊凱鈞、陳範宇、董萃英、舒宜芳、黃翔瑄、程子珩、曾偉誠",
     "time": "M1234T12345678W12R12345678F1234-YT001[YM]"
   },
@@ -2287,7 +2287,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "生理學實驗 Physiology Lab.",
     "num_limit": "190",
-    "reg_num": "0",
+    "reg_num": "39",
     "teacher": "林惠菁、簡千栩",
     "time": ""
   },
@@ -2299,7 +2299,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "組織學 Histology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "188",
     "teacher": "傅毓秀、鄭瓊娟、李學德、郭曉縈、蔣偉程、林坤陽、周昆達",
     "time": "M1234T12345678W12R12345678F1234-YT001[YM]"
   },
@@ -2311,7 +2311,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "組織學實驗 Lab. in Histology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "42",
     "teacher": "傅毓秀、鄭瓊娟、李學德、郭曉縈、蔣偉程、林坤陽、彭淑婷、劉皓云、蔡國樞",
     "time": "M1234T12345678W125678R12345678F1234-YED109[YM]"
   },
@@ -2323,7 +2323,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "胚胎學 Embryology",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "39",
     "teacher": "傅毓秀、侯珮珊、李學德、王先逸",
     "time": "M1234T12345678W12R12345678F1234-YT001[YM]"
   },
@@ -2359,7 +2359,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "醫學遺傳學 Medical Genetics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "39",
     "teacher": "陳燕彰、楊智宇、鍾明怡",
     "time": "M1234T12345678W12R12345678F1234-YT001[YM]"
   },
@@ -2371,7 +2371,7 @@
     "memo": "",
     "name": "導師時間 Class Meeting",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "149",
     "teacher": "楊智傑、黃金洲、宋思賢、紀乃方、梁立霖、梁仁峯、林祐霆、郭曉縈、吳莉玲、陳明德、黃文彬、王維庭、陳威志",
     "time": ""
   },
@@ -2840,7 +2840,7 @@
     "name": "口腔解剖學實驗 Oral Anatomy Lab.",
     "num_limit": "50",
     "reg_num": "42",
-    "teacher": "楊政杰、高壽延、涂曦丰、林宥成、洪凱風、吳政憲、于恩浩、吳和泰、邱昱瑋、成函潔",
+    "teacher": "楊政杰、涂曦丰、林宥成、洪凱風、吳政憲、于恩浩、吳和泰、邱昱瑋、成函潔",
     "time": "T34-YD210[YM]"
   },
   "1152_111514": {
@@ -3308,7 +3308,7 @@
     "name": "口腔顎面外科學 Oral & Maxillofacial Surgery",
     "num_limit": "9999",
     "reg_num": "41",
-    "teacher": "吳政憲、高壽延、楊政杰、涂曦丰、洪凱風、劉崇基、蔣維凡、羅文良、劉巡宇、成函潔、劉子綸、何翊芸",
+    "teacher": "吳政憲、楊政杰、涂曦丰、洪凱風、高壽延、劉崇基、蔣維凡、羅文良、劉巡宇、成函潔、劉子綸、何翊芸",
     "time": "F234-YD105[YM]"
   },
   "1152_111555": {
@@ -3320,7 +3320,7 @@
     "name": "牙科技術觀摩 Clinical Skills Demonstration in Dentistry",
     "num_limit": "50",
     "reg_num": "41",
-    "teacher": "羅文良、高壽延、謝達斌、李士元、張國威、楊政杰、洪凱風、耿藝文、賴玉玲、吳政憲、施文宇、楊淑芬、何怡青、陳恒理、林怡君、董愛康、吳姿瑩、吳詩韻、陳軒弘、陳大中、陳雅琪、陳江雲、成函潔、謝春怡、蔡佳倫、鄭冬慧、何翊芸、李思瑾、莊凱翔、李睿仁、劉妍君、張景智",
+    "teacher": "羅文良、謝達斌、李士元、張國威、楊政杰、洪凱風、耿藝文、高壽延、賴玉玲、吳政憲、施文宇、楊淑芬、何怡青、陳恒理、林怡君、董愛康、吳姿瑩、吳詩韻、陳軒弘、陳大中、陳雅琪、陳江雲、成函潔、謝春怡、蔡佳倫、鄭冬慧、何翊芸、李思瑾、莊凱翔、李睿仁、劉妍君、張景智",
     "time": "F56789a-"
   },
   "1152_111557": {
@@ -3428,8 +3428,8 @@
     "name": "兒童護理學 Pediatric Nursing",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "陳紀雯、鄭夙芬、蔡慈儀、張瑞文、劉佩青、楊翠芬、沈青青、曾偉杰",
-    "time": "M12345678T12345678-YN416[YM]"
+    "teacher": "陳紀雯、鄭夙芬、張瑞文、劉佩青、楊翠芬、沈青青、曾偉杰、陳彥如",
+    "time": "M12345678T12345678W12345678-YN416[YM]"
   },
   "1152_111806": {
     "code": "NSDN20007",
@@ -3440,7 +3440,7 @@
     "name": "兒童護理學實習 Pediatric Nursing Practice",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "陳紀雯、劉佩青、賴品欣、謝宜娟、黃晨艷、林姵蓉、簡英雅",
+    "teacher": "陳紀雯、劉佩青、賴品欣、黃晨艷、林姵蓉、簡英雅",
     "time": "M12345678T12345678W12345678-"
   },
   "1152_111807": {
@@ -3608,7 +3608,7 @@
     "name": "醫院臨床實習 Clinical Pharmacy Practice Experience",
     "num_limit": "9999",
     "reg_num": "26",
-    "teacher": "姜紹青、黃金洲、馮嘉毅、楊振昌、陳涵栩、張瑞文、林邑璁、陳怡仁、蔡佩君、陳謄州、黃世宗、陳育民、彭殿王、蘇建維、陳明翰、陳明晃、唐高駿、顏秀如、周月卿、王鑑瀛、張豫立、張效煌、許家禎、陳寬軒、賴昭誠、李珮甄、洪君儀、周中偉、趙大中、尹彙文、江東鴻、吳承學、陳亮宇、劉耀中、余文光、陳正彥、周睿信、鄒嘉玲、黃偉銘、周千瀅、何沁沁、林于瑄、陳慶鴻、林家潔、黃瑩瑀、盧志嘉、王怡凱、王笙帆、陳宥任、朱裕文、黃鈴茹、雷浩然、李致穎、鍾孟軒、楊子涵、陳美瑜、施立于、胡藜方、王明業、趙凡琇、陳伯亮、廖怡茹、侯明欣、劉兆鴻、張時杰",
+    "teacher": "姜紹青、黃金洲、馮嘉毅、楊振昌、張瑞文、林邑璁、陳怡仁、蔡佩君、陳謄州、黃世宗、陳育民、彭殿王、蘇建維、陳明翰、陳明晃、唐高駿、顏秀如、周月卿、王鑑瀛、張豫立、張效煌、許家禎、陳寬軒、賴昭誠、李珮甄、洪君儀、周中偉、趙大中、尹彙文、江東鴻、吳承學、陳亮宇、劉耀中、余文光、陳正彥、周睿信、鄒嘉玲、黃偉銘、周千瀅、何沁沁、林于瑄、陳慶鴻、林家潔、黃瑩瑀、盧志嘉、王怡凱、王笙帆、陳宥任、朱裕文、黃鈴茹、雷浩然、李致穎、鍾孟軒、楊子涵、陳美瑜、施立于、胡藜方、王明業、趙凡琇、陳伯亮、廖怡茹、侯明欣、劉兆鴻、張時杰",
     "time": "M1234n5678T1234n5678W1234n5678R1234n5678F1234n5678-"
   },
   "1152_111904": {
@@ -3812,7 +3812,7 @@
     "name": "專題討論(A班) Seminar",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "張懿欣、涂玉青、黃琤、洪小雅、呂世正、龔思豪、黃智生、黃尉倫、蘇美慈",
+    "teacher": "張懿欣、張佩靖、洪小雅、張清貿、呂世正、黃智生、張原翊、黃尉倫、張鈞豪",
     "time": "M56-YT301[YM]"
   },
   "1152_112002": {
@@ -3848,7 +3848,7 @@
     "name": "專題討論(B班) Seminar",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "蘇美慈、孫光蕙、張懿欣、涂玉青、黃琤、洪小雅、呂世正、龔思豪、黃智生、黃尉倫",
+    "teacher": "蘇美慈、涂玉青、王湘翠、許翺麟、林東毅、洪小雅、陳紀如、黃智生、黃尉倫、高正彥、許博琛、張鈞豪",
     "time": "F34-YT103[YM]"
   },
   "1152_112005": {
@@ -4028,7 +4028,7 @@
     "name": "生技與醫檢(一) Biotechnology and Laboratory Sciences(I)",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "洪小雅、孫光蕙、張懿欣、涂玉青、黃琤、呂世正、龔思豪、黃尉倫、蘇美慈",
+    "teacher": "洪小雅、孫光蕙、張懿欣、涂玉青、黃琤、呂世正、龔思豪、黃智生、黃尉倫、蘇美慈、張鈞豪",
     "time": "R34-YB101[YM]"
   },
   "1152_112100": {
@@ -4472,7 +4472,7 @@
     "name": "物理治療鑑別診斷(一) Differential Diagnosis for Physical Therapists (I)",
     "num_limit": "45",
     "reg_num": "0",
-    "teacher": "謝至鎠、王子娟、施怡芬、楊雅如、陳喬男、李雪楨、黃崇舜、施惠婷、陳博因、黃郁潔",
+    "teacher": "謝至鎠、王子娟、施怡芬、楊雅如、陳喬男、潘俐伶、李雪楨、黃崇舜、施惠婷、陳博因、黃郁潔",
     "time": "T34-YB602[YM]"
   },
   "1152_112212": {
@@ -5120,7 +5120,7 @@
     "name": "放射化學實驗 Radiochemistry Lab.",
     "num_limit": "9999",
     "reg_num": "37",
-    "teacher": "吳駿一、王信二",
+    "teacher": "吳駿一、王信二、張文議",
     "time": "M234-YB458[YM]"
   },
   "1152_112302": {
@@ -5961,7 +5961,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "陳威儀、郭津岑、張崇德",
-    "time": "T56-CS100[GF],T56-YT305[YM]"
+    "time": "T56-A302[GF],T56-YT305[YM]"
   },
   "1152_112901": {
     "code": "MDDC10001",
@@ -6079,7 +6079,7 @@
     "memo": "醫學系一年級選課需經主課嵇達德老師同意，請填寫手動選課單申請，未經申請者一律擋修。",
     "name": "寄生蟲學 Parasitology",
     "num_limit": "200",
-    "reg_num": "106",
+    "reg_num": "117",
     "teacher": "嵇達德、廖皎君、陳正成",
     "time": "M56-YT001[YM]"
   },
@@ -6103,7 +6103,7 @@
     "memo": "醫學系一年級選課需經主課嵇達德老師同意，請填寫手動選課單申請，未經申請者一律擋修。",
     "name": "寄生蟲學實驗 Parasitology Lab.",
     "num_limit": "150",
-    "reg_num": "106",
+    "reg_num": "117",
     "teacher": "嵇達德、廖皎君",
     "time": "M78-YEC211[YM]"
   },
@@ -6428,7 +6428,7 @@
     "name": "中醫生理學 Chinese Medicine Physiology",
     "num_limit": "28",
     "reg_num": "28",
-    "teacher": "張清貿、洪裕強、謝伯駿、黃伯瑜、林虹均、戴毓萱",
+    "teacher": "張清貿、洪裕強、陳光偉、黃伯瑜、林虹均、戴毓萱",
     "time": "T234-A212[GF]"
   },
   "1152_113903": {
@@ -6500,7 +6500,7 @@
     "name": "中醫醫院觀摩學習(一) Hospital Clinical Observation Program of Chinese Medicine(1)",
     "num_limit": "30",
     "reg_num": "0",
-    "teacher": "林東毅、洪裕強、許中華、張清貿、龔彥穎、吳建隆、楊仁鄰、廖麗蘭、彭溫雅、邱榮鵬、蔡文興、黃伯瑜、陳建宏",
+    "teacher": "林東毅、洪裕強、許中華、張清貿、龔彥穎、彭溫雅、吳建隆、楊仁鄰、廖麗蘭、邱榮鵬、蔡文興、黃伯瑜、陳建宏",
     "time": "F9-"
   },
   "1152_113909": {
@@ -6536,7 +6536,7 @@
     "name": "心靈成長 Spiritual growth (mentor time)",
     "num_limit": "15",
     "reg_num": "0",
-    "teacher": "盧美光、洪裕強、陳律言、廖咨詠、彭溫雅",
+    "teacher": "盧美光、彭溫雅",
     "time": "Tn-YK912[YM]"
   },
   "1152_113912": {
@@ -6585,7 +6585,7 @@
     "num_limit": "24",
     "reg_num": "24",
     "teacher": "彭溫雅",
-    "time": "F34-YK912[YM]"
+    "time": "W34-YK912[YM]"
   },
   "1152_113916": {
     "code": "MDCH10008",
@@ -6647,6 +6647,18 @@
     "teacher": "蘇家玉",
     "time": "M34-YL403[YM]"
   },
+  "1152_113921": {
+    "code": "MDCH10007",
+    "credit": "1.00",
+    "hours": "1.00",
+    "id": "113921",
+    "memo": "",
+    "name": "心靈成長 Spiritual growth (mentor time)",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "",
+    "time": ""
+  },
   "1152_114000": {
     "code": "MDDF20001",
     "credit": "2.00",
@@ -6703,7 +6715,7 @@
     "memo": "醫學系",
     "name": "有機化學 Organic Chemistry",
     "num_limit": "9999",
-    "reg_num": "110",
+    "reg_num": "122",
     "teacher": "蔡有光、林照雄、廖韋晴",
     "time": "T7R34-YX216[YM]"
   },
@@ -6871,7 +6883,7 @@
     "memo": "",
     "name": "普通物理學(二) General Physics II",
     "num_limit": "9999",
-    "reg_num": "46",
+    "reg_num": "58",
     "teacher": "饒啟文、卓冠宇、陳浩夫、賈世璿",
     "time": "M56-YX216[YM]"
   },
@@ -6931,7 +6943,7 @@
     "memo": "",
     "name": "微積分(二) Calculus II",
     "num_limit": "9999",
-    "reg_num": "77",
+    "reg_num": "89",
     "teacher": "王禹超",
     "time": "T34-EE129[GF],T34-YX406[YM]"
   },
@@ -7688,7 +7700,7 @@
     "name": "專題討論(碩士班中文) Seminar MI",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "陳世彬、楊慕華、楊盈盈、黃柏勳、李美璇、楊智宇、陳斯婷、賴峻毅、廖皎君、陶秘華、蘇建維、楊懷壹、魏耀揮、梁毓津、吳肇卿",
+    "teacher": "陳世彬、楊盈盈、黃柏勳、李美璇、楊智宇、陳斯婷、賴峻毅、廖皎君、陶秘華、蘇建維、楊懷壹、魏耀揮、吳肇卿、楊慕華、梁毓津",
     "time": "R34-YL404[YM]"
   },
   "1152_130301": {
@@ -7980,12 +7992,12 @@
     "time": "M34-YN511[YM]"
   },
   "1152_130600": {
-    "code": "MDCH10028",
+    "code": "MDTM30073",
     "credit": "2.00",
     "hours": "2.00",
     "id": "130600",
     "memo": "",
-    "name": "產業創新管理 Industrial Innovation Management",
+    "name": "中醫產業創新管理 Innovation Management in Chinese Medicine Industry",
     "num_limit": "30",
     "reg_num": "0",
     "teacher": "蘇信寧、郭國泰、劉福運",
@@ -8084,7 +8096,7 @@
     "name": "傳統醫藥學綜論 Comprehansive Introduction of Traditional Medicine",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "陳方佩、洪裕強、盧美光、傅淑玲、黃怡超、蔡東湖、林滿玉、許中華、藍耿立、陳日榮、林東毅、張清貿、龔彥穎、陳裕仁、邱仁輝、林麗純、劉國同、王致又、簡采汝、徐蔚泓、彭溫雅、林舜穀、羅明宇",
+    "teacher": "陳方佩、洪裕強、盧美光、傅淑玲、黃怡超、蔡東湖、林滿玉、許中華、藍耿立、陳日榮、林東毅、張清貿、龔彥穎、彭溫雅、陳裕仁、邱仁輝、林麗純、劉國同、王致又、簡采汝、徐蔚泓、林舜穀、羅明宇",
     "time": "R56-YR101[YM]"
   },
   "1152_130609": {
@@ -8144,7 +8156,7 @@
     "name": "傳統中國醫學概論(含見習) Introduction on theory and clinical practice of traditional Chinese medicine",
     "num_limit": "6",
     "reg_num": "0",
-    "teacher": "龔彥穎、黃怡超、陳方佩、林東毅、張清貿、陳柏勳、楊仁鄰、彭溫雅、Gregory Zimmerman",
+    "teacher": "龔彥穎、黃怡超、陳方佩、林東毅、張清貿、陳柏勳、彭溫雅、楊仁鄰、Gregory Zimmerman",
     "time": "M1234n5678T1234n5678W1234n5678-"
   },
   "1152_130614": {
@@ -8301,7 +8313,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "蔡篤堅",
-    "time": ""
+    "time": "S567-"
   },
   "1152_130800": {
     "code": "MDEO30074",
@@ -8720,7 +8732,7 @@
     "name": "醫學概論 Introduction to Clinical Medicine",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "吳俊穎、楊慕華、吳貞宜、莊宜芳、丁乾坤、鄭浩民、洪煥程、李友專、許耀峻、陳怡如、郭冠良、李毅信",
+    "teacher": "吳俊穎、吳貞宜、莊宜芳、丁乾坤、鄭浩民、洪煥程、李友專、許耀峻、楊慕華、陳怡如、郭冠良、李毅信",
     "time": "R78-YR105[YM]"
   },
   "1152_131007": {
@@ -8815,7 +8827,7 @@
     "memo": "除生醫資訊所、跨領域醫學學程、不分系、醫學系外，不開放外系、所選修，生醫資訊所、不分一、醫一B合班上課。",
     "name": "抽象思考與演算法 Abstraction and Algorithms",
     "num_limit": "9999",
-    "reg_num": "11",
+    "reg_num": "23",
     "teacher": "巫坤品",
     "time": "W78-YL401[YM]"
   },
@@ -9030,7 +9042,7 @@
     "id": "131112",
     "memo": "",
     "name": "腦疾病的分子透視 The Molecular Vision of Brain Diseases",
-    "num_limit": "20",
+    "num_limit": "14",
     "reg_num": "0",
     "teacher": "張家祥",
     "time": "F34-"
@@ -10616,7 +10628,7 @@
     "name": "醫學分子檢驗學 Molecular Diagnosis in Medicine",
     "num_limit": "9999",
     "reg_num": "50",
-    "teacher": "黃智生、吳韋訥、孫光蕙、涂玉青、呂世正、龔思豪、洪舜郁、吳俊忠、游雅言、何祥齡、洪加政",
+    "teacher": "黃智生、孫光蕙、牛道明、涂玉青、呂世正、龔思豪、洪舜郁、吳俊忠、游雅言、何祥齡、洪加政、陳冠元",
     "time": "W78-YT104[YM]"
   },
   "1152_132203": {
@@ -11240,7 +11252,7 @@
     "name": "核醫藥物學研究方法 Methodology for Radiopharmaceutical Research",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "吳駿一、王信二、張志賢",
+    "teacher": "吳駿一、王信二、張志賢、張文議",
     "time": "M9a-YB101[YM]"
   },
   "1152_132501": {
@@ -11480,7 +11492,7 @@
     "name": "智慧生醫概論 Introduction of Smart Biomedicine",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "郭文娟、吳育德、高甫仁、李美璇、賴穎暉、盧家鋒、卓冠宇、兵岳忻、陳奕帆、賈世璿、李超煌、邱爾德、饒啟文",
+    "teacher": "郭文娟、吳育德、李美璇、賴穎暉、盧家鋒、卓冠宇、兵岳忻、陳奕帆、賈世璿、李超煌、邱爾德、饒啟文",
     "time": "Wab-YK533[YM]"
   },
   "1152_132603": {
@@ -11516,7 +11528,7 @@
     "name": "專題討論 Seminar",
     "num_limit": "9999",
     "reg_num": "59",
-    "teacher": "饒啟文、吳育德、高甫仁、薛特、郭文娟、陳奕帆、賈世璿、蘇佳沂",
+    "teacher": "饒啟文、吳育德、薛特、郭文娟、陳奕帆、賈世璿、蘇佳沂",
     "time": "M56-YK208[YM]"
   },
   "1152_132606": {
@@ -12032,7 +12044,7 @@
     "name": "高等蛋白質體學 Advanced Proteomics",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "蔡有光、廖辰中、吳韋訥",
+    "teacher": "蔡有光、廖辰中",
     "time": "M34-YL402[YM]"
   },
   "1152_132904": {
@@ -12068,7 +12080,7 @@
     "name": "腫瘤生物學(二):基因轉錄與癌症形成之機轉 Transcription and Mechanism of Tumorigenesis",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "陳威儀、陳美瑜、鄭子豪、葉添順、楊慕華、黃奇英、王琬菁、黎萬君、陳鴻震、陳紀如、曾炳輝、姜為中、張崇德、李華容、夏國強",
+    "teacher": "陳威儀、陳美瑜、鄭子豪、葉添順、黃奇英、王琬菁、黎萬君、陳鴻震、陳紀如、曾炳輝、姜為中、張崇德、楊慕華、李華容、夏國強",
     "time": "F34-YC501[YM]"
   },
   "1152_132907": {
@@ -12224,7 +12236,7 @@
     "name": "跨領域科學在細胞移動研究之應用 Multidisciplinary approaches for cell migration  ",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "李曉暉、陳胤全、楊慕華、郭津岑、蔡金吾、羅俊民",
+    "teacher": "李曉暉、陳胤全、郭津岑、蔡金吾、楊慕華",
     "time": "R78-YK101[YM]"
   },
   "1152_133009": {
@@ -12788,7 +12800,7 @@
     "name": "疾病的分子與病理機轉 Molecular and Pathological Mechanisms of Diseases",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "陳世彬、牛道明、楊慕華、洪榮志、楊智宇、陳斯婷、陳志強、詹宇鈞、李建賢、林幸榮、周德盈、洪成志、陳一銘、葉奕成、吳肇卿",
+    "teacher": "陳世彬、牛道明、洪榮志、楊智宇、陳斯婷、陳志強、詹宇鈞、李建賢、林幸榮、周德盈、吳肇卿、楊慕華、洪成志、陳一銘、葉奕成",
     "time": "R12-YL405[YM]"
   },
   "1152_140301": {
@@ -12848,7 +12860,7 @@
     "name": "再生生物醫學特論 Advanced Regenerative Biology and Medicine",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "楊智宇、楊慕華、黃柏勳、陳志強、賴峻毅、李怡慧、何慧君、翁仕明、鄭明德、郭紘志、周秀慧",
+    "teacher": "楊智宇、黃柏勳、陳志強、賴峻毅、李怡慧、何慧君、翁仕明、楊慕華、鄭明德、郭紘志、周秀慧",
     "time": "R34-YL405[YM]"
   },
   "1152_140307": {
@@ -12872,7 +12884,7 @@
     "name": "專題討論(博士班一) Seminar DI",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "陳世彬、鄭彥甫、楊慕華、黃奇英、楊盈盈、黃柏勳、楊智宇、陳斯婷、陳志強、賴峻毅、廖皎君、吳成文、陶秘華、林錫勳、魏耀揮、陳宜民、謝世良、王鵬惠、陳建良、梁毓津、陳一銘、吳肇卿",
+    "teacher": "陳世彬、鄭彥甫、黃奇英、楊盈盈、黃柏勳、楊智宇、陳斯婷、陳志強、賴峻毅、廖皎君、吳成文、陶秘華、林錫勳、魏耀揮、陳宜民、謝世良、王鵬惠、楊慕華、陳建良、梁毓津、陳一銘、吳肇卿",
     "time": "R78-YL405[YM]"
   },
   "1152_140309": {
@@ -12920,7 +12932,7 @@
     "name": "基因體醫學 Advanced Genomic Medicine",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "楊慕華、黃宣誠、牛道明、吳俊穎、李美璇、陳世彬、楊智宇、陳斯婷、蔡明翰、阮麗蓉、張偉嶠、黃韻如、周祐吉",
+    "teacher": "楊慕華、牛道明、吳俊穎、李美璇、陳世彬、楊智宇、陳斯婷、蔡明翰、阮麗蓉、張偉嶠、黃韻如、周祐吉",
     "time": "R56-YL405[YM]"
   },
   "1152_140313": {
@@ -12956,7 +12968,7 @@
     "name": "分子細胞生物學研究技術 Techniques of molecular Biological Research",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "陳斯婷、牛道明、葉添順、楊慕華、黃奇英、邱士華、張佩靖、陳志強、何橈通、楊永正、陳志學、楊逸萍",
+    "teacher": "陳斯婷、牛道明、葉添順、黃奇英、邱士華、張佩靖、陳志強、何橈通、楊永正、楊慕華、陳志學、楊逸萍",
     "time": "F34-YL405[YM]"
   },
   "1152_140316": {
@@ -14216,7 +14228,7 @@
     "name": "高齡暨長照實習 Senior citizen and long-term care internship",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "楊曼華、陳怡如、廖咨詠",
+    "teacher": "楊曼華、黃子庭、陳怡如、廖咨詠、鍾若男",
     "time": "W12345678-"
   },
   "1152_150206": {
@@ -15740,7 +15752,7 @@
     "name": "研究方法概論(一) Introduction to Research Methods(I)",
     "num_limit": "60",
     "reg_num": "48",
-    "teacher": "莊雅仲",
+    "teacher": "蔡晏霖",
     "time": "W234-HKB09[LJ]"
   },
   "1152_310007": {
@@ -15752,7 +15764,7 @@
     "name": "論文專題與畢業製作(一)  Graduation Project (I)",
     "num_limit": "9999",
     "reg_num": "45",
-    "teacher": "蔡晏霖、潘美玲",
+    "teacher": "蔡晏霖、連瑞枝、林秀幸、簡美玲、潘美玲、張藝曦、盧正恒、劉大和、許維德、朱華瑄、吳映青、林榮盛、柯朝欽",
     "time": ""
   },
   "1152_310008": {
@@ -16448,7 +16460,7 @@
     "name": "客語與公共事務專題 Topics on Hakka and Public Affairs",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "羅烈師",
+    "teacher": "客家專班",
     "time": "Mabc-HK206[LJ]"
   },
   "1152_410000": {
@@ -17746,18 +17758,6 @@
     "reg_num": "0",
     "teacher": "徐慈璟",
     "time": "M56-HC104[GF]"
-  },
-  "1152_514005": {
-    "code": "HSCH00007",
-    "credit": "3.00",
-    "hours": "3.00",
-    "id": "514005",
-    "memo": "本課程人數上限為40人，依初選階段逐階調整，跨域學程學生優先。",
-    "name": "數位影像創作 Digital Image Design",
-    "num_limit": "20",
-    "reg_num": "0",
-    "teacher": "羅曉愉",
-    "time": "F234-HC103[GF]"
   },
   "1152_514006": {
     "code": "HSCH10017",
@@ -19566,7 +19566,7 @@
     "id": "515202",
     "memo": "3年級 [固態電子組必修] 。外系學生請紙本加簽，且需繳交材料費6000元。\n",
     "name": "半導體實驗 Semiconductor Lab.",
-    "num_limit": "45",
+    "num_limit": "43",
     "reg_num": "36",
     "teacher": "李宗恩",
     "time": "M78-EE130[GF],M56-EE207[GF]"
@@ -19617,7 +19617,7 @@
     "num_limit": "70",
     "reg_num": "56",
     "teacher": "李義明",
-    "time": "M78R34-ED219[GF]"
+    "time": "M78R34-AB102[GF]"
   },
   "1152_515207": {
     "code": "EEDM10024",
@@ -22365,7 +22365,7 @@
     "num_limit": "25",
     "reg_num": "24",
     "teacher": "水敬心",
-    "time": "T234-A316[GF]"
+    "time": "T234-A302[GF]"
   },
   "1152_517014": {
     "code": "MGCM10009",
@@ -24100,7 +24100,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "534109",
-    "memo": "專選，\n選修此門課的碩士生，需同時修習「英漢語意形式分析實作」(Practicing Formal Semantic Analysis in English and Chinese)，以達完整訓練。",
+    "memo": "專選，\n選修此門課的碩士生，需同時修習「英漢語意形式分析實作」(Practicing Formal Semantic Analysis in English and Chinese)，以達完整訓練。華語教學學程",
     "name": "英漢語意探索 Exploring Semantics in English and Chinese ",
     "num_limit": "27",
     "reg_num": "0",
@@ -28653,7 +28653,7 @@
     "num_limit": "60",
     "reg_num": "0",
     "teacher": "陳三元",
-    "time": "W234-EF207[GF]"
+    "time": "M234-EF202[GF]"
   },
   "1152_536312": {
     "code": "ENMS30055",
@@ -29154,7 +29154,7 @@
     "id": "536707",
     "memo": "",
     "name": "演算法 Algorithms",
-    "num_limit": "9999",
+    "num_limit": "50",
     "reg_num": "0",
     "teacher": "官大智",
     "time": "W567-SA223[GF]"
@@ -30309,7 +30309,7 @@
     "num_limit": "50",
     "reg_num": "0",
     "teacher": "黃寬丞",
-    "time": "M789-A901[GF]"
+    "time": "T234-A901[GF]"
   },
   "1152_537301": {
     "code": "MGTM30024",
@@ -31436,7 +31436,7 @@
     "name": "深度學習 Deep Learning",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "廖元甫、陳志成",
+    "teacher": "廖元甫",
     "time": "W234-A305[GF]"
   },
   "1152_539102": {
@@ -31686,7 +31686,7 @@
     "id": "545461",
     "memo": "",
     "name": "智慧醫療資料分析程式設計 Programming for Intelligent Medical Data",
-    "num_limit": "60",
+    "num_limit": "30",
     "reg_num": "0",
     "teacher": "羅畯義",
     "time": "T567-EE117[GF]"
@@ -34307,6 +34307,18 @@
     "teacher": "羅仕宇",
     "time": "F34-HB110[GF]"
   },
+  "1152_561076": {
+    "code": "GECG00085",
+    "credit": "1.00",
+    "hours": "1.00",
+    "id": "561076",
+    "memo": "",
+    "name": "藥學知多少 An introductory guide to pharmacy",
+    "num_limit": "50",
+    "reg_num": "0",
+    "teacher": "吳宗軒、林滿玉、姜紹青、陳惠亭、陳謄州、黃世宗、康照洲",
+    "time": "T34-A202[GF]"
+  },
   "1152_561500": {
     "code": "GEGE00019",
     "credit": "2.00",
@@ -34342,6 +34354,18 @@
     "reg_num": "0",
     "teacher": "楊谷洋",
     "time": ""
+  },
+  "1152_561503": {
+    "code": "GEGE00011",
+    "credit": "2.00",
+    "hours": "2.00",
+    "id": "561503",
+    "memo": "",
+    "name": "科技與博雅之反思 Reflections on S＆T and Liberal Arts",
+    "num_limit": "50",
+    "reg_num": "0",
+    "teacher": "吳易忠、林文旭、胡慧蘭、王維菁、陳智、戴立嘉、劉佩青、陳翎、林炯源、水敬心、程海東",
+    "time": "M56-A306[GF]"
   },
   "1152_562000": {
     "code": "GELT20033",
@@ -34809,7 +34833,7 @@
     "num_limit": "20",
     "reg_num": "0",
     "teacher": "湯宜臻",
-    "time": "W34-"
+    "time": "W34-A301[GF]"
   },
   "1152_562039": {
     "code": "GELT20054",
@@ -34845,7 +34869,7 @@
     "num_limit": "20",
     "reg_num": "0",
     "teacher": "湯宜臻",
-    "time": "W56-"
+    "time": "W56-A301[GF]"
   },
   "1152_562042": {
     "code": "GELT20054",
@@ -37387,7 +37411,7 @@
     "memo": "第一週上課集合地點為活動中心3樓桌球教室。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "19",
+    "reg_num": "31",
     "teacher": "黃中興",
     "time": "W56-PhE[YM]"
   },
@@ -37819,7 +37843,7 @@
     "memo": "[English Medium Course]",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "70",
-    "reg_num": "79",
+    "reg_num": "80",
     "teacher": "王賜聖",
     "time": "M78R34-SC106[GF]"
   },
@@ -38697,7 +38721,7 @@
     "num_limit": "60",
     "reg_num": "0",
     "teacher": "李榮貴",
-    "time": "W12-A204[GF]"
+    "time": "W12-A203[GF]"
   },
   "1152_569006": {
     "code": "GESP00009",
@@ -40423,7 +40447,7 @@
     "memo": "電機組電機班，上課地點：國防大學理工學院",
     "name": "導師輔導(6) Tutor Guidance(6)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "鄭紹宏",
     "time": "M12-"
   },
@@ -40435,7 +40459,7 @@
     "memo": "電機組電子班，上課地點：國防大學理工學院，授課教師：康冠敏老師",
     "name": "導師輔導(6) Tutor Guidance(6)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "系統工程",
     "time": "M12-"
   },
@@ -40471,7 +40495,7 @@
     "memo": "動力組兵器班，上課地點：國防大學理工學院",
     "name": "導師輔導(6) Tutor Guidance(6)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "5",
     "teacher": "葉昭南",
     "time": "M12-"
   },
@@ -40495,7 +40519,7 @@
     "memo": "動力組造船班，上課地點：國防大學理工學院",
     "name": "導師輔導(6) Tutor Guidance(6)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "9",
     "teacher": "王樂民",
     "time": "M12-"
   },
@@ -40531,7 +40555,7 @@
     "memo": "電機組電機班，上課地點：國防大學理工學院",
     "name": "導師輔導(8) Tutor Guidance(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "9",
     "teacher": "楊家宏",
     "time": "M12-"
   },
@@ -40543,7 +40567,7 @@
     "memo": "電機組電子班，上課地點：國防大學理工學院",
     "name": "導師輔導(8) Tutor Guidance(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "10",
     "teacher": "謝育立",
     "time": "M12-"
   },
@@ -40555,7 +40579,7 @@
     "memo": "化材組化學班+材料班，上課地點：國防大學理工學院",
     "name": "導師輔導(8) Tutor Guidance(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "21",
     "teacher": "俞勝為",
     "time": "M12-"
   },
@@ -40567,7 +40591,7 @@
     "memo": "環資組第一班，上課地點：國防大學理工學院",
     "name": "導師輔導(8) Tutor Guidance(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "侯昭平",
     "time": "M12-"
   },
@@ -40579,7 +40603,7 @@
     "memo": "環資組第二班，上課地點：國防大學理工學院",
     "name": "導師輔導(8) Tutor Guidance(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "13",
     "teacher": "林玉菁",
     "time": "M12-"
   },
@@ -40591,7 +40615,7 @@
     "memo": "動力組兵器班，上課地點：國防大學理工學院",
     "name": "導師輔導(8) Tutor Guidance(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "6",
     "teacher": "陳幼良",
     "time": "M12-"
   },
@@ -40603,7 +40627,7 @@
     "memo": "動力組車輛班，上課地點：國防大學理工學院",
     "name": "導師輔導(8) Tutor Guidance(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "6",
     "teacher": "黃寶錩",
     "time": "M12-"
   },
@@ -40612,7 +40636,7 @@
     "credit": ".00",
     "hours": "2.00",
     "id": "910037",
-    "memo": "動力組造船班，上課地點：國防大學理工學院",
+    "memo": "(停開)",
     "name": "導師輔導(8) Tutor Guidance(8)",
     "num_limit": "9999",
     "reg_num": "0",
@@ -40627,7 +40651,7 @@
     "memo": "資工組系統班+網攻班，上課地點：國防大學理工學院",
     "name": "導師輔導(8) Tutor Guidance(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "張凱威",
     "time": "M12-"
   },
@@ -40639,7 +40663,7 @@
     "memo": "機航組航空班+機械班，上課地點：國防大學理工學院",
     "name": "導師輔導(8) Tutor Guidance(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "方友霖",
     "time": "M12-"
   },
@@ -40651,7 +40675,7 @@
     "memo": "電機組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(8) Physical Education(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "系統工程",
     "time": "R12-"
   },
@@ -40663,7 +40687,7 @@
     "memo": "化材組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(8) Physical Education(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "21",
     "teacher": "系統工程",
     "time": "R34-"
   },
@@ -40675,7 +40699,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(8) Physical Education(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "27",
     "teacher": "系統工程",
     "time": "R12-"
   },
@@ -40687,7 +40711,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(8) Physical Education(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "系統工程",
     "time": "R34-"
   },
@@ -40699,7 +40723,7 @@
     "memo": "資工組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(8) Physical Education(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "系統工程",
     "time": "R12-"
   },
@@ -40711,7 +40735,7 @@
     "memo": "機航組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(8) Physical Education(8)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "系統工程",
     "time": "R34-"
   },
@@ -42280,7 +42304,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "910177",
-    "memo": "(調整上課時間為T67)全組，通識選修-管理領域，上課地點：國防大學理工學院，授課教師：周家卉老師",
+    "memo": "(停開)",
     "name": "財務管理  Financial Management",
     "num_limit": "9999",
     "reg_num": "0",
@@ -42292,7 +42316,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "910178",
-    "memo": "(調整上課時間為T89)全組，通識選修-管理領域，上課地點：國防大學理工學院，授課教師：周家卉老師",
+    "memo": "(停開)",
     "name": "財務管理  Financial Management",
     "num_limit": "9999",
     "reg_num": "0",
@@ -42751,7 +42775,7 @@
     "memo": "電機組電機班，上課地點：國防大學理工學院",
     "name": "自動控制系統(2) Automatic Control Systems(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "楊家宏",
     "time": "T234-"
   },
@@ -42763,7 +42787,7 @@
     "memo": "電機組電機班，上課地點：國防大學理工學院，授課教師：吳承儒老師",
     "name": "自動控制實驗 The Experimental of Automatic Control",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "系統工程",
     "time": "W678-"
   },
@@ -42775,7 +42799,7 @@
     "memo": "電機組電子班，上課地點：國防大學理工學院，授課教師：楊超舜老師",
     "name": "微波工程 Introduction to Microwave Engineering",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "系統工程",
     "time": "T234-"
   },
@@ -42787,7 +42811,7 @@
     "memo": "電機組電子班，此課程由余俊宏老師授課2週，上課地點於本校光復校區；其餘週數由聶若鹽老師授課，上課地點於國防大學理工學院",
     "name": "通訊系統實驗 Communication system experiment",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "聶若鹽、余俊宏",
     "time": "W678-"
   },
@@ -43567,7 +43591,7 @@
     "memo": "環資組大氣班，上課地點：國防大學理工學院",
     "name": "天氣學(2) Synoptic Meteorology (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "7",
     "teacher": "侯昭平",
     "time": "F234-"
   },
@@ -43579,7 +43603,7 @@
     "memo": "環資組大氣班，上課地點：國防大學理工學院",
     "name": "天氣學實習(2) Synoptic Meteorology Laboratory(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "7",
     "teacher": "侯昭平",
     "time": "M34-"
   },
@@ -43591,7 +43615,7 @@
     "memo": "環資組大氣班，上課地點：國防大學理工學院，授課教師：謝銘恩老師",
     "name": "數值天氣預報及實習 Numerical Weather Prediction and Practice",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "7",
     "teacher": "系統工程",
     "time": "T678-"
   },
@@ -43603,7 +43627,7 @@
     "memo": "環資組大氣班，上課地點：國防大學理工學院",
     "name": "大氣動力學(2) Dynamic Meteorology (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "7",
     "teacher": "蔡世樵",
     "time": "W678-"
   },
@@ -43627,7 +43651,7 @@
     "memo": "環資組空間班，上課地點：國防大學理工學院",
     "name": "地理資訊系統概論 Introduction to GIS",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "4",
     "teacher": "蔡明達",
     "time": "F234-"
   },
@@ -43639,7 +43663,7 @@
     "memo": "環資組空間班，上課地點：國防大學理工學院",
     "name": "全球導航衛星系統 Global Navigation Satellite System",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "4",
     "teacher": "黃立信",
     "time": "M34T4-"
   },
@@ -43687,7 +43711,7 @@
     "memo": "環資組軍工班，上課地點：國防大學理工學院，授課教師：陳慶恩老師",
     "name": "營建工程管理 Construction Engineering Management",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "系統工程",
     "time": "W2R34-"
   },
@@ -43699,7 +43723,7 @@
     "memo": "環資組軍工班，上課地點：國防大學理工學院",
     "name": "鋼筋混凝土 Reinforced Concrete",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "張文南",
     "time": "W678-"
   },
@@ -43711,7 +43735,7 @@
     "memo": "環資組軍工班，上課地點：國防大學理工學院",
     "name": "設施水電工程及實習 Electrical and Sanitary Interior Facilities and Practice",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "張又升",
     "time": "T6789-"
   },
@@ -44044,7 +44068,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910327",
-    "memo": "動力組車輛班，上課地點：國防大學理工學院",
+    "memo": "(調整上課時間為F467)動力組車輛班，上課地點：國防大學理工學院",
     "name": "車輛磨潤系統設計 Vehicle's Triboloical System Design",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44083,7 +44107,7 @@
     "memo": "動力組兵器班，上課地點：國防大學理工學院",
     "name": "飛彈系統 Missile Systems",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "21",
     "teacher": "李永隆",
     "time": "R234-"
   },
@@ -44095,7 +44119,7 @@
     "memo": "動力組車輛班，上課地點：國防大學理工學院",
     "name": "車輛運動力學 Vehicle Dynamics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "7",
     "teacher": "朱子文",
     "time": "W678-"
   },
@@ -44107,7 +44131,7 @@
     "memo": "動力組車輛班，上課地點：國防大學理工學院",
     "name": "車輛結構分析 Vehicle Structure Analysis",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "7",
     "teacher": "吳文銓",
     "time": "M34W4-"
   },
@@ -44119,7 +44143,7 @@
     "memo": "動力組車輛班，上課地點：國防大學理工學院",
     "name": "內燃機實務 Internal Combustion Engine Testing",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "7",
     "teacher": "周志正",
     "time": "R234-"
   },
@@ -44131,7 +44155,7 @@
     "memo": "動力組造船班，上課地點：國防大學理工學院",
     "name": "軍艦設計 Warship Design",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "9",
     "teacher": "林俊成",
     "time": "R234-"
   },
@@ -44143,7 +44167,7 @@
     "memo": "動力組造船班，上課地點：國防大學理工學院，授課教師：林鴻鈞老師",
     "name": "輪機工程(1) Marine Engineering (1)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "9",
     "teacher": "系統工程",
     "time": "T12F2-"
   },
@@ -44332,7 +44356,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910351",
-    "memo": "動力組，上課地點：國防大學理工學院，授課教師：葉名峰老師",
+    "memo": "(停開)",
     "name": "熱傳學 Heat Transfer",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44380,7 +44404,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910355",
-    "memo": "動力組車輛班，上課地點：國防大學理工學院，授課教師：吳侑龍老師",
+    "memo": "(調整上課時間為W678)動力組車輛班，上課地點：國防大學理工學院，授課教師：吳侑龍老師",
     "name": "先進運輸科技 Application of Advanced Technology in Transportation",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44392,7 +44416,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910356",
-    "memo": "動力組車輛班，上課地點：國防大學理工學院",
+    "memo": "(調整上課時間為T234)動力組車輛班，上課地點：國防大學理工學院",
     "name": "戰甲車概論 Introduction of Armored Fighting Vehicles",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44416,7 +44440,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910358",
-    "memo": "(停開)",
+    "memo": "資工組，上課地點：國防大學理工學院",
     "name": "視窗程式設計 Window Programming",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44851,7 +44875,7 @@
     "memo": "機航組航空班，上課地點：國防大學理工學院",
     "name": "飛具結構學 Aircraft Structures",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "羅翊榕",
     "time": "M34-"
   },
@@ -44863,7 +44887,7 @@
     "memo": "機航組航空班，上課地點：國防大學理工學院，授課教師：戴昌聖老師",
     "name": "航空工程實驗 Aeronautical Engineering Lab.",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "系統工程",
     "time": "W678-"
   },
@@ -44887,7 +44911,7 @@
     "memo": "機航組機械班，上課地點：國防大學理工學院",
     "name": "自動控制 Automatic Control",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "6",
     "teacher": "孔健君",
     "time": "T678-"
   },
@@ -44899,7 +44923,7 @@
     "memo": "機航組機械班，上課地點：國防大學理工學院，授課教師：黃國鑫老師",
     "name": "機械製造 Mechanical Manufacturing",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "6",
     "teacher": "系統工程",
     "time": "W678-"
   },

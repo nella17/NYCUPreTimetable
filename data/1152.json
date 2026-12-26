@@ -1,4 +1,52 @@
 {
+  "1152_030001": {
+    "code": "IADI00174",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "030001",
+    "memo": "選修學生《須至清大首頁校務資訊系統以guest登入註冊選課, 但免辦校際選課手續,不須印申請表》，綜三1191。11520MATH504200",
+    "name": "泛函分析導論 Introduction to Functional Analysis",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "黃皓瑋",
+    "time": "W56R6-"
+  },
+  "1152_030002": {
+    "code": "IADI00336",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "030002",
+    "memo": "選修學生《須至清大首頁校務資訊系統以guest登入註冊選課, 但免辦校際選課手續,不須印申請表》，綜三631。11520MATH568000",
+    "name": "平坦聯絡的模空間導論 Introduction to The Moduli Space of Flat Connections",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "何南國",
+    "time": "M789-"
+  },
+  "1152_030003": {
+    "code": "IADI00337",
+    "credit": "3.00",
+    "hours": "3.00",
+    "id": "030003",
+    "memo": "選修學生《須至清大首頁校務資訊系統以guest登入註冊選課, 但免辦校際選課手續,不須印申請表》，綜三631。11520MATH586500",
+    "name": "應用賽局論 Applied Game Theory: Computation, Learning, and Markets",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "東聖甯",
+    "time": "M34W34-"
+  },
+  "1152_030004": {
+    "code": "IADI00338",
+    "credit": "1.00",
+    "hours": "1.00",
+    "id": "030004",
+    "memo": "選修學生《須至清大首頁校務資訊系統以guest登入註冊選課, 但免辦校際選課手續,不須印申請表》，綜三115。11520MATH599000",
+    "name": "量子數學 Quantum Mathematics",
+    "num_limit": "9999",
+    "reg_num": "0",
+    "teacher": "鄭志豪",
+    "time": "R4-"
+  },
   "1152_110000": {
     "code": "MDMD00012",
     "credit": "1.00",
@@ -2275,7 +2323,7 @@
     "memo": "",
     "name": "生理學 Physiology",
     "num_limit": "190",
-    "reg_num": "39",
+    "reg_num": "188",
     "teacher": "林惠菁、吳鈺琳、凌憬峯、李怡萱、張原翊、簡千栩、吳莉玲、楊凱鈞、陳範宇、董萃英、舒宜芳、黃翔瑄、程子珩、曾偉誠",
     "time": "M1234T12345678W12R12345678F1234-YT001[YM]"
   },
@@ -2287,7 +2335,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "生理學實驗 Physiology Lab.",
     "num_limit": "190",
-    "reg_num": "39",
+    "reg_num": "187",
     "teacher": "林惠菁、簡千栩",
     "time": ""
   },
@@ -2311,7 +2359,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "組織學實驗 Lab. in Histology",
     "num_limit": "9999",
-    "reg_num": "42",
+    "reg_num": "191",
     "teacher": "傅毓秀、鄭瓊娟、李學德、郭曉縈、蔣偉程、林坤陽、彭淑婷、劉皓云、蔡國樞",
     "time": "M1234T12345678W125678R12345678F1234-YED109[YM]"
   },
@@ -2323,7 +2371,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "胚胎學 Embryology",
     "num_limit": "9999",
-    "reg_num": "39",
+    "reg_num": "188",
     "teacher": "傅毓秀、侯珮珊、李學德、王先逸",
     "time": "M1234T12345678W12R12345678F1234-YT001[YM]"
   },
@@ -2335,7 +2383,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "神經解剖學 Neuroanatomy",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "149",
     "teacher": "傅毓秀、鄭瓊娟、侯珮珊、王先逸、郭曉縈、林坤陽",
     "time": "M1234T12345678W12R12345678F1234-YT001[YM]"
   },
@@ -2347,7 +2395,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "神經解剖學實驗 Neuroanatomy Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "149",
     "teacher": "傅毓秀、侯珮珊、王先逸、郭曉縈、林坤陽、彭淑婷、劉皓云、蔡國樞",
     "time": "M1234T12345678W12R12345678F1234-YT001[YM]"
   },
@@ -2359,7 +2407,7 @@
     "memo": "請參照PBL整合課程行事曆",
     "name": "醫學遺傳學 Medical Genetics",
     "num_limit": "9999",
-    "reg_num": "39",
+    "reg_num": "188",
     "teacher": "陳燕彰、楊智宇、鍾明怡",
     "time": "M1234T12345678W12R12345678F1234-YT001[YM]"
   },
@@ -2383,7 +2431,7 @@
     "memo": "限醫三, 請參照PBL整合課程行事曆",
     "name": "社區醫學實習 Community Medicine Practice",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "147",
     "teacher": "林明慧、陳方佩、彭莉甯、張清貿、龔彥穎、林長熙、蔡世滋、林雨亭、蕭學誠、何叔芳、陳珀勳、劉瑞瑤、楊仁鄰、林宜璇、黃安君、戴月明、余儀呈、陳冠群、陳柏菁、吳大鵬、陳怡君、林安民、黃仲禹、朱豐沅、廖廣榆、王怡人、王玥心、林譽家、馬欣、黃信得、洪德仁、李政璋",
     "time": "R5678-YT001[YM]"
   },
@@ -2395,7 +2443,7 @@
     "memo": "",
     "name": "數位醫學概論 Introduction to Digital Medicine",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "148",
     "teacher": "楊智傑、甘致群、許豐益",
     "time": "R56-YT001[YM]"
   },
@@ -3379,7 +3427,7 @@
     "memo": "大一下導師時間，光復校區導師時間：週三7-8。",
     "name": "省思-人﹑生活﹑生命 Reflection-Human Being, Living, Life",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "林承霈、楊秋月、黃淑鶴、侯宜菁",
     "time": "W78-EE112[GF]"
   },
@@ -3391,7 +3439,7 @@
     "memo": "前12週密集上課(護理414室)，13-16週榮總實習",
     "name": "健康評估與護理措施實習 Health Assessment and Nursing Practice Lab",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "33",
     "teacher": "胡慧蘭、黃升苗、陳俞琪、陳律言、楊曼華、侯宜菁、林承霈、廖咨詠、黃莉婷、黃永辰、林家弘、李雅萍、周珊如、梁巧儒、施瓊玉、陳蘊珩、黃莉綾、林承萱、徐裳訢、許鈺絹、蘇惠文、楊翎玉、李雅雯",
     "time": "M1234n5678T1234n5678-YN414[YM]"
   },
@@ -3415,7 +3463,7 @@
     "memo": "大二下導師時間",
     "name": "創造-人﹑生活﹑生命 Creation-Human Being, Living, Life",
     "num_limit": "45",
-    "reg_num": "0",
+    "reg_num": "33",
     "teacher": "黃莉婷、陳紀雯、童恒新、黃永辰",
     "time": "W34-YN603[YM]"
   },
@@ -3427,7 +3475,7 @@
     "memo": "前4週密集上課",
     "name": "兒童護理學 Pediatric Nursing",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "35",
     "teacher": "陳紀雯、鄭夙芬、張瑞文、劉佩青、楊翠芬、沈青青、曾偉杰、陳彥如",
     "time": "M12345678T12345678W12345678-YN416[YM]"
   },
@@ -3475,7 +3523,7 @@
     "memo": "大四下導師時間。",
     "name": "導師時間 Class Meeting",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "35",
     "teacher": "陳俞琪、蔡慈儀、廖媛美、劉佩青",
     "time": "T9a-YN418[YM]"
   },
@@ -3487,7 +3535,7 @@
     "memo": "上課地點：實習醫院",
     "name": "綜合臨床護理學實習(二) Comprehensive Nursing Practice(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "35",
     "teacher": "黃淑鶴、黃升苗、楊曼華、施玉珊、楊雅貞、鄭菁慧",
     "time": "M12345678T12345678W12345678-"
   },
@@ -3499,7 +3547,7 @@
     "memo": "",
     "name": "護理專業問題研討 Seminar in Professional Issues",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "35",
     "teacher": "鄭夙芬、童恒新、周承珍、胡慧蘭、任秀如",
     "time": "F234-YN418[YM]"
   },
@@ -3523,7 +3571,7 @@
     "memo": "大三下導師時間。",
     "name": "導師時間 Class Meeting",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "35",
     "teacher": "胡慧蘭、周承珍、陳律言、廖咨詠",
     "time": "R9a-YN418[YM]"
   },
@@ -3535,7 +3583,7 @@
     "memo": "光復校區上課場地：CS100(遠距教室)。",
     "name": "人類發展學 Human Development",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "41",
     "teacher": "黃久美、陳紀雯、黃淑鶴、劉佩青、沈青青",
     "time": "F56-CS100[GF],F56-YN416[YM]"
   },
@@ -3547,7 +3595,7 @@
     "memo": "",
     "name": "護理倫理概論 Introduction to Nursing Ethics",
     "num_limit": "254",
-    "reg_num": "0",
+    "reg_num": "35",
     "teacher": "黃升苗、鄭夙芬、蔡慈儀、張丞淯、鍾若男",
     "time": "R56-YN418[YM]"
   },
@@ -3572,7 +3620,7 @@
     "name": "藥你更棒(二) Pursuing your preeminence in pharmacy land (II)",
     "num_limit": "20",
     "reg_num": "13",
-    "teacher": "王仲益",
+    "teacher": "王仲益、蘇溶真",
     "time": "W78-"
   },
   "1152_111901": {
@@ -5731,7 +5779,7 @@
     "memo": "生科一、不分一、醫學B組一合班上課",
     "name": "遺傳學原理的實作與應用 Laboratory in Fundamental Genetics and its Applications ",
     "num_limit": "9999",
-    "reg_num": "47",
+    "reg_num": "59",
     "teacher": "陳嘉霖、陳虹如、楊念中",
     "time": "R5678-YED109[YM]"
   },
@@ -6052,12 +6100,12 @@
     "credit": "4.00",
     "hours": "4.00",
     "id": "113200",
-    "memo": "A、B組上課地點:知行216教室\nC組上課地點:週五工程五館129、週三工程五館129\n",
+    "memo": "A、B組上課地點:知行216教室\nC組上課地點:綜合一館B102教室\n",
     "name": "微生物學及免疫學 Microbiology & Immunology",
     "num_limit": "156",
     "reg_num": "127",
     "teacher": "陳念榮、蔡明翰、高正彥",
-    "time": "W12F567-EE129[GF],W12F567-YX216[YM]"
+    "time": "W12F567-AB102[GF],W12F567-YX216[YM]"
   },
   "1152_113201": {
     "code": "MDDM00001",
@@ -6199,7 +6247,7 @@
     "memo": "限醫放系與醫技系修習。本課程為應考公共衛生師指定修習科目。",
     "name": "統計學 Statistics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "38",
     "teacher": "林明薇",
     "time": "M56-YT305[YM]"
   },
@@ -6285,7 +6333,7 @@
     "num_limit": "24",
     "reg_num": "0",
     "teacher": "林彥鋒",
-    "time": "F34-"
+    "time": "F34-CS100[GF]"
   },
   "1152_113805": {
     "code": "MDMD10125",
@@ -6379,7 +6427,7 @@
     "memo": "請依醫學系課表上課。本課程為應考公共衛生師指定修習科目。",
     "name": "臨床倫理 Clinical Ethics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "132",
     "teacher": "黃志賢、楊令瑀、楊秀儀、楊智傑、林雅萍",
     "time": "S1234-"
   },
@@ -6428,7 +6476,7 @@
     "name": "中醫生理學 Chinese Medicine Physiology",
     "num_limit": "28",
     "reg_num": "28",
-    "teacher": "張清貿、洪裕強、陳光偉、黃伯瑜、林虹均、戴毓萱",
+    "teacher": "張清貿、張晋賢、陳光偉、黃伯瑜、林虹均、戴毓萱",
     "time": "T234-A212[GF]"
   },
   "1152_113903": {
@@ -6504,8 +6552,8 @@
     "time": "F9-"
   },
   "1152_113909": {
-    "code": "MDCH10007",
-    "credit": "1.00",
+    "code": "MDCH10037",
+    "credit": ".00",
     "hours": "1.00",
     "id": "113909",
     "memo": "",
@@ -6516,8 +6564,8 @@
     "time": "Tn-YK436[YM]"
   },
   "1152_113910": {
-    "code": "MDCH10007",
-    "credit": "1.00",
+    "code": "MDCH10037",
+    "credit": ".00",
     "hours": "1.00",
     "id": "113910",
     "memo": "",
@@ -6528,9 +6576,9 @@
     "time": "Tn-YK533[YM]"
   },
   "1152_113911": {
-    "code": "MDCH10007",
+    "code": "MDCH10040",
     "credit": "1.00",
-    "hours": "1.00",
+    "hours": "2.00",
     "id": "113911",
     "memo": "",
     "name": "心靈成長 Spiritual growth (mentor time)",
@@ -6648,16 +6696,16 @@
     "time": "M34-YL403[YM]"
   },
   "1152_113921": {
-    "code": "MDCH10007",
+    "code": "MDCH10040",
     "credit": "1.00",
-    "hours": "1.00",
+    "hours": "2.00",
     "id": "113921",
     "memo": "",
     "name": "心靈成長 Spiritual growth (mentor time)",
     "num_limit": "9999",
     "reg_num": "0",
-    "teacher": "",
-    "time": ""
+    "teacher": "洪裕強、陳律言、廖咨詠",
+    "time": "Tn-YK912[YM]"
   },
   "1152_114000": {
     "code": "MDDF20001",
@@ -6691,7 +6739,7 @@
     "memo": "",
     "name": "生命科學總論(下) General Biology, 2nd semester",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "李曉暉、羅清維、藍昇輝、張欣暘",
     "time": "T56-YK533[YM]"
   },
@@ -7689,7 +7737,7 @@
     "num_limit": "40",
     "reg_num": "0",
     "teacher": "陳娟瑜、劉介宇、簡莉盈",
-    "time": "W56-YS405[YM]"
+    "time": "W78-YS405[YM]"
   },
   "1152_130300": {
     "code": "MDCM30076",
@@ -8743,7 +8791,7 @@
     "memo": "不分系二、生科系二、醫學系B組二、藥學二、物治二合班上課，開放全校選修。本課程為混成遠距課程 (教師實體授課@圖資401、學生跨校區學生可透過軟體同步上課)",
     "name": "量化數據分析 Quantitative data analysis",
     "num_limit": "9999",
-    "reg_num": "34",
+    "reg_num": "45",
     "teacher": "陳卓逸",
     "time": "M34-YL401[YM]"
   },
@@ -10716,12 +10764,12 @@
     "time": "R56-YT203[YM]"
   },
   "1152_132210": {
-    "code": "BEBL10056",
-    "credit": "1.00",
+    "code": "BEBL20046",
+    "credit": "2.00",
     "hours": "2.00",
     "id": "132210",
     "memo": "",
-    "name": "精準醫學導論 Introduction to Precision Medicine",
+    "name": "精準醫學 Precision Medicine",
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "黃智生、牛道明、洪小雅、蘇美慈、梁恭豪、何祥齡、陳冠元",
@@ -12498,7 +12546,7 @@
     "id": "133301",
     "memo": "1.視文所課程結構發展重點二：近代視覺與社會\n2.本課程同意開放大學部學生選修，但學生需與授課老師面談同意後，始能以紙本加選的方式選修",
     "name": "專題討論：視覺社會史/學(一) Seminar: Social History and Sociology of Visual Cultures I",
-    "num_limit": "9999",
+    "num_limit": "15",
     "reg_num": "0",
     "teacher": "謝一誼、王潔瑩、黃桂瑩、葉嘉華、勞維俊",
     "time": "F12-YX322[YM]"
@@ -14154,7 +14202,7 @@
     "id": "150112",
     "memo": "非本所一般生、在職專班及智慧醫療與政策管理產博請勿選修，出國參訪5/12-5/16，上課時間：18:30-21:20。",
     "name": "國際醫療與實務 International Health Management & Policy",
-    "num_limit": "9999",
+    "num_limit": "20",
     "reg_num": "0",
     "teacher": "洪子仁",
     "time": "Rabc-YN511[YM]"
@@ -14612,7 +14660,7 @@
     "name": "比較東西方自然哲學與古醫學觀 Comparison of Eastern & Western Natural Philosophy and View of Ancient Medicine",
     "num_limit": "35",
     "reg_num": "0",
-    "teacher": "陳方佩、張清貿、張晋賢、楊仁鄰、吳大鵬、陳致光",
+    "teacher": "陳方佩、張晋賢、楊仁鄰、吳大鵬、蔡承宏、林虹均、陳致光",
     "time": "T34-YT202[YM]"
   },
   "1152_161019": {
@@ -14637,7 +14685,7 @@
     "num_limit": "20",
     "reg_num": "0",
     "teacher": "張立鴻",
-    "time": "R34-HH201[YM]"
+    "time": "R5678-HH201[YM]"
   },
   "1152_161022": {
     "code": "GECE00486",
@@ -15160,7 +15208,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162012",
-    "memo": "[English Medium Course] 1.此課原課號GELW00022， 原課名「英語口說訓練：演講與簡報」，有修過此課同學若再修習，學分將不採計。2.全英文授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。3.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。4.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。",
+    "memo": "[English Medium Course] 1.此課原課號GELW00022， 原課名「英語口說訓練：演講與簡報」，有修過此課同學若再修習，學分將不採計。2.全英文授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。3.本課程無人工加簽，請同學於線上加退選。",
     "name": "學術英文演講與簡報 Academic English Public Speaking and Presentation",
     "num_limit": "30",
     "reg_num": "0",
@@ -15184,7 +15232,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "162014",
-    "memo": "[English Medium Course] 1.此課原課號GELW00022， 原課名「英語口說訓練：演講與簡報」，有修過此課同學若再修習，學分將不採計。2.全英文授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。3.如為滿額課程，將於開學第一週課堂上由授課教師抽籤，中籤者請務必當日4:30前繳交「網路選課加退選處理表」於語寫中心，由語寫中心辦理人工加選，逾期不受理。4.完成抽籤後不再辦理人工加選，但同學仍可於系統上加退選。退選。",
+    "memo": "[English Medium Course] 1.此課原課號GELW00022， 原課名「英語口說訓練：演講與簡報」，有修過此課同學若再修習，學分將不採計。2.全英文授課，為維持教學品質，限制修課人數，如有選課問題請洽語言學習與寫作中心(llwc@nycu.edu.tw）。3.本課程無人工加簽，請同學於線上加退選。",
     "name": "學術英文演講與簡報 Academic English Public Speaking and Presentation",
     "num_limit": "30",
     "reg_num": "0",
@@ -15688,7 +15736,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "310001",
-    "memo": "",
+    "memo": "本系學生修課，不可認列為核心學分",
     "name": "人類學理論 Theory in Anthropology",
     "num_limit": "40",
     "reg_num": "0",
@@ -15700,7 +15748,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "310002",
-    "memo": "",
+    "memo": "本系學生修課，不可認列為核心學分",
     "name": "社會學 Sociology",
     "num_limit": "60",
     "reg_num": "54",
@@ -18054,9 +18102,9 @@
     "id": "514100",
     "memo": "限外文系，計中電腦教室4",
     "name": "計算機概論 Introduction to Computer Science",
-    "num_limit": "9999",
-    "reg_num": "0",
-    "teacher": "待聘",
+    "num_limit": "55",
+    "reg_num": "53",
+    "teacher": "馬宏諭",
     "time": "F34-CS-PC4[GF]"
   },
   "1152_514101": {
@@ -18067,7 +18115,7 @@
     "memo": "[English Medium Course]建議大一修習，其他年級依照自己需求彈性修課，共掛核心課程。",
     "name": "西洋文學概論(二) Introduction to Western Literature (2)",
     "num_limit": "65",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "林建國",
     "time": "T234-HB326[GF]"
   },
@@ -18079,7 +18127,7 @@
     "memo": "B組,限外文系",
     "name": "實用翻譯B組 Practical Translation B",
     "num_limit": "27",
-    "reg_num": "0",
+    "reg_num": "26",
     "teacher": "林志瑋",
     "time": "R56-HB207[GF]"
   },
@@ -18091,7 +18139,7 @@
     "memo": "限外文系",
     "name": "大一英文(二)  Freshman English (2)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "萬宗綸",
     "time": "W234-HB210[GF]"
   },
@@ -18103,7 +18151,7 @@
     "memo": "A組,限外文系",
     "name": "實用翻譯A組 Practical Translation A",
     "num_limit": "27",
-    "reg_num": "0",
+    "reg_num": "26",
     "teacher": "吳煒聲",
     "time": "R56-HC402[GF]"
   },
@@ -18115,7 +18163,7 @@
     "memo": "A組,限外文系",
     "name": "英文作文(二) A組 English Composition (2) A",
     "num_limit": "18",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "萬宗綸",
     "time": "M34-HC402[GF]"
   },
@@ -18127,7 +18175,7 @@
     "memo": "B組,限外文系",
     "name": "英文作文(二) B組 English Composition (2) B",
     "num_limit": "18",
-    "reg_num": "0",
+    "reg_num": "17",
     "teacher": "廖秀真",
     "time": "M34-HC401[GF]"
   },
@@ -18139,8 +18187,8 @@
     "memo": "C組,限外文系",
     "name": "英文作文(二) C組 English Composition (2) C",
     "num_limit": "18",
-    "reg_num": "0",
-    "teacher": "待聘",
+    "reg_num": "16",
+    "teacher": "白雨樺",
     "time": "M34-HB206[GF]"
   },
   "1152_514108": {
@@ -18151,7 +18199,7 @@
     "memo": "華語教學學程",
     "name": "語言學概論(二) Introduction to Linguistics (2)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "周昭廷",
     "time": "R34-HB210[GF]"
   },
@@ -18162,8 +18210,8 @@
     "id": "514109",
     "memo": "限外文系",
     "name": "導師時間 Mentor's Hours",
-    "num_limit": "9999",
-    "reg_num": "0",
+    "num_limit": "60",
+    "reg_num": "53",
     "teacher": "牟安文",
     "time": "W78-"
   },
@@ -18175,7 +18223,7 @@
     "memo": "[English Medium Course]限外文系,建議大二修習，其他年級依照自己需求彈性修課。",
     "name": "英國文學(二) English Literature (2)",
     "num_limit": "50",
-    "reg_num": "0",
+    "reg_num": "46",
     "teacher": "楊雅筑",
     "time": "T567-HB207[GF]"
   },
@@ -18187,7 +18235,7 @@
     "memo": "A組,限外文系",
     "name": "高級寫作(二) A組 Advanced Writing (2) A",
     "num_limit": "18",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "潘荷仙",
     "time": "W234-HB203[GF]"
   },
@@ -18199,7 +18247,7 @@
     "memo": "B組,限外文系",
     "name": "高級寫作(二) B組 Advanced Writing (2) B",
     "num_limit": "18",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "牟安文",
     "time": "W234-HB322[GF]"
   },
@@ -18211,7 +18259,7 @@
     "memo": "C組,限外文系",
     "name": "高級寫作(二) C組 Advanced Writing (2) C",
     "num_limit": "18",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "周昭廷",
     "time": "W234-"
   },
@@ -18307,7 +18355,7 @@
     "memo": "C組,限外文系",
     "name": "傳達技巧工作坊(二) ：演說技巧C組 Communicative Skills Workshop(2): Public Speaking and Presentation Skills C",
     "num_limit": "20",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "林建國",
     "time": "T567-HC401[GF]"
   },
@@ -18331,7 +18379,7 @@
     "memo": "B組,限外文系",
     "name": "傳達技巧工作坊(二) ：演說技巧B組 Communicative Skills Workshop(2): Public Speaking and Presentation Skills B",
     "num_limit": "20",
-    "reg_num": "0",
+    "reg_num": "17",
     "teacher": "馬紹芸",
     "time": "T567-HB206[GF]"
   },
@@ -18343,7 +18391,7 @@
     "memo": "A組,限外文系",
     "name": "傳達技巧工作坊(二) ：演說技巧A組 Communicative Skills Workshop(2): Public Speaking and Presentation Skills A",
     "num_limit": "20",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "朱品璇",
     "time": "T567-HB203[GF]"
   },
@@ -18402,8 +18450,8 @@
     "id": "514130",
     "memo": "建議大三修習，其他年級依照自己需求彈性修課。",
     "name": "美國文學 American Literature",
-    "num_limit": "25",
-    "reg_num": "0",
+    "num_limit": "50",
+    "reg_num": "40",
     "teacher": "馮品佳",
     "time": "W234-HB207[GF]"
   },
@@ -20671,7 +20719,7 @@
     "memo": "2A [English Medium Course]",
     "name": "工程數學（二） Engineering Mathematics (II)",
     "num_limit": "65",
-    "reg_num": "0",
+    "reg_num": "96",
     "teacher": "張瑞永",
     "time": "M78W4-EE106[GF]"
   },
@@ -20683,7 +20731,7 @@
     "memo": "2B",
     "name": "工程數學（二） Engineering Mathematics (II)",
     "num_limit": "55",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "王威翔",
     "time": "M78W4-EE205[GF]"
   },
@@ -21487,7 +21535,7 @@
     "memo": "",
     "name": "應用數學（一）（線性代數） Applied Maths. (I)(Linear Algebra, Vector Analysis)",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "59",
     "teacher": "郭恩瑞",
     "time": "W56R9-SC160[GF]"
   },
@@ -21499,7 +21547,7 @@
     "memo": "",
     "name": "生涯規劃及導師時間 Career Planning and Mentor's Hours",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "59",
     "teacher": "許鈺敏",
     "time": "W78-SC162[GF]"
   },
@@ -21511,7 +21559,7 @@
     "memo": "必修實驗課程請勿任意退選，若導致無法畢業請自行負責。",
     "name": "電子實驗（二） Electronic Lab. (II)",
     "num_limit": "32",
-    "reg_num": "0",
+    "reg_num": "28",
     "teacher": "周武清",
     "time": "Tabcd-SC326[GF]"
   },
@@ -21523,7 +21571,7 @@
     "memo": "必修實驗課程請勿任意退選，若導致無法畢業請自行負責。",
     "name": "電子實驗（二） Electronic Lab. (II)",
     "num_limit": "32",
-    "reg_num": "0",
+    "reg_num": "28",
     "teacher": "待聘",
     "time": "Wabcd-SC326[GF]"
   },
@@ -21535,7 +21583,7 @@
     "memo": "",
     "name": "近代物理(一) Modern Physics (I)",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "28",
     "teacher": "許世英",
     "time": "T56R2-SC162[GF]"
   },
@@ -21547,7 +21595,7 @@
     "memo": "",
     "name": "近代物理(一) Modern Physics (I)",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "25",
     "teacher": "郭昌洋",
     "time": "T56R2-SC160[GF]"
   },
@@ -21559,7 +21607,7 @@
     "memo": "",
     "name": "電子學（二） Electronics (II)",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "56",
     "teacher": "劉懿德",
     "time": "M34R3-SC162[GF]"
   },
@@ -21571,7 +21619,7 @@
     "memo": "[English Medium Course]",
     "name": "理論力學（一） Theoretical Mechanics (I)",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "54",
     "teacher": "鍾佳民",
     "time": "M2R78-SC158[GF]"
   },
@@ -21583,7 +21631,7 @@
     "memo": "[English Medium Course]",
     "name": "專題演講 Colloquium",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "56",
     "teacher": "蘇蓉容",
     "time": "T34-SC158[GF]"
   },
@@ -21595,7 +21643,7 @@
     "memo": "",
     "name": "電磁學（二） Electromagnetics (II)",
     "num_limit": "75",
-    "reg_num": "0",
+    "reg_num": "28",
     "teacher": "張文豪",
     "time": "W345-SC162[GF]"
   },
@@ -21631,7 +21679,7 @@
     "memo": "必修實驗課程請勿任意退選，若導致無法畢業請自行負責。",
     "name": "實驗物理(一) Experimental Physics(I)",
     "num_limit": "32",
-    "reg_num": "0",
+    "reg_num": "28",
     "teacher": "林俊良",
     "time": "F5678-SC358[GF]"
   },
@@ -21643,7 +21691,7 @@
     "memo": "[English Medium Course]必修實驗課程請勿任意退選，若導致無法畢業請自行負責。",
     "name": "實驗物理(二) Experimental Physics(II)",
     "num_limit": "32",
-    "reg_num": "0",
+    "reg_num": "27",
     "teacher": "許鈺敏",
     "time": "F5678-SC324[GF]"
   },
@@ -21655,7 +21703,7 @@
     "memo": "電物組必修; 光電組二選一",
     "name": "固態物理（一） Solid State Physics (I)",
     "num_limit": "70",
-    "reg_num": "0",
+    "reg_num": "21",
     "teacher": "許世英",
     "time": "M56R4-SC160[GF]"
   },
@@ -21690,7 +21738,7 @@
     "id": "516617",
     "memo": "[English Medium Course]電物組二選一",
     "name": "量子力學導論（二） Int. to Quantum Mechanics (Ⅱ)",
-    "num_limit": "9999",
+    "num_limit": "70",
     "reg_num": "0",
     "teacher": "蘇蓉容",
     "time": "F34n-SC160[GF]"
@@ -21726,7 +21774,7 @@
     "id": "516620",
     "memo": "",
     "name": "半導體材料分析技術 Characterization of semiconductor materials",
-    "num_limit": "9999",
+    "num_limit": "70",
     "reg_num": "0",
     "teacher": "陳智彥",
     "time": "R678-SC160[GF]"
@@ -21763,7 +21811,7 @@
     "memo": "",
     "name": "預研專題(二) Pregraduate Studies (II)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "電物系",
     "time": ""
   },
@@ -23072,7 +23120,7 @@
     "name": "心靈成長 Spiritual growth (mentor time)",
     "num_limit": "30",
     "reg_num": "28",
-    "teacher": "程源中、林愛真、安勤之",
+    "teacher": "程源中、顧廣毅、陳柏勳、林舜穀、黃義龍、林愛真、安勤之",
     "time": "Wn-"
   },
   "1152_519512": {
@@ -23287,7 +23335,7 @@
     "memo": "[新竹校區] 學士後電子與光子學士學位學程與電子物理系學生優先，其他系所學生於開學後開放以「網路選課加退選處理表」紙本申請加選。",
     "name": "電磁學(二) Electromagnetics (2)",
     "num_limit": "100",
-    "reg_num": "0",
+    "reg_num": "28",
     "teacher": "陳衛國",
     "time": "W234-SC110[GF]"
   },
@@ -24669,7 +24717,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "",
-    "time": ""
+    "time": "W67-HB101A[GF]"
   },
   "1152_534602": {
     "code": "HSIA30015",
@@ -25688,7 +25736,7 @@
     "name": "半導體實驗 Semiconductor Laboratory",
     "num_limit": "30",
     "reg_num": "0",
-    "teacher": "曾銘綸",
+    "teacher": "連德軒",
     "time": "Wab-,W678-ED101[GF]"
   },
   "1152_535210": {
@@ -25737,7 +25785,7 @@
     "num_limit": "40",
     "reg_num": "0",
     "teacher": "吳添立",
-    "time": "R678-ED201[GF]"
+    "time": "M34R7-ED201[GF]"
   },
   "1152_535214": {
     "code": "EEIE30055",
@@ -25881,7 +25929,7 @@
     "num_limit": "100",
     "reg_num": "0",
     "teacher": "黃柏蒼",
-    "time": "W78F56-EDB26[GF]"
+    "time": "F567-EDB26[GF]"
   },
   "1152_535226": {
     "code": "EEIE30104",
@@ -26001,7 +26049,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "黃俊達",
-    "time": ""
+    "time": "W34n-"
   },
   "1152_535236": {
     "code": "EEIE30095",
@@ -26013,7 +26061,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "林英超",
-    "time": "R678-EDB01[GF]"
+    "time": "R567-EDB01[GF]"
   },
   "1152_535237": {
     "code": "EEIE30075",
@@ -26034,10 +26082,10 @@
     "id": "535238",
     "memo": "",
     "name": "資料轉換積體電路 Data Conversion Integrated Circuits",
-    "num_limit": "90",
+    "num_limit": "60",
     "reg_num": "0",
     "teacher": "王仲益",
-    "time": "M2W34-EE102[GF]"
+    "time": "W234-EDB01[GF]"
   },
   "1152_535239": {
     "code": "EEIE30047",
@@ -26058,7 +26106,7 @@
     "id": "535240",
     "memo": "[English Medium Course]",
     "name": "AI 輔助設計與高階合成技術專題 AI-Aided System Design and High-Level Synthesis",
-    "num_limit": "9999",
+    "num_limit": "20",
     "reg_num": "0",
     "teacher": "賴伯承",
     "time": "R34n-ED220[GF]"
@@ -26874,7 +26922,7 @@
     "id": "535505",
     "memo": "資訊學院優先(不開放在職專班網路選課)。1.博士班資格考考核科目。",
     "name": "編譯器設計 Complier Design",
-    "num_limit": "85",
+    "num_limit": "140",
     "reg_num": "0",
     "teacher": "游逸平",
     "time": "R234-EDB27[GF]"
@@ -28122,7 +28170,7 @@
     "id": "536118",
     "memo": "開4/碩/博",
     "name": "複合材料力學 Mechanics of Composite Materials",
-    "num_limit": "20",
+    "num_limit": "15",
     "reg_num": "0",
     "teacher": "蔡佳霖",
     "time": "M567-EE230[GF]"
@@ -28146,7 +28194,7 @@
     "id": "536120",
     "memo": "",
     "name": "熱流不穩定性控制理論 Thermo-Flow Instability Control Theory",
-    "num_limit": "9999",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "胡相宸",
     "time": "Rabc-EE230[GF]"
@@ -28158,7 +28206,7 @@
     "id": "536121",
     "memo": "",
     "name": "半導體設備真空系統導論 Introduction to Vacuum System for Semiconductor Equipment",
-    "num_limit": "9999",
+    "num_limit": "25",
     "reg_num": "0",
     "teacher": "黃正昇",
     "time": "F234-EE230[GF]"
@@ -28170,7 +28218,7 @@
     "id": "536122",
     "memo": "授課教師：李永明",
     "name": "冷凍空調 Refrigeration and Air-conditioning Engineering",
-    "num_limit": "9999",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "機械系",
     "time": "R234-EE205[GF]"
@@ -28182,7 +28230,7 @@
     "id": "536123",
     "memo": "授課教師：楊鎮在",
     "name": "多物理場模擬與設計 Multiphysics Simulation and Design",
-    "num_limit": "9999",
+    "num_limit": "40",
     "reg_num": "0",
     "teacher": "機械系",
     "time": "Rabc-EE229[GF]"
@@ -28890,7 +28938,7 @@
     "id": "536602",
     "memo": "",
     "name": "量子力學（二） Quantum Mechanics（II）",
-    "num_limit": "70",
+    "num_limit": "9999",
     "reg_num": "0",
     "teacher": "陳永富",
     "time": "R789-SC162[GF]"
@@ -28926,7 +28974,7 @@
     "id": "536605",
     "memo": "",
     "name": "電動力學（一） Electrodynamics (I)",
-    "num_limit": "70",
+    "num_limit": "9999",
     "reg_num": "0",
     "teacher": "楊本立",
     "time": "M2W34-SC160[GF]"
@@ -28950,7 +28998,7 @@
     "id": "536607",
     "memo": "",
     "name": "雷射導論 Int. to Laser",
-    "num_limit": "70",
+    "num_limit": "9999",
     "reg_num": "0",
     "teacher": "蘇冠暐",
     "time": "T789-SC158[GF]"
@@ -28974,7 +29022,7 @@
     "id": "536609",
     "memo": "[English Medium Course]",
     "name": "Labview程式設計(一) Labview Programming(I)",
-    "num_limit": "70",
+    "num_limit": "9999",
     "reg_num": "0",
     "teacher": "籔下篤史",
     "time": "F234-SC162[GF]"
@@ -29121,7 +29169,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "黃信元",
-    "time": "W6R34-SA215[GF]"
+    "time": "W567-SA215[GF]"
   },
   "1152_536705": {
     "code": "SCMA30034",
@@ -31194,7 +31242,7 @@
     "id": "537916",
     "memo": "限科法博、科法碩、科法專班及科法跨域同學選修",
     "name": "檢察實務與實務訓練 Prosecutorial Practice and Practicum",
-    "num_limit": "70",
+    "num_limit": "20",
     "reg_num": "0",
     "teacher": "金孟華、林志潔",
     "time": "F234-A402[GF]"
@@ -32613,7 +32661,7 @@
     "num_limit": "9999",
     "reg_num": "0",
     "teacher": "謝承利",
-    "time": "Mab-KC108[KS]"
+    "time": "Fabc-KB401[KS]"
   },
   "1152_557000": {
     "code": "MGCM30001",
@@ -34245,7 +34293,7 @@
     "num_limit": "70",
     "reg_num": "0",
     "teacher": "楊敏昇",
-    "time": "Rab-A203[GF]"
+    "time": "Wab-A203[GF]"
   },
   "1152_561071": {
     "code": "GECG10063",
@@ -36271,7 +36319,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "30",
+    "reg_num": "58",
     "teacher": "何胤樓",
     "time": "R12-PE[GF]"
   },
@@ -36283,7 +36331,7 @@
     "memo": "第一週上課集合地點為體育館籃球場。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "36",
     "teacher": "詹富鈞",
     "time": "M78-PE[GF]"
   },
@@ -37483,7 +37531,7 @@
     "memo": "第一週上課集合地點為活動中心3樓重量訓練室。",
     "name": "大一體育 Physical Education",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "31",
     "teacher": "林昭光",
     "time": "T78-PhE[YM]"
   },
@@ -37855,7 +37903,7 @@
     "memo": "(半導體工程學系)",
     "name": "微積分甲(二) Calculus A (II)",
     "num_limit": "60",
-    "reg_num": "60",
+    "reg_num": "61",
     "teacher": "吳昌鴻",
     "time": "M78R34-SC204[GF]"
   },
@@ -37914,7 +37962,7 @@
     "id": "564007",
     "memo": "(大班授課，電機系優先)",
     "name": "微積分甲(二) Calculus A (II)",
-    "num_limit": "145",
+    "num_limit": "150",
     "reg_num": "139",
     "teacher": "呂楊凱",
     "time": "M78R34-ED219[GF]"
@@ -37962,7 +38010,7 @@
     "id": "564011",
     "memo": "",
     "name": "微積分甲(二) Calculus A (II)",
-    "num_limit": "60",
+    "num_limit": "64",
     "reg_num": "61",
     "teacher": "翁志文",
     "time": "T34F56-SC206[GF]"
@@ -37986,7 +38034,7 @@
     "id": "564013",
     "memo": "[English Medium Course]",
     "name": "微積分甲(二) Calculus A (II)",
-    "num_limit": "60",
+    "num_limit": "50",
     "reg_num": "47",
     "teacher": "芮天松",
     "time": "T34F56-SC152[GF]"
@@ -37998,7 +38046,7 @@
     "id": "564014",
     "memo": "[English Medium Course]",
     "name": "微積分甲(二) Calculus A (II)",
-    "num_limit": "60",
+    "num_limit": "64",
     "reg_num": "60",
     "teacher": "千野由喜",
     "time": "T34F56-SC109[GF]"
@@ -38010,7 +38058,7 @@
     "id": "564015",
     "memo": "",
     "name": "微積分甲(二) Calculus A (II)",
-    "num_limit": "60",
+    "num_limit": "64",
     "reg_num": "63",
     "teacher": "方向",
     "time": "T34F56-SC204[GF]"
@@ -38022,7 +38070,7 @@
     "id": "564016",
     "memo": "",
     "name": "微積分甲(二) Calculus A (II)",
-    "num_limit": "60",
+    "num_limit": "64",
     "reg_num": "63",
     "teacher": "張書銘",
     "time": "T34F56-SC201[GF]"
@@ -38034,7 +38082,7 @@
     "id": "564017",
     "memo": "",
     "name": "微積分甲(二) Calculus A (II)",
-    "num_limit": "60",
+    "num_limit": "64",
     "reg_num": "60",
     "teacher": "林奕亘",
     "time": "T34F56-SC151[GF]"
@@ -38455,7 +38503,7 @@
     "memo": "電子物理系優先",
     "name": "化學(二) Chemistry (II)",
     "num_limit": "55",
-    "reg_num": "0",
+    "reg_num": "59",
     "teacher": "郭俊宏",
     "time": "T56F2-SC206[GF]"
   },
@@ -38479,7 +38527,7 @@
     "memo": "應用化學系及理學院科學學士班優先",
     "name": "化學(二) Chemistry (II)",
     "num_limit": "55",
-    "reg_num": "0",
+    "reg_num": "56",
     "teacher": "刁維光",
     "time": "T56F2-SB211[GF]"
   },
@@ -38491,7 +38539,7 @@
     "memo": "半導體工程學系優先",
     "name": "化學(二) Chemistry (II)",
     "num_limit": "75",
-    "reg_num": "0",
+    "reg_num": "63",
     "teacher": "李大偉",
     "time": "T56F2-SC106[GF]"
   },
@@ -38515,7 +38563,7 @@
     "memo": "材料科學與工程學系優先",
     "name": "化學(二) Chemistry (II)",
     "num_limit": "55",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "黃立心",
     "time": "T56F2-SC110[GF]"
   },
@@ -38527,7 +38575,7 @@
     "memo": "電子物理學系優先",
     "name": "化學實驗(二)  Chemistry Labs. (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "59",
     "teacher": "郭俊宏",
     "time": "M567-SB119[GF]"
   },
@@ -38551,7 +38599,7 @@
     "memo": "應用化學系優先",
     "name": "化學實驗(二)  Chemistry Labs. (II)",
     "num_limit": "55",
-    "reg_num": "0",
+    "reg_num": "56",
     "teacher": "刁維光",
     "time": "R234-SB119[GF]"
   },
@@ -38563,7 +38611,7 @@
     "memo": "材料科學與工程學係優先",
     "name": "化學實驗(二)  Chemistry Labs. (II)",
     "num_limit": "60",
-    "reg_num": "0",
+    "reg_num": "53",
     "teacher": "黃立心",
     "time": "W234-SB119[GF]"
   },
@@ -38890,6 +38938,18 @@
     "reg_num": "0",
     "teacher": "盧郁安",
     "time": "W89-HC401[GF]"
+  },
+  "1152_571004": {
+    "code": "GESL00012",
+    "credit": "1.00",
+    "hours": "2.00",
+    "id": "571004",
+    "memo": "上課地點新竹光復校區，教室另行通知。",
+    "name": "烘焙甜點與責任消費─服務學習二 Baking Practice and Responsible Consumption -Basic Service Learning",
+    "num_limit": "30",
+    "reg_num": "0",
+    "teacher": "盧郁安",
+    "time": "Mbc-"
   },
   "1152_574000": {
     "code": "GEIT10001",
@@ -40255,7 +40315,7 @@
     "memo": "電機組A班+B班，上課地點：國防大學理工學院，授課教師：張丞佑老師",
     "name": "導師輔導(2)  Tutor Guidance(2) ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "系統工程",
     "time": "M12-"
   },
@@ -40267,7 +40327,7 @@
     "memo": "化材組，上課地點：國防大學理工學院，授課教師：劉冠儀老師",
     "name": "導師輔導(2)  Tutor Guidance(2) ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "M12-"
   },
@@ -40279,7 +40339,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，授課教師：王牧宇老師(116年02月)、???老師待定(116年03-06月)",
     "name": "導師輔導(2)  Tutor Guidance(2) ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "系統工程",
     "time": "M12-"
   },
@@ -40291,7 +40351,7 @@
     "memo": "動力組第一班，上課地點：國防大學理工學院",
     "name": "導師輔導(2)  Tutor Guidance(2) ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "周志正",
     "time": "M12-"
   },
@@ -40303,7 +40363,7 @@
     "memo": "動力組第二班，上課地點：國防大學理工學院，授課教師：林鴻鈞老師",
     "name": "導師輔導(2)  Tutor Guidance(2) ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "系統工程",
     "time": "M12-"
   },
@@ -40315,7 +40375,7 @@
     "memo": "資工組，上課地點：國防大學理工學院",
     "name": "導師輔導(2)  Tutor Guidance(2) ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "余琬瑜",
     "time": "M12-"
   },
@@ -40327,7 +40387,7 @@
     "memo": "機航組，上課地點：國防大學理工學院，授課教師：丁翊老師(116年02月)、王嘉慶老師(116年03-06月)",
     "name": "導師輔導(2)  Tutor Guidance(2) ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "系統工程",
     "time": "M12-"
   },
@@ -40339,7 +40399,7 @@
     "memo": "電機組電機班，上課地點：國防大學理工學院",
     "name": "導師輔導(4) Tutor Guidance(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "謝輝煌",
     "time": "M12-"
   },
@@ -40351,7 +40411,7 @@
     "memo": "電機組電子班，上課地點：國防大學理工學院",
     "name": "導師輔導(4) Tutor Guidance(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "葉宗翰",
     "time": "M12-"
   },
@@ -40363,7 +40423,7 @@
     "memo": "化材組化學班+材料班，上課地點：國防大學理工學院",
     "name": "導師輔導(4) Tutor Guidance(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "黃文鍵",
     "time": "M12-"
   },
@@ -40375,7 +40435,7 @@
     "memo": "環資組大氣班+空間班+軍工班，上課地點：國防大學理工學院",
     "name": "導師輔導(4) Tutor Guidance(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "11",
     "teacher": "李宏輝",
     "time": "M12-"
   },
@@ -40387,7 +40447,7 @@
     "memo": "動力組兵器班，上課地點：國防大學理工學院，授課教師：葉名峰老師",
     "name": "導師輔導(4) Tutor Guidance(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "5",
     "teacher": "系統工程",
     "time": "M12-"
   },
@@ -40399,7 +40459,7 @@
     "memo": "動力組車輛班，上課地點：國防大學理工學院",
     "name": "導師輔導(4) Tutor Guidance(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "3",
     "teacher": "朱子文",
     "time": "M12-"
   },
@@ -40411,7 +40471,7 @@
     "memo": "動力組造船班，上課地點：國防大學理工學院",
     "name": "導師輔導(4) Tutor Guidance(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "8",
     "teacher": "陳冠宇",
     "time": "M12-"
   },
@@ -40423,7 +40483,7 @@
     "memo": "資工組系統班+網攻班，上課地點：國防大學理工學院",
     "name": "導師輔導(4) Tutor Guidance(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "莊曜嘉",
     "time": "M12-"
   },
@@ -40435,7 +40495,7 @@
     "memo": "機航組航空班+機械班，上課地點：國防大學理工學院",
     "name": "導師輔導(4) Tutor Guidance(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "羅翊榕",
     "time": "M12-"
   },
@@ -40507,7 +40567,7 @@
     "memo": "動力組車輛班，上課地點：國防大學理工學院",
     "name": "導師輔導(6) Tutor Guidance(6)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "7",
     "teacher": "吳文銓",
     "time": "M12-"
   },
@@ -40747,7 +40807,7 @@
     "memo": "電機組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(2) Physical Education(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "系統工程",
     "time": "T67-"
   },
@@ -40759,7 +40819,7 @@
     "memo": "化材組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(2) Physical Education(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "T67-"
   },
@@ -40771,7 +40831,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(2) Physical Education(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "系統工程",
     "time": "M67-"
   },
@@ -40783,7 +40843,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(2) Physical Education(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "系統工程",
     "time": "M67-"
   },
@@ -40795,7 +40855,7 @@
     "memo": "資工組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(2) Physical Education(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "系統工程",
     "time": "W67-"
   },
@@ -40807,7 +40867,7 @@
     "memo": "機航組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(2) Physical Education(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "系統工程",
     "time": "W67-"
   },
@@ -40819,7 +40879,7 @@
     "memo": "電機組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(4) Physical Education(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "27",
     "teacher": "系統工程",
     "time": "T34-"
   },
@@ -40831,7 +40891,7 @@
     "memo": "化材組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(4) Physical Education(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "T34-"
   },
@@ -40843,7 +40903,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(4) Physical Education(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "11",
     "teacher": "系統工程",
     "time": "T12-"
   },
@@ -40855,7 +40915,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(4) Physical Education(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "系統工程",
     "time": "T34-"
   },
@@ -40867,7 +40927,7 @@
     "memo": "資工組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(4) Physical Education(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "系統工程",
     "time": "T12-"
   },
@@ -40879,7 +40939,7 @@
     "memo": "機航組，上課地點：國防大學理工學院，重補修隨班附讀，授課教師：體育室教師",
     "name": "體育(4) Physical Education(4)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "T12-"
   },
@@ -41035,7 +41095,7 @@
     "memo": "電機組，上課地點：國防大學理工學院，授課教師：賴素玫老師",
     "name": "國文(2) Chinese(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "系統工程",
     "time": "T234-"
   },
@@ -41047,7 +41107,7 @@
     "memo": "化材組，上課地點：國防大學理工學院，授課教師：林宏安老師",
     "name": "國文(2) Chinese(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "F234-"
   },
@@ -41059,7 +41119,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，授課教師：林宏安老師",
     "name": "國文(2) Chinese(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "系統工程",
     "time": "T678-"
   },
@@ -41071,7 +41131,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，授課教師：林宏安老師",
     "name": "國文(2) Chinese(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "系統工程",
     "time": "T234-"
   },
@@ -41083,7 +41143,7 @@
     "memo": "資工組，上課地點：國防大學理工學院，授課教師：賴素玫老師",
     "name": "國文(2) Chinese(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "系統工程",
     "time": "M678-"
   },
@@ -41095,7 +41155,7 @@
     "memo": "機航組，上課地點：國防大學理工學院，授課教師：賴素玫老師",
     "name": "國文(2) Chinese(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "系統工程",
     "time": "T678-"
   },
@@ -41107,7 +41167,7 @@
     "memo": "電機組，上課地點：國防大學理工學院，授課教師：黃靜珊老師",
     "name": "英文(2) English(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "系統工程",
     "time": "R12F2-"
   },
@@ -41119,7 +41179,7 @@
     "memo": "化材組，上課地點：國防大學理工學院，授課教師：黃靜珊老師",
     "name": "英文(2) English(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "W34F6-"
   },
@@ -41131,7 +41191,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，授課教師：黃靜珊老師",
     "name": "英文(2) English(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "系統工程",
     "time": "W12F3-"
   },
@@ -41143,7 +41203,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，授課教師：陳盈伶老師",
     "name": "英文(2) English(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "系統工程",
     "time": "W678-"
   },
@@ -41155,7 +41215,7 @@
     "memo": "資工組，上課地點：國防大學理工學院，授課教師：陳盈伶老師",
     "name": "英文(2) English(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "系統工程",
     "time": "W34F3-"
   },
@@ -41167,7 +41227,7 @@
     "memo": "機航組，上課地點：國防大學理工學院，授課教師：陳盈伶老師",
     "name": "英文(2) English(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "系統工程",
     "time": "W12F4-"
   },
@@ -41203,7 +41263,7 @@
     "memo": "[English Medium Course]電機組，上課地點：國防大學理工學院",
     "name": "微積分(2) Calculus(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "蘇承芳",
     "time": "M34W12-"
   },
@@ -41215,7 +41275,7 @@
     "memo": "化材組，上課地點：國防大學理工學院",
     "name": "微積分(2) Calculus(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "張枝成",
     "time": "M67W67-"
   },
@@ -41227,7 +41287,7 @@
     "memo": "[English Medium Course]環資組，上課地點：國防大學理工學院",
     "name": "微積分(2) Calculus(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "吳宏翰",
     "time": "M34W34-"
   },
@@ -41239,7 +41299,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，授課教師：林鴻鈞老師",
     "name": "微積分(2) Calculus(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "系統工程",
     "time": "M34R12-"
   },
@@ -41251,7 +41311,7 @@
     "memo": "資工組，上課地點：國防大學理工學院",
     "name": "微積分(2) Calculus(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "張仁煦",
     "time": "T12F12-"
   },
@@ -41263,7 +41323,7 @@
     "memo": "機航組，重補修隨班附讀，上課地點：國防大學理工學院",
     "name": "微積分(2) Calculus(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "張枝成",
     "time": "M34F67-"
   },
@@ -41299,7 +41359,7 @@
     "memo": "電機組，上課地點：國防大學理工學院",
     "name": "普通物理(2) General Physics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "鄭紹宏",
     "time": "R34F1-"
   },
@@ -41311,7 +41371,7 @@
     "memo": "化材組，上課地點：國防大學理工學院",
     "name": "普通物理(2) General Physics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "王哲釧",
     "time": "R34F1-"
   },
@@ -41323,7 +41383,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，授課教師：汪建良老師",
     "name": "普通物理(2) General Physics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "系統工程",
     "time": "R34F1-"
   },
@@ -41335,7 +41395,7 @@
     "memo": "動力組，上課地點：國防大學理工學院",
     "name": "普通物理(2) General Physics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "羅翊榕",
     "time": "R34F1-"
   },
@@ -41347,7 +41407,7 @@
     "memo": "[English Medium Course]資工組，上課地點：國防大學理工學院",
     "name": "普通物理(2) General Physics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "杜建明",
     "time": "R234-"
   },
@@ -41359,7 +41419,7 @@
     "memo": "機航組，上課地點：國防大學理工學院",
     "name": "普通物理(2) General Physics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "羅本喆",
     "time": "R34F1-"
   },
@@ -41395,7 +41455,7 @@
     "memo": "電機組，上課地點：國防大學理工學院",
     "name": "程式語言概論 Int. to Programming Languages",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "莊曜嘉",
     "time": "M8-"
   },
@@ -41407,7 +41467,7 @@
     "memo": "化材組，上課地點：國防大學理工學院",
     "name": "程式語言概論 Int. to Programming Languages",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "莊曜嘉",
     "time": "F6-"
   },
@@ -41416,10 +41476,10 @@
     "credit": "1.00",
     "hours": "1.00",
     "id": "910103",
-    "memo": "環資組，上課地點：國防大學理工學院",
+    "memo": "化材組，上課地點：國防大學理工學院",
     "name": "程式語言概論 Int. to Programming Languages",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "莊曜嘉",
     "time": "F7-"
   },
@@ -41431,7 +41491,7 @@
     "memo": "動力組，上課地點：國防大學理工學院",
     "name": "程式語言概論 Int. to Programming Languages",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "莊曜嘉",
     "time": "T1-"
   },
@@ -41443,7 +41503,7 @@
     "memo": "資工組，重補修隨班附讀，上課地點：國防大學理工學院",
     "name": "程式語言概論 Int. to Programming Languages",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "莊曜嘉",
     "time": "R1-"
   },
@@ -41455,7 +41515,7 @@
     "memo": "機航組，上課地點：國防大學理工學院",
     "name": "程式語言概論 Int. to Programming Languages",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "莊曜嘉",
     "time": "W8-"
   },
@@ -41467,7 +41527,7 @@
     "memo": "電機組，上課地點：國防大學理工學院，授課教師：吳承儒老師",
     "name": "普通物理實驗(2) General Physics Laboratory(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "系統工程",
     "time": "M67-"
   },
@@ -41479,7 +41539,7 @@
     "memo": "化材組，上課地點：國防大學理工學院",
     "name": "普通物理實驗(2) General Physics Laboratory(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "宋易哲",
     "time": "M34-"
   },
@@ -41491,7 +41551,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，授課教師：張丞佑老師",
     "name": "普通物理實驗(2) General Physics Laboratory(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "系統工程",
     "time": "W67-"
   },
@@ -41503,7 +41563,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，授課教師：???老師",
     "name": "普通物理實驗(2) General Physics Laboratory(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "系統工程",
     "time": "F67-"
   },
@@ -41515,7 +41575,7 @@
     "memo": "資工組，上課地點：國防大學理工學院，授課教師：???老師",
     "name": "普通物理實驗(2) General Physics Laboratory(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "系統工程",
     "time": "T34-"
   },
@@ -41527,7 +41587,7 @@
     "memo": "機航組，上課地點：國防大學理工學院，授課教師：???老師",
     "name": "普通物理實驗(2) General Physics Laboratory(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "系統工程",
     "time": "T12-"
   },
@@ -41539,7 +41599,7 @@
     "memo": "電機組，上課地點：國防大學理工學院，授課教師：劉冠儀老師",
     "name": "普通化學實驗 General Chemistry Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "系統工程",
     "time": "W34-"
   },
@@ -41551,7 +41611,7 @@
     "memo": "化材組，上課地點：國防大學理工學院，授課教師：劉冠儀老師",
     "name": "普通化學實驗 General Chemistry Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "W12-"
   },
@@ -41563,7 +41623,7 @@
     "memo": "環資組，上課地點：國防大學理工學院",
     "name": "普通化學實驗 General Chemistry Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "俞勝為",
     "time": "T34-"
   },
@@ -41575,7 +41635,7 @@
     "memo": "動力組，上課地點：國防大學理工學院",
     "name": "普通化學實驗 General Chemistry Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "俞勝為",
     "time": "T67-"
   },
@@ -41587,7 +41647,7 @@
     "memo": "資工組，上課地點：國防大學理工學院",
     "name": "普通化學實驗 General Chemistry Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "黃文鍵",
     "time": "M34-"
   },
@@ -41599,7 +41659,7 @@
     "memo": "機航組，上課地點：國防大學理工學院",
     "name": "普通化學實驗 General Chemistry Laboratory",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "俞勝為",
     "time": "M67-"
   },
@@ -41611,7 +41671,7 @@
     "memo": "電機組，上課地點：國防大學理工學院，授課教師：高樹人老師",
     "name": "法學概論  Introduction to Law",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "系統工程",
     "time": "F34-"
   },
@@ -41623,7 +41683,7 @@
     "memo": "化材組，上課地點：國防大學理工學院，授課教師：段復初老師",
     "name": "法學概論  Introduction to Law",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "R12-"
   },
@@ -41635,7 +41695,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，授課教師：許睿元老師",
     "name": "法學概論  Introduction to Law",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "系統工程",
     "time": "T12-"
   },
@@ -41647,7 +41707,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，授課教師：周崇發老師",
     "name": "法學概論  Introduction to Law",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "系統工程",
     "time": "T89-"
   },
@@ -41659,7 +41719,7 @@
     "memo": "資工組，上課地點：國防大學理工學院，授課教師：周崇發老師",
     "name": "法學概論  Introduction to Law",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "系統工程",
     "time": "T67-"
   },
@@ -41671,7 +41731,7 @@
     "memo": "機航組，上課地點：國防大學理工學院，授課教師：許睿元老師",
     "name": "法學概論  Introduction to Law",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "系統工程",
     "time": "T34-"
   },
@@ -41683,7 +41743,7 @@
     "memo": "化材組，上課地點：國防大學理工學院，授課教師：劉瀚嶸老師",
     "name": "大陸問題研究 Studies on Mainland China",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "W123-"
   },
@@ -41695,7 +41755,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，授課教師：劉瀚嶸老師",
     "name": "大陸問題研究 Studies on Mainland China",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "11",
     "teacher": "系統工程",
     "time": "T678-"
   },
@@ -41707,7 +41767,7 @@
     "memo": "機航組，上課地點：國防大學理工學院，授課教師：羅金棟老師",
     "name": "大陸問題研究 Studies on Mainland China",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "M678-"
   },
@@ -41719,7 +41779,7 @@
     "memo": "電機組，上課地點：國防大學理工學院，授課教師：劉嘉霖老師",
     "name": "中華民國憲法與立國精神 Constitution and Founding spirit of the ROC",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "27",
     "teacher": "系統工程",
     "time": "M678-"
   },
@@ -41731,7 +41791,7 @@
     "memo": "化材組，上課地點：國防大學理工學院，授課教師：劉嘉霖老師",
     "name": "中華民國憲法與立國精神 Constitution and Founding spirit of the ROC",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "系統工程",
     "time": "R234-"
   },
@@ -41743,7 +41803,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，授課教師：劉嘉霖老師",
     "name": "中華民國憲法與立國精神 Constitution and Founding spirit of the ROC",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "系統工程",
     "time": "W678-"
   },
@@ -41755,7 +41815,7 @@
     "memo": "電機組，上課地點：國防大學理工學院，授課教師：任天豪老師",
     "name": "中華民國與世界發展史 Republic of China and World History",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "27",
     "teacher": "系統工程",
     "time": "T678-"
   },
@@ -41767,7 +41827,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，授課教師：任天豪老師",
     "name": "中華民國與世界發展史 Republic of China and World History",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "系統工程",
     "time": "W234-"
   },
@@ -41779,7 +41839,7 @@
     "memo": "資工組，上課地點：國防大學理工學院，授課教師：任天豪老師",
     "name": "中華民國與世界發展史 Republic of China and World History",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "系統工程",
     "time": "W678-"
   },
@@ -42556,7 +42616,7 @@
     "credit": "1.00",
     "hours": "1.00",
     "id": "910198",
-    "memo": "資工組系統班+網攻班，上課地點：國防大學理工學院",
+    "memo": "(調整上課時間為W9)資工組系統班+網攻班，上課地點：國防大學理工學院",
     "name": "服務學習(1) Service Learning(1)",
     "num_limit": "9999",
     "reg_num": "0",
@@ -42568,7 +42628,7 @@
     "credit": "1.00",
     "hours": "1.00",
     "id": "910199",
-    "memo": "機航組航空班+機械班，上課地點：國防大學理工學院，授課教師：丁翊老師(116年02月)、王嘉慶老師(116年03-06月)",
+    "memo": "(調整上課時間為M8)機航組航空班+機械班，上課地點：國防大學理工學院，授課教師：丁翊老師(116年02月)、王嘉慶老師(116年03-06月)",
     "name": "服務學習(1) Service Learning(1)",
     "num_limit": "9999",
     "reg_num": "0",
@@ -42631,7 +42691,7 @@
     "memo": "電機組A班+B班，重補修隨班附讀，上課地點：國防大學理工學院",
     "name": "數位邏輯設計 Digital logic design",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "24",
     "teacher": "瞿忠正",
     "time": "W678-"
   },
@@ -42643,7 +42703,7 @@
     "memo": "電機組電機班，上課地點：國防大學理工學院，授課教師：杜博仁老師",
     "name": "工程數學(2) Engineering Mathematics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "系統工程",
     "time": "R234-"
   },
@@ -42655,7 +42715,7 @@
     "memo": "電機組電子班，上課地點：國防大學理工學院",
     "name": "工程數學(2) Engineering Mathematics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "曾煜輝",
     "time": "R234-"
   },
@@ -42667,7 +42727,7 @@
     "memo": "電機組電機班，上課地點：國防大學理工學院，授課教師：康冠敏老師",
     "name": "電子學(2) Electronics Circuits (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "系統工程",
     "time": "F234-"
   },
@@ -42679,7 +42739,7 @@
     "memo": "電機組電子班，上課地點：國防大學理工學院",
     "name": "電子學(2) Electronics Circuits (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "瞿忠正",
     "time": "W234-"
   },
@@ -42691,7 +42751,7 @@
     "memo": "電機組電機班，上課地點：國防大學理工學院，授課教師：張丞佑老師",
     "name": "電磁學 Electromagnetics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "系統工程",
     "time": "R1F67-"
   },
@@ -42703,7 +42763,7 @@
     "memo": "電機組電子班，上課地點：國防大學理工學院，授課教師：楊超舜老師",
     "name": "電磁學 Electromagnetics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "系統工程",
     "time": "R1F67-"
   },
@@ -42715,7 +42775,7 @@
     "memo": "電機組電機班，上課地點：國防大學理工學院",
     "name": "電子實驗(2) Experiments of Electrical Engineering(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "謝育立",
     "time": "W234-"
   },
@@ -42727,7 +42787,7 @@
     "memo": "電機組電子班，上課地點：國防大學理工學院，授課教師：吳承儒老師",
     "name": "電子實驗(2) Experiments of Electrical Engineering(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "系統工程",
     "time": "F234-"
   },
@@ -42739,7 +42799,7 @@
     "memo": "電機組電機班+電子班，重補修隨班附讀，上課地點：國防大學理工學院，授課教師：張丞佑老師",
     "name": "訊號與系統 Signal and System",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "12",
     "teacher": "系統工程",
     "time": "M34F1-"
   },
@@ -43051,7 +43111,7 @@
     "memo": "化材組，上課地點：國防大學理工學院",
     "name": "質能均衡 Mass and Energy Balances",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "林明憲",
     "time": "T12-"
   },
@@ -43075,7 +43135,7 @@
     "memo": "化材組，上課地點：國防大學理工學院",
     "name": "物理化學(1) Physical Chemistry(1)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "黃文鍵",
     "time": "M6F67-"
   },
@@ -43087,7 +43147,7 @@
     "memo": "化材組，上課地點：國防大學理工學院",
     "name": "單元操作與輸送現象(1) Unit Operation & Transport Phenomena (1)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "鄭安佑",
     "time": "T12F1-"
   },
@@ -43099,7 +43159,7 @@
     "memo": "化材組，此課程由黃爾文老師授課X週，上課地點於本校光復校區；其餘週數由王哲釧老師授課，上課地點於國防大學理工學院",
     "name": "材料實驗 Experiments on Materials",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "王哲釧、黃爾文",
     "time": "T678-"
   },
@@ -43111,7 +43171,7 @@
     "memo": "化材組，上課地點：國防大學理工學院",
     "name": "物理化學實驗(1) Physical Chemistry Lab.(1)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "俞勝為",
     "time": "W678-"
   },
@@ -43351,7 +43411,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，授課教師：吳憲(王民)、林思源老師",
     "name": "測量學及實習 Surveying and Practice",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "系統工程、吳憲珉",
     "time": "M89W89-"
   },
@@ -43363,7 +43423,7 @@
     "memo": "環資組，上課地點：國防大學理工學院，授課教師：陳慶恩老師",
     "name": "環境資訊及工程概論 Introduction to Environment Information and Engineering",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "18",
     "teacher": "系統工程",
     "time": "T9-"
   },
@@ -43375,7 +43435,7 @@
     "memo": "環資組，上課地點：國防大學理工學院",
     "name": "統計學 General Statistics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "11",
     "teacher": "沈鴻禧",
     "time": "R34-"
   },
@@ -43387,7 +43447,7 @@
     "memo": "環資組大氣班，上課地點：國防大學理工學院，授課教師：楊順欽老師",
     "name": "工程數學(2)  Engineering Mathematics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "3",
     "teacher": "系統工程",
     "time": "W234-"
   },
@@ -43399,7 +43459,7 @@
     "memo": "環資組大氣班，上課地點：國防大學理工學院，授課教師：吳鍾愷老師",
     "name": "熱力學 Thermodynamics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "3",
     "teacher": "系統工程",
     "time": "W678-"
   },
@@ -43459,7 +43519,7 @@
     "memo": "環資組空間班，上課地點：國防大學理工學院",
     "name": "工程測量學 Engineering Surveying",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "3",
     "teacher": "李宜珊",
     "time": "F234-"
   },
@@ -43471,7 +43531,7 @@
     "memo": "環資組空間班，上課地點：國防大學理工學院，授課教師：許銘恩老師",
     "name": "工程測量學實習 Practice of Engineering Surveying",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "3",
     "teacher": "系統工程",
     "time": "F67-"
   },
@@ -43495,7 +43555,7 @@
     "memo": "環資組空間班，上課地點：國防大學理工學院",
     "name": "航空攝影測量學實習 Photogrammetry Practice",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "3",
     "teacher": "林玉菁",
     "time": "M678-"
   },
@@ -43507,7 +43567,7 @@
     "memo": "環資組空間班，上課地點：國防大學理工學院",
     "name": "測量程式設計 Surveying Program Design",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "3",
     "teacher": "蔡明達",
     "time": "W678-"
   },
@@ -43531,7 +43591,7 @@
     "memo": "環資組軍工班，上課地點：國防大學理工學院",
     "name": "土木施工 Civil Engineering Construction",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "5",
     "teacher": "宋欣芳",
     "time": "M678-"
   },
@@ -43543,7 +43603,7 @@
     "memo": "環資組軍工班，上課地點：國防大學理工學院",
     "name": "材料力學 Mechanics of Materials",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "5",
     "teacher": "張文南",
     "time": "F234-"
   },
@@ -43555,7 +43615,7 @@
     "memo": "環資組軍工班，上課地點：國防大學理工學院",
     "name": "土壤力學 Soil Mechanical Testing",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "5",
     "teacher": "李宏輝",
     "time": "W678-"
   },
@@ -43567,7 +43627,7 @@
     "memo": "環資組軍工班，上課地點：國防大學理工學院",
     "name": "土壤力學實驗 Soil Mechanical Testing",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "5",
     "teacher": "簡志峻",
     "time": "M34T4-"
   },
@@ -43927,7 +43987,7 @@
     "memo": "動力組，上課地點：國防大學理工學院，授課教師：宋易哲老師、孫懷谷老師、雷清宇老師",
     "name": "武器及戰鬥載具概論 Concepts of Weapon and Fighting Vehicles ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "34",
     "teacher": "宋易哲、系統工程",
     "time": "F234-"
   },
@@ -43939,7 +43999,7 @@
     "memo": "動力組，上課地點：國防大學理工學院",
     "name": "工程數學(2) Engineering Mathematics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "吳文銓",
     "time": "T12R4-"
   },
@@ -43951,7 +44011,7 @@
     "memo": "動力組，上課地點：國防大學理工學院",
     "name": "流體力學 Fluid Mechanics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "林俊成",
     "time": "M78W1-"
   },
@@ -43963,7 +44023,7 @@
     "memo": "動力組，上課地點：國防大學理工學院",
     "name": "應用力學-動力學 Engineering Mechanics - Dynamics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "陳幼良",
     "time": "M346-"
   },
@@ -43975,7 +44035,7 @@
     "memo": "動力組，上課地點：國防大學理工學院",
     "name": "電路學及實驗 An Introduction to Circuit and Experiments Analysis ",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "李永隆",
     "time": "F123-"
   },
@@ -43987,7 +44047,7 @@
     "memo": "動力組兵器班，上課地點：國防大學理工學院",
     "name": "彈道學及實驗(1) Ballistics and Experiments (1)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "5",
     "teacher": "林盈志",
     "time": "R123-"
   },
@@ -43999,7 +44059,7 @@
     "memo": "動力組車輛班，上課地點：國防大學理工學院",
     "name": "車輛檢修實務 Automotive Diagnosis and Service",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "3",
     "teacher": "黃寶錩",
     "time": "R123-"
   },
@@ -44011,7 +44071,7 @@
     "memo": "動力組造船班，上課地點：國防大學理工學院",
     "name": "造船原理(1) Principles of Naval Architecture (1)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "8",
     "teacher": "陳冠宇",
     "time": "R123-"
   },
@@ -44431,7 +44491,7 @@
     "memo": "資工組，上課地點：國防大學理工學院",
     "name": "程式設計 Programming Design",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "楊婷婷",
     "time": "F467-"
   },
@@ -44452,10 +44512,10 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910359",
-    "memo": "資工組，上課地點：國防大學理工學院",
+    "memo": "(調整上課時間為M34T4)資工組，上課地點：國防大學理工學院",
     "name": "演算法概論 Introduction to Algorithms",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "王順吉",
     "time": "M3T34-"
   },
@@ -44464,10 +44524,10 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910360",
-    "memo": "資工組，上課地點：國防大學理工學院",
+    "memo": "(調整上課時間為M67T3)資工組，上課地點：國防大學理工學院",
     "name": "計算機組織 Computer Organization. and Architecture",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "莊曜嘉",
     "time": "M467-"
   },
@@ -44479,7 +44539,7 @@
     "memo": "資工組，上課地點：國防大學理工學院",
     "name": "線性代數 Linear Algebra",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "張仁煦",
     "time": "T678-"
   },
@@ -44491,7 +44551,7 @@
     "memo": "資工組，此課程由曾建超老師授課3週，上課地點：本校光復校區。其餘週次由張凱威老師授課，上課地點：國防大學理工學院。",
     "name": "網路技術與實務1 Network Technology and Practice(1)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "30",
     "teacher": "張凱威、曾建超",
     "time": "F234-"
   },
@@ -44503,7 +44563,7 @@
     "memo": "資工組系統班，上課地點：國防大學理工學院",
     "name": "行動裝置軟體設計與實驗 Software Design and Practice for Mobile Devices",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "16",
     "teacher": "陳丙堃",
     "time": "Tabc-"
   },
@@ -44515,7 +44575,7 @@
     "memo": "資工組網攻班，上課地點：國防大學理工學院",
     "name": "密碼學概論 Introduction to Cryptography",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "羅嘉寧",
     "time": "W234-"
   },
@@ -44524,7 +44584,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910365",
-    "memo": "資工組，上課地點：國防大學理工學院",
+    "memo": "(停開)",
     "name": "資訊系統應用實務 Information System Practice",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44560,7 +44620,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910368",
-    "memo": "資工組，上課地點：國防大學理工學院",
+    "memo": "(停開)",
     "name": "多媒體安全 Multimedia Security",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44572,7 +44632,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910369",
-    "memo": "資工組，上課地點：國防大學理工學院，授課教師：賴志榮老師",
+    "memo": "(調整上課時間為Mabc)資工組，上課地點：國防大學理工學院，授課教師：賴志榮老師",
     "name": "無線通訊與網路 Wireless Communication and Network",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44695,7 +44755,7 @@
     "memo": "機航組，上課地點：國防大學理工學院，授課教師：丁翊老師(116年02月)、王嘉慶老師(116年03-06月)",
     "name": "航太工程概論 Introduction to Aerospace Engineering",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "系統工程",
     "time": "F23-"
   },
@@ -44731,7 +44791,7 @@
     "memo": "機航組，上課地點：國防大學理工學院",
     "name": "能源概論 Introduction to Energy",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "19",
     "teacher": "方友霖",
     "time": "R12-"
   },
@@ -44743,7 +44803,7 @@
     "memo": "機航組，上課地點：國防大學理工學院",
     "name": "材料力學 Mechanics of Materials",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "羅本喆",
     "time": "T78R1-"
   },
@@ -44755,7 +44815,7 @@
     "memo": "機航組，上課地點：國防大學理工學院",
     "name": "工程數學(2) Engineering Mathematics(2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "賴渝翔",
     "time": "F234-"
   },
@@ -44767,7 +44827,7 @@
     "memo": "機航組，上課地點：國防大學理工學院",
     "name": "流體力學 Fluid Mechanics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "賴渝翔",
     "time": "T6W12-"
   },
@@ -44779,7 +44839,7 @@
     "memo": "機航組，上課地點：國防大學理工學院",
     "name": "應用力學(2)-動力學 Applied Mechanics(2): Dynamics",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "29",
     "teacher": "林聰穎",
     "time": "R234-"
   },
@@ -44791,7 +44851,7 @@
     "memo": "機航組航空班，上課地點：國防大學理工學院，授課教師：夏筱明老師",
     "name": "熱力學(2) Thermodynamics (2)",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "15",
     "teacher": "系統工程",
     "time": "T3W34-"
   },
@@ -44815,7 +44875,7 @@
     "memo": "機航組機械班，上課地點：國防大學理工學院",
     "name": "機動學 Mechanisms",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "林聰穎",
     "time": "M34T4-"
   },
@@ -44827,7 +44887,7 @@
     "memo": "機航組機械班，上課地點：國防大學理工學院，授課教師：蔡林昌老師",
     "name": "材料實驗 Experiment of Materials",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "系統工程",
     "time": "W67-"
   },
@@ -44839,7 +44899,7 @@
     "memo": "機航組機械班，上課地點：國防大學理工學院，授課教師：徐道賢老師",
     "name": "電腦輔助製圖 Computer Aided Drawing",
     "num_limit": "9999",
-    "reg_num": "0",
+    "reg_num": "14",
     "teacher": "系統工程",
     "time": "W34-"
   },
@@ -44860,7 +44920,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "910393",
-    "memo": "機航組，上課地點：國防大學理工學院",
+    "memo": "(調整上課時間為W34R2)機航組，上課地點：國防大學理工學院",
     "name": "熱傳學 Heat Transfer",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44896,7 +44956,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "910396",
-    "memo": "機航組航空班，上課地點：國防大學理工學院",
+    "memo": "(調整上課時間為T34)機航組航空班，上課地點：國防大學理工學院",
     "name": "飛行力學 Flight Mechanics",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44956,7 +45016,7 @@
     "credit": "1.00",
     "hours": "3.00",
     "id": "910401",
-    "memo": "機航組，上課地點：國防大學理工學院",
+    "memo": "(停開)",
     "name": "能源工程專題實作(2) Project on Energy Engineering (2)",
     "num_limit": "9999",
     "reg_num": "0",
@@ -44980,7 +45040,7 @@
     "credit": "1.00",
     "hours": "3.00",
     "id": "910403",
-    "memo": "機航組，上課地點：國防大學理工學院",
+    "memo": "(停開)",
     "name": "智慧機械專題實作(2) Project on Intelligence Machinery(2)",
     "num_limit": "9999",
     "reg_num": "0",
@@ -45138,7 +45198,7 @@
     "id": "960007",
     "memo": "",
     "name": "全民國防教育軍事訓練課程－防衛動員 All-out Defense Education Military Training-Defense Mobilization",
-    "num_limit": "70",
+    "num_limit": "60",
     "reg_num": "0",
     "teacher": "王先正",
     "time": "F56-A104[GF]"
@@ -45150,7 +45210,7 @@
     "id": "960008",
     "memo": "",
     "name": "全民國防教育軍事訓練課程－防衛動員 All-out Defense Education Military Training-Defense Mobilization",
-    "num_limit": "75",
+    "num_limit": "60",
     "reg_num": "0",
     "teacher": "王先正",
     "time": "F34-A104[GF]"

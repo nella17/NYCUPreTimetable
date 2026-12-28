@@ -4908,9 +4908,9 @@
     "time": "R12-YK436[YM],R12-YK912[YM]"
   },
   "1151_113915": {
-    "code": "MDCH10007",
+    "code": "MDCH10039",
     "credit": "1.00",
-    "hours": "1.00",
+    "hours": "2.00",
     "id": "113915",
     "memo": "",
     "name": "心靈成長 Spiritual growth (mentor time)",
@@ -4934,7 +4934,7 @@
   "1151_113917": {
     "code": "MDCH10007",
     "credit": "1.00",
-    "hours": "1.00",
+    "hours": "2.00",
     "id": "113917",
     "memo": "",
     "name": "心靈成長 Spiritual growth (mentor time)",
@@ -4946,7 +4946,7 @@
   "1151_113918": {
     "code": "MDCH10007",
     "credit": "1.00",
-    "hours": "1.00",
+    "hours": "2.00",
     "id": "113918",
     "memo": "",
     "name": "心靈成長 Spiritual growth (mentor time)",
@@ -4992,8 +4992,8 @@
     "time": "W34-YK912[YM]"
   },
   "1151_113922": {
-    "code": "MDCH10007",
-    "credit": "1.00",
+    "code": "MDCH10037",
+    "credit": ".00",
     "hours": "1.00",
     "id": "113922",
     "memo": "",
@@ -5004,9 +5004,9 @@
     "time": "Tn-YK916[YM]"
   },
   "1151_113923": {
-    "code": "MDCH10007",
+    "code": "MDCH10039",
     "credit": "1.00",
-    "hours": "1.00",
+    "hours": "2.00",
     "id": "113923",
     "memo": "",
     "name": "心靈成長 Spiritual growth (mentor time)",
@@ -5028,8 +5028,8 @@
     "time": "F78-YK436[YM],F78-YK912[YM]"
   },
   "1151_113925": {
-    "code": "MDCH10007",
-    "credit": "1.00",
+    "code": "MDCH10037",
+    "credit": ".00",
     "hours": "1.00",
     "id": "113925",
     "memo": "",
@@ -25855,7 +25855,7 @@
     "memo": "網工所必修；每學期須選修「個別研究」課程",
     "name": "個別研究 Independent Study",
     "num_limit": "9999",
-    "reg_num": "118",
+    "reg_num": "117",
     "teacher": "網工所",
     "time": ""
   },
@@ -26035,7 +26035,7 @@
     "memo": "數據科學與工程研究所必修；每學期須選修「個別研究」課程",
     "name": "個別研究 Independent Study",
     "num_limit": "9999",
-    "reg_num": "135",
+    "reg_num": "134",
     "teacher": "數據所",
     "time": ""
   },
@@ -26203,7 +26203,7 @@
     "memo": "[English Medium Course]",
     "name": "個別研究 Independent Study",
     "num_limit": "9999",
-    "reg_num": "154",
+    "reg_num": "152",
     "teacher": "電資碩士學程",
     "time": ""
   },
@@ -37855,7 +37855,7 @@
     "memo": "1. This course corresponds to the TOCFL B1 proficiency level.\n2. 限外籍生、交換生選修。本地生、僑生選修則不計學分。Enrollment is limited to foreign and exchange students. Credits will not be granted to local or overseas Chinese students.",
     "name": "華語(九) Chinese IX",
     "num_limit": "15",
-    "reg_num": "10",
+    "reg_num": "9",
     "teacher": "徐微喬",
     "time": "T34-A212[GF]"
   },

@@ -2478,7 +2478,7 @@
     "id": "110204",
     "memo": "醫師工程師組導師時間，上課地點視導師安排。",
     "name": "心靈成長(二) Spiritual Growth Ⅱ",
-    "num_limit": "9999",
+    "num_limit": "0",
     "reg_num": "-999",
     "teacher": "陳麗芬、李博仁",
     "time": "W78-"
@@ -3596,7 +3596,7 @@
     "name": "護理倫理概論 Introduction to Nursing Ethics",
     "num_limit": "254",
     "reg_num": "-999",
-    "teacher": "黃升苗、鄭夙芬、蔡慈儀、張丞淯、鍾若男",
+    "teacher": "鄭夙芬、黃升苗、蔡慈儀、張丞淯、鍾若男",
     "time": "R56-YN418[YM]"
   },
   "1152_111817": {
@@ -4292,7 +4292,7 @@
     "name": "臨床工程實務 Workshop in Clinical Engineering",
     "num_limit": "40",
     "reg_num": "-999",
-    "teacher": "劉凱鈞、林重榮、張誌剛、許志堅、郭昭宏、鄭銘輝、李岡龍、詹承翰、馬瑄孝、張美玲、鄭淑娟、宋偉廷、吳思賢",
+    "teacher": "劉凱鈞、張誌剛、趙恒勝、許志堅、郭昭宏、李岡龍、詹承翰、馬瑄孝、宋偉廷、吳思賢、陳威志",
     "time": "T567-YT204[YM]"
   },
   "1152_112118": {
@@ -5610,7 +5610,7 @@
     "id": "112339",
     "memo": "[English Medium Course]EMI授課",
     "name": "醫用磁振學 Magnetic Resonance in Medicine",
-    "num_limit": "9999",
+    "num_limit": "30",
     "reg_num": "-999",
     "teacher": "盧家鋒",
     "time": "M78-YB458[YM]"
@@ -5670,7 +5670,7 @@
     "id": "112344",
     "memo": "生物醫學暨工程學院脩遠課程，全校大學生修讀皆可計入核心學分",
     "name": "醫學影像原理與實務 Principles and Practices of Medical Imaging",
-    "num_limit": "45",
+    "num_limit": "50",
     "reg_num": "-999",
     "teacher": "盧家鋒",
     "time": "T89-YB101[YM]"
@@ -6453,7 +6453,7 @@
     "num_limit": "32",
     "reg_num": "-999",
     "teacher": "花偉鈞、陳珏曇",
-    "time": "F567-A212[GF]"
+    "time": "F678-A212[GF]"
   },
   "1152_113901": {
     "code": "MDCH10010",
@@ -7928,7 +7928,7 @@
     "name": "綜合發育神經學 Comprehensive Developmental Neuroscience",
     "num_limit": "9999",
     "reg_num": "-999",
-    "teacher": "侯珮珊",
+    "teacher": "侯珮珊、郭曉縈",
     "time": "F56-YEA100[YM]"
   },
   "1152_130413": {
@@ -8038,6 +8038,18 @@
     "reg_num": "-999",
     "teacher": "譚家惠",
     "time": "M34-YN511[YM]"
+  },
+  "1152_130508": {
+    "code": "MDHH30113",
+    "credit": "2.00",
+    "hours": "2.00",
+    "id": "130508",
+    "memo": "授課教師：張竹萱",
+    "name": "醫療財務與營運評估 Healthcare Financial and Operational Analysis",
+    "num_limit": "9999",
+    "reg_num": "-999",
+    "teacher": "待聘",
+    "time": "W56-YN514[YM]"
   },
   "1152_130600": {
     "code": "MDTM30073",
@@ -10112,7 +10124,7 @@
     "name": "幹細胞概論 The introduction of stem cell",
     "num_limit": "9999",
     "reg_num": "-999",
-    "teacher": "莊明熙、黃奇英、林珀丞、廖秀蓉",
+    "teacher": "莊明熙、黃奇英、林珀丞、廖秀蓉、張耀文",
     "time": "W34-YC101[YM]"
   },
   "1152_131904": {
@@ -10737,7 +10749,7 @@
     "num_limit": "9999",
     "reg_num": "-999",
     "teacher": "洪小雅、王世仁、禇家容、李湘琳、王方妤、張鈞豪",
-    "time": "F78-YB102[YM]"
+    "time": "F78-YB100[YM]"
   },
   "1152_132209": {
     "code": "BEBL30049",
@@ -10809,7 +10821,7 @@
     "num_limit": "9999",
     "reg_num": "-999",
     "teacher": "洪小雅、何祥齡、陳瀅如、李詩益、王晏莉、劉凱中",
-    "time": "W78-YB101[YM]"
+    "time": "W78-YT206[YM]"
   },
   "1152_132216": {
     "code": "BEBL30026",
@@ -11278,6 +11290,30 @@
     "reg_num": "-999",
     "teacher": "陳博因、吳孝觀",
     "time": "F56-YB419[YM]"
+  },
+  "1152_132423": {
+    "code": "BEPT30116",
+    "credit": "2.00",
+    "hours": "2.00",
+    "id": "132423",
+    "memo": "",
+    "name": "精準健康多元跨領域實務 Precision health practical courses",
+    "num_limit": "40",
+    "reg_num": "-999",
+    "teacher": "施怡芬",
+    "time": "Syz-YB636-1[YM"
+  },
+  "1152_132424": {
+    "code": "BEPT30115",
+    "credit": "2.00",
+    "hours": "2.00",
+    "id": "132424",
+    "memo": "",
+    "name": "高齡科技與創新服務 Aging Tech and Innovative Services",
+    "num_limit": "40",
+    "reg_num": "-999",
+    "teacher": "施怡芬",
+    "time": "Uyz-YB636-1[YM"
   },
   "1152_132500": {
     "code": "BEIR30018",
@@ -13571,6 +13607,18 @@
     "teacher": "微免所碩",
     "time": "S12-"
   },
+  "1152_142600": {
+    "code": "LSBM30018",
+    "credit": "1.00",
+    "hours": "2.00",
+    "id": "142600",
+    "memo": "",
+    "name": "生化特論(博) Special Topic on Biochemistry",
+    "num_limit": "9999",
+    "reg_num": "-999",
+    "teacher": "許翺麟、陳美瑜、游麗如、鄭子豪、郭津岑、黃介嶸、陳威儀、王琬菁、陳鴻震、蔡有光、曾炳輝、廖韋晴、姜為中、張崇德",
+    "time": ""
+  },
   "1152_142700": {
     "code": "LSGS30008",
     "credit": "1.00",
@@ -14056,7 +14104,7 @@
     "credit": "1.00",
     "hours": "1.00",
     "id": "150101",
-    "memo": "非本所在職專班及智慧醫療與政策管理產博請勿選，後5周上課，5/8開始上課，上課時間為18:30-21:20。",
+    "memo": "非本所在職專班及智慧醫療與政策管理產博請勿選，後5周上課，5/7開始上課，上課時間為18:30-21:20。",
     "name": "醫療決策分析 Medical Decision Making",
     "num_limit": "9999",
     "reg_num": "-999",
@@ -14176,7 +14224,7 @@
     "credit": "1.00",
     "hours": "1.00",
     "id": "150111",
-    "memo": "非本所碩士班及在職專班請勿選，5/6開始上課，上課時間為13:10-16:00。",
+    "memo": "非本所碩士班及在職專班請勿選，5/15開始上課，上課時間為13:10-16:00。",
     "name": "醫管講座(B) Advanced Topics in Hospital Management (B)",
     "num_limit": "9999",
     "reg_num": "-999",
@@ -14194,6 +14242,18 @@
     "reg_num": "-999",
     "teacher": "洪子仁",
     "time": "Rabc-YN511[YM]"
+  },
+  "1152_150113": {
+    "code": "MDHH30114",
+    "credit": "2.00",
+    "hours": "2.00",
+    "id": "150113",
+    "memo": "授課教師：張竹萱\n\n非本所一般生及在職專班請勿選修，後11周上課，3/27開始上課，上課時間為9:10-12:00。",
+    "name": "醫療科技投資與財務策略 Healthcare Technology Investment and Financial Strategy",
+    "num_limit": "9999",
+    "reg_num": "-999",
+    "teacher": "待聘",
+    "time": "S34-YN613[YM]"
   },
   "1152_150200": {
     "code": "NSDN30012",
@@ -14336,7 +14396,7 @@
     "name": "進階家庭專科護理II Advanced Family Nurse Practitioner II",
     "num_limit": "9999",
     "reg_num": "-999",
-    "teacher": "胡慧蘭、楊令瑀、涂曦丰、楊秋月、童恒新、劉佩青、林承霈、蕭慶華、劉岳幗、陳盈如、鄔恒斐",
+    "teacher": "胡慧蘭、楊令瑀、涂曦丰、楊秋月、林承霈、王柏權、胡佳潁、劉岳幗、陳盈如、方月吟、鄔恒斐",
     "time": "F234-YN322[YM]"
   },
   "1152_150212": {
@@ -17862,7 +17922,7 @@
     "id": "514010",
     "memo": "本課程人數上限為16人，依初選階段逐階調整，跨域學程學生優先。",
     "name": "形象探索 Exploring Form and Image",
-    "num_limit": "8",
+    "num_limit": "12",
     "reg_num": "-999",
     "teacher": "何欣怡",
     "time": "R56-HC104[GF]"
@@ -22638,7 +22698,7 @@
     "id": "517401",
     "memo": "",
     "name": "工作研究 Work Study",
-    "num_limit": "65",
+    "num_limit": "60",
     "reg_num": "-999",
     "teacher": "陳文智",
     "time": "M567-MB506[GF]"
@@ -23130,7 +23190,7 @@
     "id": "519512",
     "memo": "",
     "name": "百川學堂(二) Arete To-Be (II)",
-    "num_limit": "40",
+    "num_limit": "30",
     "reg_num": "-999",
     "teacher": "安勤之",
     "time": "W56-"
@@ -23154,7 +23214,7 @@
     "id": "519514",
     "memo": "",
     "name": "專題探索基本功－從閱讀到寫作 The Basics of Inquiry and Research: From Reading to Writing",
-    "num_limit": "30",
+    "num_limit": "20",
     "reg_num": "-999",
     "teacher": "安勤之",
     "time": "T78-"
@@ -25866,7 +25926,7 @@
     "id": "535220",
     "memo": "授課教師–蔡孝恩醫師",
     "name": "醫學工程概論 Introduction of Medical Engineering",
-    "num_limit": "30",
+    "num_limit": "40",
     "reg_num": "-999",
     "teacher": "鄭裕庭",
     "time": "F678-ED116[GF]"
@@ -28420,7 +28480,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "536215",
-    "memo": "",
+    "memo": "[English Medium Course]",
     "name": "營建系統計算最佳化與模擬 Computational Optimization and Simulation in Construction System",
     "num_limit": "9999",
     "reg_num": "-999",
@@ -29421,7 +29481,7 @@
     "num_limit": "40",
     "reg_num": "-999",
     "teacher": "王富生",
-    "time": "T234-CS105[GF]"
+    "time": "W234-SB202[GF]"
   },
   "1152_536807": {
     "code": "SCIC30053",
@@ -29896,7 +29956,7 @@
     "credit": "3.00",
     "hours": "3.00",
     "id": "537001",
-    "memo": "開放管院研究所選修。",
+    "memo": "開放管科研究所選修。",
     "name": "資料庫概念與實務應用 Database Concept and Practice",
     "num_limit": "25",
     "reg_num": "-999",
@@ -29926,18 +29986,6 @@
     "reg_num": "-999",
     "teacher": "謝國文",
     "time": "T34n-M104[GF]"
-  },
-  "1152_537004": {
-    "code": "MGMS30039",
-    "credit": "3.00",
-    "hours": "3.00",
-    "id": "537004",
-    "memo": "限管科所選修。",
-    "name": "最佳化導論 Optimization Methods and Applications",
-    "num_limit": "15",
-    "reg_num": "-999",
-    "teacher": "吳浩庠",
-    "time": "T567-M104[GF]"
   },
   "1152_537005": {
     "code": "MGMS30077",
@@ -32216,7 +32264,7 @@
     "name": "論文研究 Thesis Research",
     "num_limit": "9999",
     "reg_num": "-999",
-    "teacher": "",
+    "teacher": "國防資安專",
     "time": ""
   },
   "1152_555900": {
@@ -34096,7 +34144,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "561055",
-    "memo": "初選階段限中醫系學生選修",
+    "memo": "初選第一階段限中醫系學生選修",
     "name": "中醫古籍文選 Literature of Traditional Chinese Medicine",
     "num_limit": "50",
     "reg_num": "-999",
@@ -37434,7 +37482,7 @@
     "id": "563125",
     "memo": "第一週上課集合地點為活動中心3樓桌球教室。",
     "name": "大一體育 Physical Education",
-    "num_limit": "9999",
+    "num_limit": "0",
     "reg_num": "-999",
     "teacher": "黃中興",
     "time": "W12-PhE[YM]"
@@ -37446,7 +37494,7 @@
     "id": "563126",
     "memo": "第一週上課集合地點為活動中心3樓桌球教室。",
     "name": "大一體育 Physical Education",
-    "num_limit": "9999",
+    "num_limit": "0",
     "reg_num": "-999",
     "teacher": "黃中興",
     "time": "W56-PhE[YM]"
@@ -37866,7 +37914,7 @@
     "id": "564000",
     "memo": "大班授課",
     "name": "微積分甲(二) Calculus A (II)",
-    "num_limit": "120",
+    "num_limit": "125",
     "reg_num": "-999",
     "teacher": "余啟哲",
     "time": "M78R34-SA321[GF]"
@@ -37878,7 +37926,7 @@
     "id": "564001",
     "memo": "[English Medium Course]",
     "name": "微積分甲(二) Calculus A (II)",
-    "num_limit": "80",
+    "num_limit": "85",
     "reg_num": "-999",
     "teacher": "王賜聖",
     "time": "M78R34-SC106[GF]"
@@ -38836,7 +38884,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "569012",
-    "memo": "教師暫定：方元沂。無指定先修課程。面向所有學系與年級；具備閱讀新聞、搜尋資料與基本小組討論能力即可。課堂會提供SDGs、公共政策及社會科學方法入門說明，無須具備環境科學或法律專業。",
+    "memo": "教師：方元沂。無指定先修課程。面向所有學系與年級；具備閱讀新聞、搜尋資料與基本小組討論能力即可。課堂會提供SDGs、公共政策及社會科學方法入門說明，無須具備環境科學或法律專業。",
     "name": "永續發展與社會科學 Sustainable Development and Social Sciences",
     "num_limit": "50",
     "reg_num": "-999",
@@ -38848,7 +38896,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "569013",
-    "memo": "教師暫定：方元沂。無指定先修課程，不要求程式、法律或商管專業。需具備基礎數位素養及閱讀案例能力；課堂提供AI技術概念、風險矩陣和治理術語入門教材。",
+    "memo": "教師：方元沂。無指定先修課程，不要求程式、法律或商管專業。需具備基礎數位素養及閱讀案例能力；課堂提供AI技術概念、風險矩陣和治理術語入門教材。",
     "name": "永續治理與AI治理 Sustainability Governance and AI Governance",
     "num_limit": "45",
     "reg_num": "-999",
@@ -38860,7 +38908,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "569014",
-    "memo": "教師暫定：方元沂。無指定先修課程，不要求法律或財務專業；課堂以基本概念、圖解及通識案例建立共通基礎。全校各系學生均可選修。",
+    "memo": "教師：方元沂。無指定先修課程，不要求法律或財務專業；課堂以基本概念、圖解及通識案例建立共通基礎。全校各系學生均可選修。",
     "name": "ESG法規與社會創新 ESG Regulation and Social Innovation",
     "num_limit": "45",
     "reg_num": "-999",
@@ -38872,7 +38920,7 @@
     "credit": "2.00",
     "hours": "2.00",
     "id": "569015",
-    "memo": "教師暫定：方元沂。無指定先修科目；全校大學部一至四年級均可選修。具國高中程度四則運算、百分比及基本圖表閱讀能力即可；金融術語、時間價值、試算表公式及影響力衡量均從入門教起。不要求會計、財金或程式背景。",
+    "memo": "教師：方元沂。無指定先修科目；全校大學部一至四年級均可選修。具國高中程度四則運算、百分比及基本圖表閱讀能力即可；金融術語、時間價值、試算表公式及影響力衡量均從入門教起。不要求會計、財金或程式背景。",
     "name": "永續金融與影響力投資 Sustainable Finance and Impact Investing",
     "num_limit": "45",
     "reg_num": "-999",
@@ -39750,7 +39798,7 @@
     "id": "638500",
     "memo": "建議修課學生已修畢光電學院光電實驗課程，上課教室R219",
     "name": "光電元件特性分析 Optoelectronic devices characteristics analyzation",
-    "num_limit": "12",
+    "num_limit": "0",
     "reg_num": "-999",
     "teacher": "尤信介",
     "time": "T567-"
@@ -40032,40 +40080,40 @@
     "time": "M567-CM214[GR]"
   },
   "1152_639100": {
-    "code": "AICI30002",
+    "code": "AICI30003",
     "credit": "3.00",
-    "hours": "5.00",
+    "hours": "6.00",
     "id": "639100",
     "memo": "[English Medium Course]",
-    "name": "深度學習研究模組 Deep Learning Modules ",
+    "name": "深度學習研究模組 Deep Learning Modules",
     "num_limit": "9999",
     "reg_num": "-999",
-    "teacher": "陳建志、綠能學院、連紹宇、謝君偉、賴伯承、彭其瀚",
-    "time": "R56-CM215[GR],T234-CM218[GR]"
+    "teacher": "陳建志、綠能學院、連紹宇、謝君偉、賴伯承、桂浤、彭其瀚",
+    "time": "R567-CM215[GR],T234-CM218[GR]"
   },
   "1152_639200": {
-    "code": "AIIS30002",
+    "code": "AIIS30003",
     "credit": "3.00",
-    "hours": "5.00",
+    "hours": "6.00",
     "id": "639200",
     "memo": "[English Medium Course]",
     "name": "智慧系統研究模組 Intelligent System Modules",
     "num_limit": "9999",
     "reg_num": "-999",
-    "teacher": "陳建志、綠能學院、許巍嚴、郭志義、許志仲、陳勝一",
-    "time": "T234-CM212[GR],R56-CM215[GR]"
+    "teacher": "陳建志、綠能學院、許巍嚴、許志仲、黃鼎翔、馬清文、桂浤、彭其瀚",
+    "time": "T234-CM212[GR],R567-CM215[GR]"
   },
   "1152_639300": {
-    "code": "AIIG30002",
+    "code": "AIIG30003",
     "credit": "3.00",
-    "hours": "5.00",
+    "hours": "6.00",
     "id": "639300",
     "memo": "[English Medium Course]",
     "name": "綠能研究模組 Green Energy Modules",
     "num_limit": "9999",
     "reg_num": "-999",
-    "teacher": "陳建志、綠能學院、陳榮治、歐陽盟、林映彤",
-    "time": "R23456-CM215[GR]"
+    "teacher": "陳建志、綠能學院、陳榮治、歐陽盟、黃鼎翔、林映彤、陳勝一",
+    "time": "R234567-CM215[GR]"
   },
   "1152_639400": {
     "code": "AIIT30007",

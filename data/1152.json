@@ -18727,7 +18727,7 @@
     "memo": "",
     "name": "線性代數 Linear Algebra",
     "num_limit": "60",
-    "reg_num": "62",
+    "reg_num": "64",
     "teacher": "李佳翰",
     "time": "T34R7-ED203[GF]"
   },
@@ -24235,7 +24235,7 @@
     "memo": "[English Medium Course]專選",
     "name": "跨性別電影（文類課：其他） Trans Cinema （Genre: Others）",
     "num_limit": "20",
-    "reg_num": "20",
+    "reg_num": "18",
     "teacher": "辜崇豪",
     "time": "T567-HC402[GF]"
   },
@@ -25591,7 +25591,7 @@
     "memo": "",
     "name": "計算機結構 Computer Architecture",
     "num_limit": "120",
-    "reg_num": "68",
+    "reg_num": "69",
     "teacher": "闕河鳴",
     "time": "W789-ED219[GF]"
   },
@@ -27018,7 +27018,7 @@
     "id": "535505",
     "memo": "資訊學院優先(不開放在職專班網路選課)。1.博士班資格考考核科目。",
     "name": "編譯器設計 Complier Design",
-    "num_limit": "130",
+    "num_limit": "140",
     "reg_num": "121",
     "teacher": "游逸平",
     "time": "R234-EDB27[GF]"
@@ -27331,7 +27331,7 @@
     "memo": "[English Medium Course]請依各所入學年度之修業要點選課；資訊學院優先(不開放在職專班網路選課)；博士班資格考考核科目；[另外1小時(第3節)以非同步上課方式the third period of class will be held asynchronously];",
     "name": "電腦視覺 Computer Vision",
     "num_limit": "90",
-    "reg_num": "90",
+    "reg_num": "91",
     "teacher": "邱維辰",
     "time": "M56-EC114[GF]"
   },
@@ -28147,7 +28147,7 @@
     "memo": "核心選修課程(能源與熱流)。[English Medium Course] 開4/碩/博",
     "name": "熱傳導與熱輻射 Heat Conduction and Radiation",
     "num_limit": "40",
-    "reg_num": "40",
+    "reg_num": "41",
     "teacher": "張瑞永",
     "time": "T234-EE205[GF]"
   },
@@ -35659,7 +35659,7 @@
     "memo": "第二外語課程為其所屬國籍或僑居地之官方語言或主要使用語言之學生不得選課",
     "name": "韓文(三) Korean (III)",
     "num_limit": "35",
-    "reg_num": "35",
+    "reg_num": "36",
     "teacher": "安宣映",
     "time": "W34-A214[GF]"
   },
@@ -38610,8 +38610,8 @@
     "id": "566003",
     "memo": "半導體工程學系優先",
     "name": "化學(二) Chemistry (II)",
-    "num_limit": "75",
-    "reg_num": "75",
+    "num_limit": "80",
+    "reg_num": "76",
     "teacher": "李大偉",
     "time": "T56F2-SC106[GF]"
   },
@@ -38791,7 +38791,7 @@
     "memo": "限大二以上。",
     "name": "跨領域企業碳中和與ESG培力 Cross-disciplinary Corporate Carbon Neutrality and ESG Empowerment.",
     "num_limit": "48",
-    "reg_num": "23",
+    "reg_num": "24",
     "teacher": "高正忠",
     "time": "T34-AB102[GF]"
   },
@@ -38814,8 +38814,8 @@
     "id": "569003",
     "memo": "限大二以上。本課程採用非同步及同步遠距教學;但第一週實體教室+Google meet上課。",
     "name": "節能減碳技術與碳管理制度實務 Energy-Saving and Carbon-Reduction Technologies and Carbon Management Practices",
-    "num_limit": "20",
-    "reg_num": "20",
+    "num_limit": "10",
+    "reg_num": "21",
     "teacher": "高正忠、黃文輝",
     "time": "T78-EE129[GF]"
   },
